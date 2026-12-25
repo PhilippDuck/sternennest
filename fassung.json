@@ -1,9 +1,9 @@
 {
- "version": "0.28",
- "neu": "Einrichten (F) geht jetzt mit der Maus: Gruppe und Teil mit Bildern anklicken und losbauen. Neu ist das Multiwerkzeug zum Abbauen auf Planeten und im All: linke Maustaste halten, Q wechselt zur Fangkapsel. Shuttles haben einen Abbaulaser. Beides verbessert ihr in der Werkstatt. Drohnen gibt es im Abenteuer erst ab Schiffsstufe 4, gebaute bleiben stehen.",
- "groesse": 77949408,
- "sha256": "167869401a9b88e39b4904b0f92198613b40d8c1f87e0f8372ecc5267b25c19d",
- "anleitung": "d5c9f0cbe505741898e20bfbb9799918f845be61ba4db44eac5efade93dd2b23",
+ "version": "0.29",
+ "neu": "Baupläne! Möbel und Deko findet ihr jetzt unterwegs: in Paketen auf Planeten, in Schrott und Kisten und im Asteroidenfeld. Jeder Ort hat sein eigenes Set, ein Fund gilt für alle. 24 neue Stücke wie Iglu, Kamin und Wolkenbett. Unter Tab, Sammlung seht ihr, was noch fehlt.",
+ "groesse": 77976192,
+ "sha256": "a9a97c5ddcf2174406d9e7ad5ab7136dc2b0ef03ffae6e994c0400e8c8d9abe3",
+ "anleitung": "be91733fa324e878f5bc11cb4e64d20068be3d09ca122efdd11b9ff877d434a1",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "d6fa1e42d5a14fec893165115faa709e63d2b0e79a90be68ff7f66eb6de7efb3",
-  "d05ab8dcfc93206178e40312ad4667bed85c5521131f8cbc211157dec1502d7e",
-  "2ff2f9888aa2cc47c3d3a012542c68bf9c55dbecc2800fcc938cf6ac743c4042"
+  "1a3748873ca7e55b8c3edf6451c8295c79dabd7b0bc92d365ab990fc7ec78c83",
+  "448d49f8972b3a6839e08fc86fdc67f24c3f290413a664299354e13ad79829fd",
+  "b8db0d6c95b131b2df29a9aa6d17186703da9ab933771dbf5282d1366f6c92fb"
  ]
 }
