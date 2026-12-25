@@ -55,8 +55,10 @@ def main() -> None:
                            capture_output=True, text=True, timeout=60)
     if r.returncode != 0 or f"Probestart: Fassung {version}\n" not in r.stdout:
         sys.exit(f"Kein Updater im ZIP, oder config/version ist nicht {version}.\n{r.stdout[-500:]}")
+    past = json.loads(info.read_text()).get("verlauf", []) if info.exists() else []
+    past.insert(0, {"version": version, "neu": news})      # alle Fassungen, die neueste zuerst
     pieces = [store(program[i:i + PIECE]) for i in range(0, len(program), PIECE)]
-    info.write_text(json.dumps({"version": version, "neu": news, "groesse": len(program),
+    info.write_text(json.dumps({"version": version, "neu": news, "verlauf": past, "groesse": len(program),
         "sha256": hashlib.sha256(program).hexdigest(), "anleitung": store(manual), "teile": pieces}, ensure_ascii=False, indent=1) + "\n")
     print(f"Fassung {version} liegt bereit. Jetzt committen und pushen.")
 

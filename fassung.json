@@ -4,6 +4,52 @@
  "groesse": 78006256,
  "sha256": "184c3d974b1cd605c8654510b4b4564fefc9a803340b02f49c1fdb41292ad2e9",
  "anleitung": "255a9701d283e6e0a891afe81cc1273a7644ff2a1e7f15b75a0a11b3f488261e",
+ "verlauf": [
+  {
+   "version": "0.31",
+   "neu": "Acht Muster für Wände und Böden: Streifen, Punkte, Karos, Holz, Ziegel, Sterne, Herzen und Wellen (F, Farbe). Betten, Möbel und Deko ragen nicht mehr durch Wände. Fenster sind jetzt im Bauplan zu sehen, und die Wand über Fenstern lässt sich färben."
+  },
+  {
+   "version": "0.30.1",
+   "neu": "Fehler behoben: Die Kanten an Galerien, Glasböden und Rutschstangen flackern nicht mehr."
+  },
+  {
+   "version": "0.30",
+   "neu": "Großer Hangar mit leuchtendem Energiefeld (ab Schiffsstufe 3): Die Luft bleibt drinnen, ihr lauft oder schwebt einfach hindurch. Shuttles parken nebeneinander, fliegen geradeaus hinaus und parken beim Zurückkommen von selbst. Eigene Tore zieht ihr mit dem Werkzeug Energiefeld an einer Außenwand."
+  },
+  {
+   "version": "0.29",
+   "neu": "Baupläne! Möbel und Deko findet ihr jetzt unterwegs: in Paketen auf Planeten, in Schrott und Kisten und im Asteroidenfeld. Jeder Ort hat sein eigenes Set, ein Fund gilt für alle. 24 neue Stücke wie Iglu, Kamin und Wolkenbett. Unter Tab, Sammlung seht ihr, was noch fehlt."
+  },
+  {
+   "version": "0.28",
+   "neu": "Einrichten (F) geht jetzt mit der Maus: Gruppe und Teil mit Bildern anklicken und losbauen. Neu ist das Multiwerkzeug zum Abbauen auf Planeten und im All: linke Maustaste halten, Q wechselt zur Fangkapsel. Shuttles haben einen Abbaulaser. Beides verbessert ihr in der Werkstatt. Drohnen gibt es im Abenteuer erst ab Schiffsstufe 4, gebaute bleiben stehen."
+  },
+  {
+   "version": "0.27",
+   "neu": "Jedes Shuttle gibt es jetzt nur einmal: Steigt zusammen ein oder baut mehrere. Ist es unterwegs, ist der Hangar leer, und ihr könnt ein leeres Shuttle zurückrufen. Drohnen und Bergbau-Shuttles fliegen ins Asteroidenfeld und bauen dort echte Brocken ab, die dabei kleiner werden. Direkt vor dem Schiff schwebt kein Abbau-Brocken mehr."
+  },
+  {
+   "version": "0.26",
+   "neu": "Aliens verkaufen und Aufträge für bestimmte Rassen oder Eigenschaften erfüllen (Tab). Die Liste lässt sich sortieren, Lieblinge schützt ein Herz. Schiffsstufen erlauben mehr Alien-Nester. Im Reservat leben Aliens frei auf dem Heimatplaneten. Sonnenflügel und Schleuse weichen Fenstern und neuen Decks aus."
+  },
+  {
+   "version": "0.25",
+   "neu": "Neu im Bauplan unter Maschinen: eine Rutschstange wie bei der Feuerwehr. Oben ins Loch laufen, und schon seid ihr ein Deck tiefer. Geht auch in eurer Kabine."
+  },
+  {
+   "version": "0.24",
+   "neu": "Kabinen dürfen jetzt bis zu 60 Felder groß sein und mit eigener Treppe über mehrere Decks gehen. Neu im Bauplan: Luftraum für Galerien und hohe Säle, und Glasböden mit Blick aufs Deck darunter oder ins All. Vom Trampolin springt ihr mit gedrückter Leertaste bis aufs obere Deck."
+  },
+  {
+   "version": "0.23",
+   "neu": "Treppen zum Hochlaufen, günstiger als Aufzüge. Aufzüge fahren jetzt auch zum Unterdeck. Ihr spielt überall aus den eigenen Augen, nur das Shuttle steuert ihr von außen. Fangkapseln baut ihr an einer Werkbank. Neu ist der Aufenthaltsraum: Dorthin gehen Aliens, wenn sie nichts zu tun haben."
+  },
+  {
+   "version": "0.22.1",
+   "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
+  }
+ ],
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
