@@ -1,9 +1,9 @@
 {
- "version": "0.30.1",
- "neu": "Fehler behoben: Die Kanten an Galerien, Glasböden und Rutschstangen flackern nicht mehr.",
- "groesse": 77993184,
- "sha256": "ba7469135d4bf6faecc95a6136857018981985eb98456e6cbdcff5bd2784a8d0",
- "anleitung": "462c12275058759117d755e54bfd3da752cafc33f9ea52a0987e8510825940eb",
+ "version": "0.31",
+ "neu": "Acht Muster für Wände und Böden: Streifen, Punkte, Karos, Holz, Ziegel, Sterne, Herzen und Wellen (F, Farbe). Betten, Möbel und Deko ragen nicht mehr durch Wände. Fenster sind jetzt im Bauplan zu sehen, und die Wand über Fenstern lässt sich färben.",
+ "groesse": 78006256,
+ "sha256": "184c3d974b1cd605c8654510b4b4564fefc9a803340b02f49c1fdb41292ad2e9",
+ "anleitung": "255a9701d283e6e0a891afe81cc1273a7644ff2a1e7f15b75a0a11b3f488261e",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "a6f886c79a6ec5016f3e0855806970619ab6d24215473c012dbe986ae148a10a",
-  "1ac831a5f9492162632d25608a766432fcd80b98de126aecfbed2b7ce1cd7d96",
-  "8218a55f6163a0590d2c56bdea94236d16f568bb10355dd5e26d9008ae12346f"
+  "ad3efba3be58627c06f059a5d0a84f7ba148969214c67f819eefb395262a7caf",
+  "a67fe96e7cd724757d68664b500c9559a8e72c5cf1912d4cf65c582190d8ff56",
+  "1f065852f8d9703830573a01a2f340b536d8533e72a8c26a4f34807bf7bd0ce2"
  ]
 }
