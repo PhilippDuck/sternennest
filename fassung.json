@@ -1,9 +1,9 @@
 {
- "version": "0.29",
- "neu": "Baupläne! Möbel und Deko findet ihr jetzt unterwegs: in Paketen auf Planeten, in Schrott und Kisten und im Asteroidenfeld. Jeder Ort hat sein eigenes Set, ein Fund gilt für alle. 24 neue Stücke wie Iglu, Kamin und Wolkenbett. Unter Tab, Sammlung seht ihr, was noch fehlt.",
- "groesse": 77976192,
- "sha256": "a9a97c5ddcf2174406d9e7ad5ab7136dc2b0ef03ffae6e994c0400e8c8d9abe3",
- "anleitung": "be91733fa324e878f5bc11cb4e64d20068be3d09ca122efdd11b9ff877d434a1",
+ "version": "0.30",
+ "neu": "Großer Hangar mit leuchtendem Energiefeld (ab Schiffsstufe 3): Die Luft bleibt drinnen, ihr lauft oder schwebt einfach hindurch. Shuttles parken nebeneinander, fliegen geradeaus hinaus und parken beim Zurückkommen von selbst. Eigene Tore zieht ihr mit dem Werkzeug Energiefeld an einer Außenwand.",
+ "groesse": 77992512,
+ "sha256": "4fff3a412b7e1c3495690382ef1fe6eebebf85aebd0a53d08fa14fb41dd84419",
+ "anleitung": "0d13ab3044f8472757385d917a2aa8c225f327631e304fdfb273ed578a7bddf3",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "1a3748873ca7e55b8c3edf6451c8295c79dabd7b0bc92d365ab990fc7ec78c83",
-  "448d49f8972b3a6839e08fc86fdc67f24c3f290413a664299354e13ad79829fd",
-  "b8db0d6c95b131b2df29a9aa6d17186703da9ab933771dbf5282d1366f6c92fb"
+  "b49868f340044c8ee7a0939631981447570eebd9e37f9594245b114d3e9e5d32",
+  "c72696fb9e0c79015601f57c7171928c3da363f9de4a6c570631d0fcb84f663e",
+  "2fcfcb446c2d9024dfee1f9d8f5c0c88487ed09ee8e574ee252accc0889536af"
  ]
 }
