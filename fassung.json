@@ -1,9 +1,9 @@
 {
- "version": "0.27",
- "neu": "Jedes Shuttle gibt es jetzt nur einmal: Steigt zusammen ein oder baut mehrere. Ist es unterwegs, ist der Hangar leer, und ihr könnt ein leeres Shuttle zurückrufen. Drohnen und Bergbau-Shuttles fliegen ins Asteroidenfeld und bauen dort echte Brocken ab, die dabei kleiner werden. Direkt vor dem Schiff schwebt kein Abbau-Brocken mehr.",
- "groesse": 77906456,
- "sha256": "f036b30ed4b29f14772918daaef19f3f6849517a912c6873593cfac3cd8893d9",
- "anleitung": "07c11602517b4190dc157db15fa60cd19b13399a16f2ef65d3a5cf43e1ef0919",
+ "version": "0.28",
+ "neu": "Einrichten (F) geht jetzt mit der Maus: Gruppe und Teil mit Bildern anklicken und losbauen. Neu ist das Multiwerkzeug zum Abbauen auf Planeten und im All: linke Maustaste halten, Q wechselt zur Fangkapsel. Shuttles haben einen Abbaulaser. Beides verbessert ihr in der Werkstatt. Drohnen gibt es im Abenteuer erst ab Schiffsstufe 4, gebaute bleiben stehen.",
+ "groesse": 77949408,
+ "sha256": "167869401a9b88e39b4904b0f92198613b40d8c1f87e0f8372ecc5267b25c19d",
+ "anleitung": "d5c9f0cbe505741898e20bfbb9799918f845be61ba4db44eac5efade93dd2b23",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "dbcf1fb30cfa308179d5a5d17974ede996db284e2a10292ca4b9c1200c8ca62f",
-  "2e48d095de11a1748f0445f6966fb71bf14571b94441870c364e5ed5de4a0788",
-  "a29cbee3245a414c05e445fd13baa323a873f4b00687b893056248dad22f3f12"
+  "d6fa1e42d5a14fec893165115faa709e63d2b0e79a90be68ff7f66eb6de7efb3",
+  "d05ab8dcfc93206178e40312ad4667bed85c5521131f8cbc211157dec1502d7e",
+  "2ff2f9888aa2cc47c3d3a012542c68bf9c55dbecc2800fcc938cf6ac743c4042"
  ]
 }
