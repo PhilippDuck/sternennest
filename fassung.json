@@ -1,7 +1,11 @@
 {
- "version": "0.36",
- "neu": "Aliens haben jetzt Berufe: Träger, Schmelzer, Techniker, Gärtner und Eierpfleger. Das Symbol schwebt über dem Kopf, wechseln könnt ihr unter Tab. Ihr Element ist eine Superkraft, zum Beispiel heizt Feuer den Schmelzofen. Bleibt etwas liegen, sagt euch das Schiff, welcher Beruf fehlt.",
+ "version": "0.37",
+ "neu": "Nehmt ein Alien mit auf den Planeten! Unter Tab steht bei jedem Alien „Mitnehmen“. Es läuft neben euch her, erschnüffelt Bauplan-Pakete und führt euch mit einem „!“ hin. Es sammelt Fasern und Früchte für euch, manche hacken sogar Erz. Wilde Aliens mit demselben Element bemerken euch später. Und streicheln könnt ihr es auch.",
  "verlauf": [
+  {
+   "version": "0.37",
+   "neu": "Nehmt ein Alien mit auf den Planeten! Unter Tab steht bei jedem Alien „Mitnehmen“. Es läuft neben euch her, erschnüffelt Bauplan-Pakete und führt euch mit einem „!“ hin. Es sammelt Fasern und Früchte für euch, manche hacken sogar Erz. Wilde Aliens mit demselben Element bemerken euch später. Und streicheln könnt ihr es auch."
+  },
   {
    "version": "0.36",
    "neu": "Aliens haben jetzt Berufe: Träger, Schmelzer, Techniker, Gärtner und Eierpfleger. Das Symbol schwebt über dem Kopf, wechseln könnt ihr unter Tab. Ihr Element ist eine Superkraft, zum Beispiel heizt Feuer den Schmelzofen. Bleibt etwas liegen, sagt euch das Schiff, welcher Beruf fehlt."
@@ -67,9 +71,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78084072,
- "sha256": "d25d96b2250b3ddaee0a4b93d5a870b8013591c1e017c956dbbd559f0fcdc75a",
- "anleitung": "4b626c18173829ad752f7b678bed918e77b446ec4c3e0e8114753f479917179e",
+ "groesse": 78094448,
+ "sha256": "8a75cc3e82eafcb9106447d346e1c6d3375dd9e11ade8de08e23830626e93f63",
+ "anleitung": "ec19d4264f8915a79920c1fc0fa0f053d09ca4be7532bee50fd17a1e2185c611",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -143,8 +147,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "f2484a649221534e5d31c467fa5da84e45d5b0e9fad58aa20461f959f03fb54a",
-  "4f2530e4bc8814bafbd3a7749ccbf6def49a22deeeec30b330aa223830e09aad",
-  "28c28932ac2e1db278349ffe10351e030beb0e90d76b6215cebb3f280ab23da9"
+  "24d53cb24e2fdc186f19cf285c6e43781fd5856c17ecf967b22d8d8c36a3123b",
+  "b8a1f9d231f493abdaf7d68221d93e985422cb4c8a0bcad26ded84882fed6fa4",
+  "3c6d74c7f2dee6d8c5aac10d8cf157dc1cb8df8521fd90dc6510d60aa2e4aecf"
  ]
 }
