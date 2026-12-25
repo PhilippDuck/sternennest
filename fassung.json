@@ -1,7 +1,11 @@
 {
- "version": "0.37",
- "neu": "Nehmt ein Alien mit auf den Planeten! Unter Tab steht bei jedem Alien „Mitnehmen“. Es läuft neben euch her, erschnüffelt Bauplan-Pakete und führt euch mit einem „!“ hin. Es sammelt Fasern und Früchte für euch, manche hacken sogar Erz. Wilde Aliens mit demselben Element bemerken euch später. Und streicheln könnt ihr es auch.",
+ "version": "0.38",
+ "neu": "Schräge Wände! Im Bauplan unter „Schiff“ schneidet ihr Außenecken schräg ab, füllt Nischen halb auf oder teilt Räume mit einer schrägen Wand. Zieht schräg, um lange Wände zu bauen. Rechtsklick nimmt sie wieder weg. Bilder, Farbe und Möbel passen sich der Schräge an. Türen und Fenster bleiben vorerst in geraden Wänden.",
  "verlauf": [
+  {
+   "version": "0.38",
+   "neu": "Schräge Wände! Im Bauplan unter „Schiff“ schneidet ihr Außenecken schräg ab, füllt Nischen halb auf oder teilt Räume mit einer schrägen Wand. Zieht schräg, um lange Wände zu bauen. Rechtsklick nimmt sie wieder weg. Bilder, Farbe und Möbel passen sich der Schräge an. Türen und Fenster bleiben vorerst in geraden Wänden."
+  },
   {
    "version": "0.37",
    "neu": "Nehmt ein Alien mit auf den Planeten! Unter Tab steht bei jedem Alien „Mitnehmen“. Es läuft neben euch her, erschnüffelt Bauplan-Pakete und führt euch mit einem „!“ hin. Es sammelt Fasern und Früchte für euch, manche hacken sogar Erz. Wilde Aliens mit demselben Element bemerken euch später. Und streicheln könnt ihr es auch."
@@ -71,9 +75,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78094448,
- "sha256": "8a75cc3e82eafcb9106447d346e1c6d3375dd9e11ade8de08e23830626e93f63",
- "anleitung": "ec19d4264f8915a79920c1fc0fa0f053d09ca4be7532bee50fd17a1e2185c611",
+ "groesse": 78113128,
+ "sha256": "4c4388b96d8630452cd5a6a77d724565c73463a5dbf53039c8dde9589488ff91",
+ "anleitung": "90498d97644c793896452d098a7e7d44f7c274d22a1245d9df83784c00cfcb26",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -147,8 +151,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "24d53cb24e2fdc186f19cf285c6e43781fd5856c17ecf967b22d8d8c36a3123b",
-  "b8a1f9d231f493abdaf7d68221d93e985422cb4c8a0bcad26ded84882fed6fa4",
-  "3c6d74c7f2dee6d8c5aac10d8cf157dc1cb8df8521fd90dc6510d60aa2e4aecf"
+  "dab4b2ca493344b1fc96fdf7a6c398efbaa3242351e8fe51d1fc53f63b992480",
+  "4bfd791f42f03f23022692fe0a66274aa0b31e4885814463ce5a2c5817272cc2",
+  "1ed2db50aa0bb5ce7e76c797e5e2257be286d279c4a6f9b1e295ce7d976b86ba"
  ]
 }
