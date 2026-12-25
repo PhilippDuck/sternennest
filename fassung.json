@@ -1,7 +1,11 @@
 {
- "version": "0.34",
- "neu": "Baupläne sind jetzt selten: Ab und zu treibt ein blaues Paket am Schiff vorbei, der Kompass zeigt es. Draußen hängt ihr an einer Versorgungsleitung, erst 40 m, ausbaubar bis 100 m. Das Shuttle hat anfangs keinen Abbaulaser: Mit Q steigt ihr draußen aus und baut von Hand ab. Außerdem war viel treibender Schrott unsichtbar, das ist behoben.",
+ "version": "0.35",
+ "neu": "Regale zum Befüllen: offenes Regal, Blumenregal, Wandregale und Hängeregal. Auf jedes Brett passen Deko und Blumen, und beim Umstellen zieht alles mit. 19 neue Pflanzen, acht sofort, elf als seltene Baupläne, zum Beispiel die Schnapp-Pflanze auf Waldwelten. Möbel lassen sich jetzt mit R auch schräg stellen.",
  "verlauf": [
+  {
+   "version": "0.35",
+   "neu": "Regale zum Befüllen: offenes Regal, Blumenregal, Wandregale und Hängeregal. Auf jedes Brett passen Deko und Blumen, und beim Umstellen zieht alles mit. 19 neue Pflanzen, acht sofort, elf als seltene Baupläne, zum Beispiel die Schnapp-Pflanze auf Waldwelten. Möbel lassen sich jetzt mit R auch schräg stellen."
+  },
   {
    "version": "0.34",
    "neu": "Baupläne sind jetzt selten: Ab und zu treibt ein blaues Paket am Schiff vorbei, der Kompass zeigt es. Draußen hängt ihr an einer Versorgungsleitung, erst 40 m, ausbaubar bis 100 m. Das Shuttle hat anfangs keinen Abbaulaser: Mit Q steigt ihr draußen aus und baut von Hand ab. Außerdem war viel treibender Schrott unsichtbar, das ist behoben."
@@ -59,9 +63,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78048768,
- "sha256": "3b788c992d154a1d0775522a1a144a0f44e538e2df096075422613e2695f7561",
- "anleitung": "e536383435d3b95a206f285a5c936ea95846593e6f0fcf4e462e58cd54ea7ca8",
+ "groesse": 78071136,
+ "sha256": "48a6abb9bb56aba3dc3b0cfe3f7903972afc05bebe8b650afbf9ad9850225221",
+ "anleitung": "21f3b98cacc894e0dd8c6a0e59f6afdfcb1ffcc21c3d54d7842a2172ff869a77",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -135,8 +139,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "81a5888d53ba4f861c318124bac246b706dffea2b46cb8bf77bb9c247daad11d",
-  "ff6ace6a698579947903c8765e24efd0a168e0212d5c598c52639e8a16cc796b",
-  "19f19ae64a62d6d6a9449fb7b3e09c16742e247f277a8162402fa101f53b5e47"
+  "e95950522d6578ac69ef5ca21e614e77de728dc043697f36fb3302e30caaca6b",
+  "45596bdf433b13132e63f96b6c0a296b7cb6873d0d0fcff957a61802ab2159a5",
+  "cbb4ba408c2fe787c860e3e6ea44e0cc30395d958b042c9473afbb797fa536be"
  ]
 }
