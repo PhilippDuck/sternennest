@@ -1,9 +1,9 @@
 {
- "version": "0.30",
- "neu": "Großer Hangar mit leuchtendem Energiefeld (ab Schiffsstufe 3): Die Luft bleibt drinnen, ihr lauft oder schwebt einfach hindurch. Shuttles parken nebeneinander, fliegen geradeaus hinaus und parken beim Zurückkommen von selbst. Eigene Tore zieht ihr mit dem Werkzeug Energiefeld an einer Außenwand.",
- "groesse": 77992512,
- "sha256": "4fff3a412b7e1c3495690382ef1fe6eebebf85aebd0a53d08fa14fb41dd84419",
- "anleitung": "0d13ab3044f8472757385d917a2aa8c225f327631e304fdfb273ed578a7bddf3",
+ "version": "0.30.1",
+ "neu": "Fehler behoben: Die Kanten an Galerien, Glasböden und Rutschstangen flackern nicht mehr.",
+ "groesse": 77993184,
+ "sha256": "ba7469135d4bf6faecc95a6136857018981985eb98456e6cbdcff5bd2784a8d0",
+ "anleitung": "462c12275058759117d755e54bfd3da752cafc33f9ea52a0987e8510825940eb",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b49868f340044c8ee7a0939631981447570eebd9e37f9594245b114d3e9e5d32",
-  "c72696fb9e0c79015601f57c7171928c3da363f9de4a6c570631d0fcb84f663e",
-  "2fcfcb446c2d9024dfee1f9d8f5c0c88487ed09ee8e574ee252accc0889536af"
+  "a6f886c79a6ec5016f3e0855806970619ab6d24215473c012dbe986ae148a10a",
+  "1ac831a5f9492162632d25608a766432fcd80b98de126aecfbed2b7ce1cd7d96",
+  "8218a55f6163a0590d2c56bdea94236d16f568bb10355dd5e26d9008ae12346f"
  ]
 }
