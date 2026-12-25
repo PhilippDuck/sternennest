@@ -1,9 +1,9 @@
 {
- "version": "0.22.1",
- "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu.",
- "groesse": 77824568,
- "sha256": "08ef88993c813f067cada152bdbf51ff1f29b3bf1c4102c66b3c4d8eadb306ed",
- "anleitung": "281874d9f42ae9d0795a2dd308dd34e3667144666cfcc06a6e87fbe8c070a6bb",
+ "version": "0.23",
+ "neu": "Treppen zum Hochlaufen, günstiger als Aufzüge. Aufzüge fahren jetzt auch zum Unterdeck. Ihr spielt überall aus den eigenen Augen, nur das Shuttle steuert ihr von außen. Fangkapseln baut ihr an einer Werkbank. Neu ist der Aufenthaltsraum: Dorthin gehen Aliens, wenn sie nichts zu tun haben.",
+ "groesse": 77834200,
+ "sha256": "f6ec6948aaf559635fc4a9cb60523d5836213f2065659fc9a2d613a718b4ce96",
+ "anleitung": "c48d76ca2c2922e09d5556ae2fe3690b9cfdb45791d40fd111930a9b2cf66766",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "a5e8d210cc6986c66c01990c12c5e45a7f0c807c66515b81a1a49e8053f0736b",
-  "945d5ceddcdec8387a84a12d917489277ce08f3f5248f52a1f3c13cb005cff9d",
-  "f7e6e7f45d23848f27b1f91ac227d5f2b7304d93d842a32d84a61bd46ddf79f9"
+  "7e3101dbb343940e821f7de7c0904b549f47afacff31487717a0401a30049aa7",
+  "32fd8bb78e4f6b9d269c79dc67105be7ff991261a45ff695522a3690f78e44dd",
+  "b62b9910d808d9002ce6953294e3889c52cffaf3dfa1e6763e1c75bf4ebdaaa0"
  ]
 }
