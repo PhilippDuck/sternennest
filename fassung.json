@@ -1,9 +1,9 @@
 {
- "version": "0.26",
- "neu": "Aliens verkaufen und Aufträge für bestimmte Rassen oder Eigenschaften erfüllen (Tab). Die Liste lässt sich sortieren, Lieblinge schützt ein Herz. Schiffsstufen erlauben mehr Alien-Nester. Im Reservat leben Aliens frei auf dem Heimatplaneten. Sonnenflügel und Schleuse weichen Fenstern und neuen Decks aus.",
- "groesse": 77888368,
- "sha256": "b972ba9c157403961a8a95aebd491b5d7f13e77e2af7e576c6c4beacb5da8c7c",
- "anleitung": "c8aeee4030c4ba80e9784f8673abae2bcc2241afa082f47650cb68ca1c056395",
+ "version": "0.27",
+ "neu": "Jedes Shuttle gibt es jetzt nur einmal: Steigt zusammen ein oder baut mehrere. Ist es unterwegs, ist der Hangar leer, und ihr könnt ein leeres Shuttle zurückrufen. Drohnen und Bergbau-Shuttles fliegen ins Asteroidenfeld und bauen dort echte Brocken ab, die dabei kleiner werden. Direkt vor dem Schiff schwebt kein Abbau-Brocken mehr.",
+ "groesse": 77906456,
+ "sha256": "f036b30ed4b29f14772918daaef19f3f6849517a912c6873593cfac3cd8893d9",
+ "anleitung": "07c11602517b4190dc157db15fa60cd19b13399a16f2ef65d3a5cf43e1ef0919",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "6d8060e13fc82aeedc15f5b38bb0482a2b359e76ddf3882885d10a824598f625",
-  "166b16a43920796716c555f76f2969c4d853dc9d62e90d99958ce76f9c6a4731",
-  "b26b42a5512e75b8c68c88248d67397900664692b841bec0393893b50cd9c0d9"
+  "dbcf1fb30cfa308179d5a5d17974ede996db284e2a10292ca4b9c1200c8ca62f",
+  "2e48d095de11a1748f0445f6966fb71bf14571b94441870c364e5ed5de4a0788",
+  "a29cbee3245a414c05e445fd13baa323a873f4b00687b893056248dad22f3f12"
  ]
 }
