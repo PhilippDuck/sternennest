@@ -1,7 +1,11 @@
 {
- "version": "0.32",
- "neu": "Nach jedem Update könnt ihr jetzt in Ruhe lesen, was neu ist, auch später über den Knopf unten rechts im Hauptmenü. Das Shuttle fliegt jetzt sichtbar zur Raumstation und von dort zurück zum Schiff, statt scheinbar zum Planeten.",
+ "version": "0.33",
+ "neu": "Schilder! Mit F gibt es ein Wandschild, ein Standschild und ein Hängeschild, kostenlos und von Anfang an. Nach dem Aufstellen tippt ihr den Text ein und wählt Farbe und Symbol. Später ändern: anschauen und E drücken. In einer Kabine beschriftet nur, wem sie gehört.",
  "verlauf": [
+  {
+   "version": "0.33",
+   "neu": "Schilder! Mit F gibt es ein Wandschild, ein Standschild und ein Hängeschild, kostenlos und von Anfang an. Nach dem Aufstellen tippt ihr den Text ein und wählt Farbe und Symbol. Später ändern: anschauen und E drücken. In einer Kabine beschriftet nur, wem sie gehört."
+  },
   {
    "version": "0.32",
    "neu": "Nach jedem Update könnt ihr jetzt in Ruhe lesen, was neu ist, auch später über den Knopf unten rechts im Hauptmenü. Das Shuttle fliegt jetzt sichtbar zur Raumstation und von dort zurück zum Schiff, statt scheinbar zum Planeten."
@@ -51,9 +55,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78011296,
- "sha256": "facf7b9535e7fdce5ee9d11f913cd23d7de394731074a4949af0ed2adf2f256c",
- "anleitung": "7068bcd0657c813ed73a831b5ecd5887935ffc1020cdaea87ddf7fdab2106f67",
+ "groesse": 78038136,
+ "sha256": "e180115d31e8c033dc8cd779b5cd88437ec7bb2b49c2776e49439d2702091313",
+ "anleitung": "96fd6d8f14463a2f9eeaa7faf5fd26a58bc8d5f6214fb2cf9432f4b30fa4f180",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -127,8 +131,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "35686c38bf649a82a4a0d730b111492f8076272088800e489018c75619b8c60c",
-  "1eceb651cfde53afd882eb682dd1274efd922aa6cec73dd32d13e4710e0b4bc4",
-  "b47ae091e99b3649bb4d9dca5b6ad0dc3a86437d4ec657ed268b59e7bd5b7d81"
+  "7947e0ea5dea9a217d0bfa516cb9d015dac91c78f1408a8f68d7719ca8e6b2e9",
+  "cc84235e497c77740b36538893b28c0d772c09209f01a879e1832932ba9e3a0c",
+  "a2b94a6f1dce91c1feef02180ef43b8271a95585473624fbd45841490d7e7668"
  ]
 }
