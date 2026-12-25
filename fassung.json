@@ -1,9 +1,9 @@
 {
- "version": "0.23",
- "neu": "Treppen zum Hochlaufen, günstiger als Aufzüge. Aufzüge fahren jetzt auch zum Unterdeck. Ihr spielt überall aus den eigenen Augen, nur das Shuttle steuert ihr von außen. Fangkapseln baut ihr an einer Werkbank. Neu ist der Aufenthaltsraum: Dorthin gehen Aliens, wenn sie nichts zu tun haben.",
- "groesse": 77834200,
- "sha256": "f6ec6948aaf559635fc4a9cb60523d5836213f2065659fc9a2d613a718b4ce96",
- "anleitung": "c48d76ca2c2922e09d5556ae2fe3690b9cfdb45791d40fd111930a9b2cf66766",
+ "version": "0.24",
+ "neu": "Kabinen dürfen jetzt bis zu 60 Felder groß sein und mit eigener Treppe über mehrere Decks gehen. Neu im Bauplan: Luftraum für Galerien und hohe Säle, und Glasböden mit Blick aufs Deck darunter oder ins All. Vom Trampolin springt ihr mit gedrückter Leertaste bis aufs obere Deck.",
+ "groesse": 77848688,
+ "sha256": "c6efa5d143ce14333f236b4d90877a60e3132db27244b7284fbea65bf0b56b0f",
+ "anleitung": "ef026e240d807bb182dbfceaa19c1f6c8304970264a1bade0490ea94c274e9eb",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7e3101dbb343940e821f7de7c0904b549f47afacff31487717a0401a30049aa7",
-  "32fd8bb78e4f6b9d269c79dc67105be7ff991261a45ff695522a3690f78e44dd",
-  "b62b9910d808d9002ce6953294e3889c52cffaf3dfa1e6763e1c75bf4ebdaaa0"
+  "362c771e876fdae132879ddb536de0e1960683e3a4b8175d6f8a1b9b7ba0cfb1",
+  "ce99babe7a71d60dc95e9684ff474d04cba03ce1166b901d18099d36ec91ed0c",
+  "dfbed82bb10d00797083f2fb204443a18bb80406a691db138703fef3f891b3c4"
  ]
 }
