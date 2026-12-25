@@ -1,9 +1,9 @@
 {
- "version": "0.24",
- "neu": "Kabinen dürfen jetzt bis zu 60 Felder groß sein und mit eigener Treppe über mehrere Decks gehen. Neu im Bauplan: Luftraum für Galerien und hohe Säle, und Glasböden mit Blick aufs Deck darunter oder ins All. Vom Trampolin springt ihr mit gedrückter Leertaste bis aufs obere Deck.",
- "groesse": 77848688,
- "sha256": "c6efa5d143ce14333f236b4d90877a60e3132db27244b7284fbea65bf0b56b0f",
- "anleitung": "ef026e240d807bb182dbfceaa19c1f6c8304970264a1bade0490ea94c274e9eb",
+ "version": "0.25",
+ "neu": "Neu im Bauplan unter Maschinen: eine Rutschstange wie bei der Feuerwehr. Oben ins Loch laufen, und schon seid ihr ein Deck tiefer. Geht auch in eurer Kabine.",
+ "groesse": 77852736,
+ "sha256": "6c271f0fb9e6c388ef1a0f3d4b5ec26e762ab5246defda8ae99ebf2a8d365278",
+ "anleitung": "0b30facdcb1f5ffc512d1a3efeba40df5e39d788f154b672e80eb74c1d47598a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -77,8 +77,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "362c771e876fdae132879ddb536de0e1960683e3a4b8175d6f8a1b9b7ba0cfb1",
-  "ce99babe7a71d60dc95e9684ff474d04cba03ce1166b901d18099d36ec91ed0c",
-  "dfbed82bb10d00797083f2fb204443a18bb80406a691db138703fef3f891b3c4"
+  "db425a61a6553ee0a177132e2114e9e178c969d9726409fa61fcc897d1761d62",
+  "6a7e891af5bb6f81ed36b6478d152fb49e3bc4fc92f48e7be86bf88285db6c3f",
+  "1f41cb1d1472f280dda9473fc4b21813259fd32343b1f1e4bdc410c803f3cc9b"
  ]
 }
