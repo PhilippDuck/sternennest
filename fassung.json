@@ -1,10 +1,11 @@
 {
- "version": "0.31",
- "neu": "Acht Muster für Wände und Böden: Streifen, Punkte, Karos, Holz, Ziegel, Sterne, Herzen und Wellen (F, Farbe). Betten, Möbel und Deko ragen nicht mehr durch Wände. Fenster sind jetzt im Bauplan zu sehen, und die Wand über Fenstern lässt sich färben.",
- "groesse": 78006256,
- "sha256": "184c3d974b1cd605c8654510b4b4564fefc9a803340b02f49c1fdb41292ad2e9",
- "anleitung": "255a9701d283e6e0a891afe81cc1273a7644ff2a1e7f15b75a0a11b3f488261e",
+ "version": "0.32",
+ "neu": "Nach jedem Update könnt ihr jetzt in Ruhe lesen, was neu ist, auch später über den Knopf unten rechts im Hauptmenü. Das Shuttle fliegt jetzt sichtbar zur Raumstation und von dort zurück zum Schiff, statt scheinbar zum Planeten.",
  "verlauf": [
+  {
+   "version": "0.32",
+   "neu": "Nach jedem Update könnt ihr jetzt in Ruhe lesen, was neu ist, auch später über den Knopf unten rechts im Hauptmenü. Das Shuttle fliegt jetzt sichtbar zur Raumstation und von dort zurück zum Schiff, statt scheinbar zum Planeten."
+  },
   {
    "version": "0.31",
    "neu": "Acht Muster für Wände und Böden: Streifen, Punkte, Karos, Holz, Ziegel, Sterne, Herzen und Wellen (F, Farbe). Betten, Möbel und Deko ragen nicht mehr durch Wände. Fenster sind jetzt im Bauplan zu sehen, und die Wand über Fenstern lässt sich färben."
@@ -50,6 +51,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
+ "groesse": 78011296,
+ "sha256": "facf7b9535e7fdce5ee9d11f913cd23d7de394731074a4949af0ed2adf2f256c",
+ "anleitung": "7068bcd0657c813ed73a831b5ecd5887935ffc1020cdaea87ddf7fdab2106f67",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -123,8 +127,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "ad3efba3be58627c06f059a5d0a84f7ba148969214c67f819eefb395262a7caf",
-  "a67fe96e7cd724757d68664b500c9559a8e72c5cf1912d4cf65c582190d8ff56",
-  "1f065852f8d9703830573a01a2f340b536d8533e72a8c26a4f34807bf7bd0ce2"
+  "35686c38bf649a82a4a0d730b111492f8076272088800e489018c75619b8c60c",
+  "1eceb651cfde53afd882eb682dd1274efd922aa6cec73dd32d13e4710e0b4bc4",
+  "b47ae091e99b3649bb4d9dca5b6ad0dc3a86437d4ec657ed268b59e7bd5b7d81"
  ]
 }
