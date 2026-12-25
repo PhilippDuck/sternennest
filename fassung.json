@@ -1,7 +1,11 @@
 {
- "version": "0.33",
- "neu": "Schilder! Mit F gibt es ein Wandschild, ein Standschild und ein Hängeschild, kostenlos und von Anfang an. Nach dem Aufstellen tippt ihr den Text ein und wählt Farbe und Symbol. Später ändern: anschauen und E drücken. In einer Kabine beschriftet nur, wem sie gehört.",
+ "version": "0.34",
+ "neu": "Baupläne sind jetzt selten: Ab und zu treibt ein blaues Paket am Schiff vorbei, der Kompass zeigt es. Draußen hängt ihr an einer Versorgungsleitung, erst 40 m, ausbaubar bis 100 m. Das Shuttle hat anfangs keinen Abbaulaser: Mit Q steigt ihr draußen aus und baut von Hand ab. Außerdem war viel treibender Schrott unsichtbar, das ist behoben.",
  "verlauf": [
+  {
+   "version": "0.34",
+   "neu": "Baupläne sind jetzt selten: Ab und zu treibt ein blaues Paket am Schiff vorbei, der Kompass zeigt es. Draußen hängt ihr an einer Versorgungsleitung, erst 40 m, ausbaubar bis 100 m. Das Shuttle hat anfangs keinen Abbaulaser: Mit Q steigt ihr draußen aus und baut von Hand ab. Außerdem war viel treibender Schrott unsichtbar, das ist behoben."
+  },
   {
    "version": "0.33",
    "neu": "Schilder! Mit F gibt es ein Wandschild, ein Standschild und ein Hängeschild, kostenlos und von Anfang an. Nach dem Aufstellen tippt ihr den Text ein und wählt Farbe und Symbol. Später ändern: anschauen und E drücken. In einer Kabine beschriftet nur, wem sie gehört."
@@ -55,9 +59,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78038136,
- "sha256": "e180115d31e8c033dc8cd779b5cd88437ec7bb2b49c2776e49439d2702091313",
- "anleitung": "96fd6d8f14463a2f9eeaa7faf5fd26a58bc8d5f6214fb2cf9432f4b30fa4f180",
+ "groesse": 78048768,
+ "sha256": "3b788c992d154a1d0775522a1a144a0f44e538e2df096075422613e2695f7561",
+ "anleitung": "e536383435d3b95a206f285a5c936ea95846593e6f0fcf4e462e58cd54ea7ca8",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -131,8 +135,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7947e0ea5dea9a217d0bfa516cb9d015dac91c78f1408a8f68d7719ca8e6b2e9",
-  "cc84235e497c77740b36538893b28c0d772c09209f01a879e1832932ba9e3a0c",
-  "a2b94a6f1dce91c1feef02180ef43b8271a95585473624fbd45841490d7e7668"
+  "81a5888d53ba4f861c318124bac246b706dffea2b46cb8bf77bb9c247daad11d",
+  "ff6ace6a698579947903c8765e24efd0a168e0212d5c598c52639e8a16cc796b",
+  "19f19ae64a62d6d6a9449fb7b3e09c16742e247f277a8162402fa101f53b5e47"
  ]
 }
