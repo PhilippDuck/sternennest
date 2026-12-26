@@ -1,7 +1,11 @@
 {
- "version": "0.48",
- "neu": "Shuttle: Mit E steigt ihr ein, mit E fliegt ihr los, auch allein. Unter der Glaskuppel und in einer Liste seht ihr, wer schon sitzt. Neuer Fahrstuhl zum Mitfahren: rufen, einsteigen, Stockwerk wählen. Decks könnt ihr benennen und Türen drehen. Treppen und Fahrstuhl baut ihr mit T nach oben oder unten.",
+ "version": "0.49",
+ "neu": "Gemeinsam selbst steuern: Wer zuerst einsteigt, fliegt, die anderen sind dabei und können draußen aussteigen. Lampen leuchten durch Galerien auf das andere Deck. Beim Abbauen seht ihr, was ihr bekommt. Tab-Menü fast bildschirmgroß, Farben mit freier Maus aussuchen, Plätze 1 bis 9 selbst belegen, 8 neue Muster mit Fliesen, 10 neue Farben. Der Rand um die Anzeigen ist weg.",
  "verlauf": [
+  {
+   "version": "0.49",
+   "neu": "Gemeinsam selbst steuern: Wer zuerst einsteigt, fliegt, die anderen sind dabei und können draußen aussteigen. Lampen leuchten durch Galerien auf das andere Deck. Beim Abbauen seht ihr, was ihr bekommt. Tab-Menü fast bildschirmgroß, Farben mit freier Maus aussuchen, Plätze 1 bis 9 selbst belegen, 8 neue Muster mit Fliesen, 10 neue Farben. Der Rand um die Anzeigen ist weg."
+  },
   {
    "version": "0.48",
    "neu": "Shuttle: Mit E steigt ihr ein, mit E fliegt ihr los, auch allein. Unter der Glaskuppel und in einer Liste seht ihr, wer schon sitzt. Neuer Fahrstuhl zum Mitfahren: rufen, einsteigen, Stockwerk wählen. Decks könnt ihr benennen und Türen drehen. Treppen und Fahrstuhl baut ihr mit T nach oben oder unten."
@@ -115,9 +119,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78279016,
- "sha256": "022c49a4526e14e229bdd4bdca73d22edde7a9ce575796f564730ef13f9be629",
- "anleitung": "6b6ac4f0747bb1b9e6279f2c0e875c1522cf5295eba6c8c728ab42b7afd4e601",
+ "groesse": 78304616,
+ "sha256": "3c8fc7d9f557f7b9393109c88fdbbe0acfd73e41ae6cb6454cdf6acf3b26d11a",
+ "anleitung": "ad0a683dca1e35ea96f0cce3bbf4a2f22af1ee1b7d5b0fa9bed74ed54039116d",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -191,8 +195,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "cce0807cdabfe2ff288feb013dac33af9a20187d94ba2efd732476824054cac9",
-  "b630aa02f028e772e417a52dc82603423c75d82229e569d895a830a3cfe813a2",
-  "594c4720534d345d91b0e173c2df544e3af6a9e1cc711208501213476aa1a89f"
+  "891a6dd8ac4268dbcc9bc50d8be55650b1bba44ea4976435311a6f9ecc12320c",
+  "2d6f4b93e2977e7e38d4d1db4341db5a020b9dd1e921bade09cc79b48545d32e",
+  "a1c1df882624ab5cedf0344a7d7804f973f61705feb36d74a07413925aace8fe"
  ]
 }
