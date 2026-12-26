@@ -1,7 +1,11 @@
 {
- "version": "0.45",
- "neu": "Neues Baumenü für B und F: Leiste mit Tasten 1 bis 9, alle Teile mit E samt Suche, Farbe mit C, auch für den ganzen Raum, Abriss mit X. Alles hat eine neue, helle Comic-Oberfläche, im All sind die Anzeigen dunkel. Rechtsklick nimmt Boden im Bauplan nur noch mit Abriss (X) weg.",
+ "version": "0.46",
+ "neu": "Licht an Bord: Räume ohne Lampe sind jetzt dämmrig, auch auf eurem Schiff. L schaltet die Taschenlampe an. Glühbirne, Notlicht, Hänge- und Stehlampe und der Lichtschalter (F, Alle Teile, Licht) sind sofort da, vier neue Lampen findet ihr als seltene Baupläne. Im Hellen wachsen Pflanzen und arbeiten Aliens schneller.",
  "verlauf": [
+  {
+   "version": "0.46",
+   "neu": "Licht an Bord: Räume ohne Lampe sind jetzt dämmrig, auch auf eurem Schiff. L schaltet die Taschenlampe an. Glühbirne, Notlicht, Hänge- und Stehlampe und der Lichtschalter (F, Alle Teile, Licht) sind sofort da, vier neue Lampen findet ihr als seltene Baupläne. Im Hellen wachsen Pflanzen und arbeiten Aliens schneller."
+  },
   {
    "version": "0.45",
    "neu": "Neues Baumenü für B und F: Leiste mit Tasten 1 bis 9, alle Teile mit E samt Suche, Farbe mit C, auch für den ganzen Raum, Abriss mit X. Alles hat eine neue, helle Comic-Oberfläche, im All sind die Anzeigen dunkel. Rechtsklick nimmt Boden im Bauplan nur noch mit Abriss (X) weg."
@@ -103,9 +107,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78214728,
- "sha256": "21d261c136db5e5352905d801a56c8e72c0aa37ab4a5328ba4b3af4d4cc97868",
- "anleitung": "2db48f32beecf8b87d016d759263c980a3d61ec535aecd582ac322505e879fc3",
+ "groesse": 78231360,
+ "sha256": "a10acb2e89ced37947d37af6f4a2130f20f086c20d5a1ecef1a861c87bda0b1d",
+ "anleitung": "206e2d293684a0cb37b59cca113effee94b795357a52d087bcc4665abf59e34f",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -179,8 +183,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "248d82ed789f9df38c662788e1b769633add8b6943fee68ac2be4b5a53c766c3",
-  "15d815ba3da4e0a941219fb0f135190367906bd608847447d3ce9035e0745dfc",
-  "1ff462252dc4d48c633fe8893dd863deb0d29c13337559dbb9f1f8996db85c4f"
+  "4d0596fbb3fb724432062cf0407f5a76cf59cf00dd2e289b6d3dd0b7396af091",
+  "c862d73c52619a49dd0057eac331a85234cf9605ab393a4454b2e5f8ef191228",
+  "21e0c57eb0e6f3b3b508dc6cf63c1e9979e5cf402c9d20ea8f4663c129d73b44"
  ]
 }
