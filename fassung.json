@@ -1,7 +1,11 @@
 {
- "version": "0.47",
- "neu": "Decken streichen: Mit F und Farbe (C) färbt ihr jetzt auch die Decke, ein Feld oder den ganzen Raum, auch mit Mustern. Die dunkle blaue Oberfläche ist wieder da, jetzt mit feiner heller Kontur. Die Taschenlampe blendet auf hellen Wänden nicht mehr.",
+ "version": "0.48",
+ "neu": "Shuttle: Mit E steigt ihr ein, mit E fliegt ihr los, auch allein. Unter der Glaskuppel und in einer Liste seht ihr, wer schon sitzt. Neuer Fahrstuhl zum Mitfahren: rufen, einsteigen, Stockwerk wählen. Decks könnt ihr benennen und Türen drehen. Treppen und Fahrstuhl baut ihr mit T nach oben oder unten.",
  "verlauf": [
+  {
+   "version": "0.48",
+   "neu": "Shuttle: Mit E steigt ihr ein, mit E fliegt ihr los, auch allein. Unter der Glaskuppel und in einer Liste seht ihr, wer schon sitzt. Neuer Fahrstuhl zum Mitfahren: rufen, einsteigen, Stockwerk wählen. Decks könnt ihr benennen und Türen drehen. Treppen und Fahrstuhl baut ihr mit T nach oben oder unten."
+  },
   {
    "version": "0.47",
    "neu": "Decken streichen: Mit F und Farbe (C) färbt ihr jetzt auch die Decke, ein Feld oder den ganzen Raum, auch mit Mustern. Die dunkle blaue Oberfläche ist wieder da, jetzt mit feiner heller Kontur. Die Taschenlampe blendet auf hellen Wänden nicht mehr."
@@ -111,9 +115,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78233984,
- "sha256": "5b2ad7d230375e33f99ea939342e3e11e7de1ad414e96059c6d0acc7df02e032",
- "anleitung": "6b17182614cf709514550559b61a9338bd585803d9d82876d370efd3c1824366",
+ "groesse": 78279016,
+ "sha256": "022c49a4526e14e229bdd4bdca73d22edde7a9ce575796f564730ef13f9be629",
+ "anleitung": "6b6ac4f0747bb1b9e6279f2c0e875c1522cf5295eba6c8c728ab42b7afd4e601",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -187,8 +191,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "e58d8e90c65f382f230eea1c47bc12f6d4d244bf6ff523e38b3eb40975aa25da",
-  "6c126d58fbfb6ed51ebcf0a9eac63991e4ab729fd98fa71cfef43f28cbdd6608",
-  "aaec795219dc4e36db5cbcb28b3d8f0efd22d926ccb4fff702b8e422b9f60453"
+  "cce0807cdabfe2ff288feb013dac33af9a20187d94ba2efd732476824054cac9",
+  "b630aa02f028e772e417a52dc82603423c75d82229e569d895a830a3cfe813a2",
+  "594c4720534d345d91b0e173c2df544e3af6a9e1cc711208501213476aa1a89f"
  ]
 }
