@@ -1,7 +1,11 @@
 {
- "version": "0.40",
- "neu": "Genau zielen: Das Multiwerkzeug baut nur noch ab, was im Fadenkreuz liegt, und das Fadenkreuz zeigt, ob ihr nah genug seid. Draußen kommt Luft durch die Leitung, sie geht nie mehr aus. Die Leitung hängt nicht mehr im Bild. Der Knopf zur Sternenkarte klappt immer. Bodenhälften an schrägen Wänden und Wände hinter Treppen lassen sich anmalen.",
+ "version": "0.41",
+ "neu": "Fenster, Rahmen und Treppen: Im Einrichten-Menü (F, dann 8) setzt ihr Fenster direkt in die Wand, Rechtsklick nimmt sie weg. Es gibt Bullaugen, Buntglas, Waben, Vorhänge, Holz- und Leuchtrahmen, Glas- und Regenbogentreppen. Die meisten findet ihr nach und nach als Baupläne. Mit der Gruppe Farbe streicht ihr Fensterrahmen, Türrahmen und Treppen an.",
  "verlauf": [
+  {
+   "version": "0.41",
+   "neu": "Fenster, Rahmen und Treppen: Im Einrichten-Menü (F, dann 8) setzt ihr Fenster direkt in die Wand, Rechtsklick nimmt sie weg. Es gibt Bullaugen, Buntglas, Waben, Vorhänge, Holz- und Leuchtrahmen, Glas- und Regenbogentreppen. Die meisten findet ihr nach und nach als Baupläne. Mit der Gruppe Farbe streicht ihr Fensterrahmen, Türrahmen und Treppen an."
+  },
   {
    "version": "0.40",
    "neu": "Genau zielen: Das Multiwerkzeug baut nur noch ab, was im Fadenkreuz liegt, und das Fadenkreuz zeigt, ob ihr nah genug seid. Draußen kommt Luft durch die Leitung, sie geht nie mehr aus. Die Leitung hängt nicht mehr im Bild. Der Knopf zur Sternenkarte klappt immer. Bodenhälften an schrägen Wänden und Wände hinter Treppen lassen sich anmalen."
@@ -83,9 +87,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78125144,
- "sha256": "c278ea8e92329a56c05e57c9f67f997c0609e23da247279f95c9cc9b6a3fe56d",
- "anleitung": "b566b942dbae3970879a8cf43c5ed97a03dadbf7f6fe1bd854f62fa93090ec5c",
+ "groesse": 78146912,
+ "sha256": "e5c8d2533788efd271c82dd7bd87ffb49cce7dcd837a7298b2660abfc3076fad",
+ "anleitung": "ce001b5d85100144de20d2921397a1dd6e3f3b2013645b8dd0af997df60f84b6",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -159,8 +163,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7767e6c4877f1cbe51d57a02479398c7ca96854cda95ce05567ae0fcac5c079d",
-  "9b566ba413fbf86e3686669d4ccabd068c6761fc5865ccb9783ebf9766467d8d",
-  "221837700b2c584b8eef7ff80613783386d2a03450558ae30164c22963c1435f"
+  "1c6c01b42737b3b8aeb396b68be9bb33580ae6b9feb609f6016eae75d3ca1805",
+  "09e3f0574381aafbc90a1a7b37312119cfd06c899b658d1e6926b8069f8aa795",
+  "b3b365d7912378ae7f5f05a914e41f87a7ac602f5446ebc5f01a2b5d26bd5f14"
  ]
 }
