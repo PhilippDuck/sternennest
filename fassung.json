@@ -1,7 +1,11 @@
 {
- "version": "0.41",
- "neu": "Fenster, Rahmen und Treppen: Im Einrichten-Menü (F, dann 8) setzt ihr Fenster direkt in die Wand, Rechtsklick nimmt sie weg. Es gibt Bullaugen, Buntglas, Waben, Vorhänge, Holz- und Leuchtrahmen, Glas- und Regenbogentreppen. Die meisten findet ihr nach und nach als Baupläne. Mit der Gruppe Farbe streicht ihr Fensterrahmen, Türrahmen und Treppen an.",
+ "version": "0.42",
+ "neu": "Mit dem Shuttle im freien Flug per E an Raumstationen und auf dem Planeten landen. Die Alien-Karte zeigt genau das Tier im Fadenkreuz. Neu: Stuhl und Sitzbank von Anfang an, dazu 9 weitere Sitzmöbel als Baupläne. Keine gelben Leisten und weißen Lücken mehr an Wänden. Geländer am Luftraum färbbar. Halterungen der Wandregale richtig herum.",
  "verlauf": [
+  {
+   "version": "0.42",
+   "neu": "Mit dem Shuttle im freien Flug per E an Raumstationen und auf dem Planeten landen. Die Alien-Karte zeigt genau das Tier im Fadenkreuz. Neu: Stuhl und Sitzbank von Anfang an, dazu 9 weitere Sitzmöbel als Baupläne. Keine gelben Leisten und weißen Lücken mehr an Wänden. Geländer am Luftraum färbbar. Halterungen der Wandregale richtig herum."
+  },
   {
    "version": "0.41",
    "neu": "Fenster, Rahmen und Treppen: Im Einrichten-Menü (F, dann 8) setzt ihr Fenster direkt in die Wand, Rechtsklick nimmt sie weg. Es gibt Bullaugen, Buntglas, Waben, Vorhänge, Holz- und Leuchtrahmen, Glas- und Regenbogentreppen. Die meisten findet ihr nach und nach als Baupläne. Mit der Gruppe Farbe streicht ihr Fensterrahmen, Türrahmen und Treppen an."
@@ -87,9 +91,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78146912,
- "sha256": "e5c8d2533788efd271c82dd7bd87ffb49cce7dcd837a7298b2660abfc3076fad",
- "anleitung": "ce001b5d85100144de20d2921397a1dd6e3f3b2013645b8dd0af997df60f84b6",
+ "groesse": 78176560,
+ "sha256": "89150bfe15b524f3b17841d1a818a367093b933d092c2ef065fcd773e946ba39",
+ "anleitung": "88e21c589cb0b139792af6b39fb039ba5627dc5cdab7322b583ace212e656c61",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -163,8 +167,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "1c6c01b42737b3b8aeb396b68be9bb33580ae6b9feb609f6016eae75d3ca1805",
-  "09e3f0574381aafbc90a1a7b37312119cfd06c899b658d1e6926b8069f8aa795",
-  "b3b365d7912378ae7f5f05a914e41f87a7ac602f5446ebc5f01a2b5d26bd5f14"
+  "0c748161009284ee61306b1d93166b372909b47ec8c7bdd573db6b6c4c27516e",
+  "6fb3a4c53982e39a8b4017b541a10a330e6a822ac44858001e59c1324901c8d6",
+  "1712139ed61163d8bfd040f9bc1bc81389c521661db3c480a8ba0f79cfa59399"
  ]
 }
