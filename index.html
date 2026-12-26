@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Sternennest</title>
+<meta name="description" content="Ein Koop-Spiel im Weltall: Raumschiff bauen, fremde Planeten besuchen, Aliens fangen und züchten.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sternennest">
+<meta property="og:description" content="Raumschiff bauen, Planeten entdecken, Aliens fangen und züchten. Zusammen im Heimnetz.">
+<meta property="og:url" content="https://philippduck.github.io/sternennest/">
+<meta property="og:image" content="https://philippduck.github.io/sternennest/medien/vorschau.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#160f33">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<style>
+@font-face{font-family:Fredoka;src:url(schrift/fredoka.woff2) format("woff2");font-weight:300 700;font-display:swap}
+@font-face{font-family:Nunito;src:url(schrift/nunito.woff2) format("woff2");font-weight:200 1000;font-display:swap}
+:root{color-scheme:dark;--nacht:#160f33;--tief:#0d0922;--tusche:#0b0820;--papier:#fff6e3;--schrift:#f4efff;--leise:#c5bce6;--orange:#ff8b3d;--tuerkis:#5fe3c0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--nacht);color:var(--schrift);font:500 17px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:Fredoka,system-ui,sans-serif;font-weight:600;line-height:1.08;margin:0;text-wrap:balance}
+p{margin:0;text-wrap:pretty}
+img,video{display:block;width:100%;height:auto}
+a{color:var(--tuerkis)}
+.band{padding:clamp(40px,7vw,88px) max(16px,5vw,env(safe-area-inset-right)) clamp(40px,7vw,88px) max(16px,5vw,env(safe-area-inset-left))}
+.innen{max-width:1120px;margin:auto}
+
+/* Kopf: das wachsende Schiff füllt den ersten Bildschirm */
+header{position:relative;min-height:min(100svh,860px);display:flex;align-items:flex-end;overflow:hidden;background:var(--tief)}
+header video{position:absolute;inset:0;height:100%;object-fit:cover;object-position:52% 50%}
+header::after{content:"";position:absolute;inset:0;background:linear-gradient(#0d092200 35%,#160f33d9 72%,var(--nacht))}
+header>div{position:relative;z-index:1;width:100%;padding-bottom:36px}
+h1{font-size:clamp(52px,14vw,112px);font-weight:700;color:#ffe08a;letter-spacing:-.01em;-webkit-text-stroke:.14em var(--tusche);paint-order:stroke fill}
+header p{font-size:clamp(18px,4.6vw,23px);max-width:30ch;margin:10px 0 22px;text-shadow:0 1px 10px var(--tief)}
+/* Hochkant passt das ganze Schiff nur ins Bild, wenn der Film oben für sich steht */
+@media(max-width:700px) and (orientation:portrait){header{display:block;min-height:0}header video{position:static;height:auto;aspect-ratio:1/1}header::after{inset:0 0 auto;aspect-ratio:1/1;background:linear-gradient(#0d092200 65%,var(--nacht))}header>div{margin-top:-58px;padding-top:0}}
+.knoepfe{display:flex;flex-wrap:wrap;gap:12px}
+.knopf{font:600 18px/1 Fredoka,system-ui,sans-serif;min-height:52px;padding:0 24px;display:inline-flex;align-items:center;justify-content:center;border:3px solid var(--tusche);border-radius:16px;background:var(--orange);color:#231002;text-decoration:none;cursor:pointer;box-shadow:0 5px 0 var(--tusche)}
+.knopf.zwei{background:var(--papier);color:#1b1440}
+.knopf:active{transform:translateY(4px);box-shadow:0 1px 0 var(--tusche)}
+.knopf:focus-visible,a:focus-visible,video:focus-visible{outline:3px solid var(--tuerkis);outline-offset:3px}
+
+/* Bilder wie Felder in einem Comic */
+.feld{border:4px solid var(--tusche);border-radius:18px;overflow:hidden;background:var(--tusche);box-shadow:0 8px 0 #0b082099}
+.feld video,.feld img{aspect-ratio:16/9;object-fit:cover}
+h2{font-size:clamp(32px,8vw,50px);margin-bottom:14px}
+.film{background:var(--tief)}
+.film p{color:var(--leise);margin-bottom:22px}
+
+.szene{display:grid;gap:18px;align-items:center}
+.szene+.szene{margin-top:clamp(48px,8vw,96px)}
+.szene h2{font-size:clamp(28px,7vw,42px);margin-bottom:10px}
+.szene p{color:var(--leise);max-width:46ch}
+@media(min-width:820px){.szene{grid-template-columns:3fr 2fr;gap:48px}.szene:nth-child(even):not(.paar){grid-template-columns:2fr 3fr}.szene:nth-child(even):not(.paar) .feld{order:2}.szene.paar{grid-template-columns:1fr 1fr;gap:20px}}
+
+.aliens{background:#3a2a78}
+.aliens p{color:#ddd4fb;max-width:60ch;margin-bottom:22px}
+.paar{margin-bottom:32px}
+.welten{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+@media(min-width:820px){.welten{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}}
+figure{margin:0}
+figcaption{font:600 17px/1.2 Fredoka,system-ui,sans-serif;margin-top:12px}
+.welten+p,.vor{color:var(--leise)}
+.vor{margin-bottom:24px;max-width:60ch}
+
+.stand{background:var(--papier);color:#1b1440}
+.stand dl{margin:22px 0 28px;display:grid;gap:18px 40px}
+@media(min-width:720px){.stand dl{grid-template-columns:1fr 1fr}}
+.stand dt{font:600 20px/1.2 Fredoka,system-ui,sans-serif}
+.stand dd{margin:4px 0 0;color:#4a4270}
+footer{background:var(--tief);color:var(--leise);font-size:15px;padding-block:28px}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<header>
+  <video data-schleife poster="medien/wachsen.jpg" src="medien/wachsen.mp4" muted loop playsinline preload="auto" aria-label="Ein kleines Modul wächst Raum für Raum zu einem großen Raumschiff"></video>
+  <div class="band"><div class="innen">
+    <h1>Sternennest</h1>
+    <p>Baut zusammen ein Raumschiff, besucht fremde Planeten und züchtet eure eigenen Aliens.</p>
+    <div class="knoepfe">
+      <a class="knopf" href="#film" id="start">Video ansehen</a>
+      <button class="knopf zwei" id="teilen" type="button">Seite teilen</button>
+    </div>
+  </div></div>
+</header>
+
+<main>
+<section class="band film" id="film"><div class="innen">
+  <h2>Das Spiel in einer Minute</h2>
+  <p>Alles direkt im Spiel aufgenommen, mit Ton.</p>
+  <div class="feld"><video id="trailer" controls playsinline preload="metadata" poster="medien/trailer.jpg" src="medien/sternennest-video.mp4"></video></div>
+</div></section>
+
+<section class="band"><div class="innen">
+  <article class="szene">
+    <div class="feld"><video data-schleife poster="medien/anfang.jpg" src="medien/anfang.mp4" muted loop playsinline preload="none" aria-label="Drei Raumfahrer schweben an einer Rettungskapsel"></video></div>
+    <div><h2>Am Anfang gibt es nur eine Kapsel</h2><p>Mit dem Jetpack sammelt ihr Schrott, der vorbeitreibt. Daraus entsteht das erste Modul, und von da an wächst euer Schiff.</p></div>
+  </article>
+  <article class="szene">
+    <div class="feld"><video data-schleife poster="medien/leben.jpg" src="medien/leben.mp4" muted loop playsinline preload="none" aria-label="Blick von oben in ein Raumschiff mit vielen Räumen"></video></div>
+    <div><h2>Jeder Raum ist selbst gebaut</h2><p>Hangar, Gewächshaus, Maschinenraum, mehrere Decks mit Treppen und Rutschstangen: Ihr zieht die Räume frei auf. Jeder hat eine eigene Kabine, und hinein kommt nur, wer eingeladen ist.</p></div>
+  </article>
+  <article class="szene">
+    <div class="feld"><video data-schleife poster="medien/einrichten.jpg" src="medien/einrichten.mp4" muted loop playsinline preload="none" aria-label="Ein leerer Raum bekommt Tapete, Holzboden und Möbel"></video></div>
+    <div><h2>Einrichten, wie es euch gefällt</h2><p>Wände, Böden und Möbel lassen sich färben und mustern. Seltene Baupläne findet ihr unterwegs, vom Raketenbett bis zum Buntglasfenster.</p></div>
+  </article>
+  <article class="szene">
+    <div class="feld"><video data-schleife poster="medien/fangen.jpg" src="medien/fangen.mp4" muted loop playsinline preload="none" aria-label="Ein Alien frisst Futter und wird mit einer Kapsel gefangen"></video></div>
+    <div><h2>Aliens anlocken und fangen</h2><p>Anschleichen, das Lieblingsfutter hinlegen und im richtigen Moment die Kapsel werfen. Wer zu laut ist, sieht das Alien nur noch von hinten.</p></div>
+  </article>
+</div></section>
+
+<section class="band aliens"><div class="innen">
+  <h2>Kein Alien sieht aus wie das andere</h2>
+  <p>Beine, Hörner, Flügel, Muster und Elemente mischen sich bei jedem Tier neu. Aus zwei Eltern schlüpft ein Kind, das von beiden etwas hat. An Bord arbeiten sie als Gärtner, Schmelzer oder Techniker mit.</p>
+  <div class="feld"><video data-schleife poster="medien/zucht.jpg" src="medien/zucht.mp4" muted loop playsinline preload="none" aria-label="Zwei verschiedene Aliens bekommen Nachwuchs aus einem Ei"></video></div>
+  <div class="feld" style="margin-top:20px"><img src="medien/aliens.jpg" width="1280" height="720" loading="lazy" alt="Viele verschiedene Aliens nebeneinander"></div>
+</div></section>
+
+<section class="band"><div class="innen">
+  <h2>19 kleine runde Planeten</h2>
+  <p class="vor">Mit dem Shuttle landet ihr, lauft einmal um die ganze Welt und bringt mit, was es nur dort gibt.</p>
+  <article class="szene paar">
+    <div class="feld"><video data-schleife poster="medien/landung.jpg" src="medien/landung.mp4" muted loop playsinline preload="none" aria-label="Ein Shuttle fliegt vom Schiff zu einem Planeten und landet"></video></div>
+    <div class="feld"><video data-schleife poster="medien/planet.jpg" src="medien/planet.mp4" muted loop playsinline preload="none" aria-label="Drei Raumfahrer laufen gemeinsam über einen kleinen Planeten"></video></div>
+  </article>
+  <div class="welten" id="welten">
+    <figure><div class="feld"><img src="medien/welt1.jpg" width="960" height="540" loading="lazy" alt="Grüne Hügel mit runden Bäumen"></div><figcaption>Waldwelt</figcaption></figure>
+    <figure><div class="feld"><img src="medien/welt2.jpg" width="960" height="540" loading="lazy" alt="Sanddünen und Felsen im orangen Licht"></div><figcaption>Wüstenwelt</figcaption></figure>
+    <figure><div class="feld"><img src="medien/welt3.jpg" width="960" height="540" loading="lazy" alt="Weiße Eisflächen mit Eiszapfen"></div><figcaption>Eiswelt</figcaption></figure>
+    <figure><div class="feld"><img src="medien/welt4.jpg" width="960" height="540" loading="lazy" alt="Violette Landschaft mit Kristallen"></div><figcaption>Kristallwelt</figcaption></figure>
+    <figure><div class="feld"><img src="medien/welt7.jpg" width="960" height="540" loading="lazy" alt="Rosa Landschaft mit Wattebäumen"></div><figcaption>Wolkenwelt</figcaption></figure>
+    <figure><div class="feld"><img src="medien/welt8.jpg" width="960" height="540" loading="lazy" alt="Dunkler Fels unter rotem Himmel"></div><figcaption>Lavawelt</figcaption></figure>
+  </div>
+</div></section>
+
+<section class="band film"><div class="innen">
+  <article class="szene">
+    <div class="feld"><video data-schleife poster="medien/sprung.jpg" src="medien/sprung.mp4" muted loop playsinline preload="none" aria-label="Das Schiff springt mit Sternenstreifen zu einem anderen Planeten"></video></div>
+    <div><h2>Mit dem ganzen Schiff weiterziehen</h2><p>Auf der Sternenkarte sucht ihr das nächste Ziel aus. Dann springt euer Zuhause mit allem, was darin steht.</p></div>
+  </article>
+  <article class="szene">
+    <div class="feld"><video data-schleife poster="medien/abwehr.jpg" src="medien/abwehr.mp4" muted loop playsinline preload="none" aria-label="Ein Abwehrlaser schießt auf eine kleine rote Untertasse"></video></div>
+    <div><h2>Ab und zu kommt ungebetener Besuch</h2><p>Meteore, Knabberer und kleine Piraten halten euch an den Abwehrlasern auf Trab. Wer es lieber friedlich mag, schaltet sie ab.</p></div>
+  </article>
+</div></section>
+
+<section class="band stand"><div class="innen">
+  <h2>Auf einen Blick</h2>
+  <dl>
+    <div><dt>Zusammen im Heimnetz</dt><dd>Jeder spielt an seinem eigenen PC im selben Schiff.</dd></div>
+    <div><dt>Abenteuer oder freies Bauen</dt><dd>Klein anfangen und Neues freischalten, oder gleich mit allem loslegen.</dd></div>
+    <div><dt>Für Linux-PCs</dt><dd>Auf dem Handy läuft es nicht, deshalb gibt es diese Seite.</dd></div>
+    <div><dt>Noch in Arbeit</dt><dd>Ein Hobbyprojekt, gebaut mit Godot. Es kommt ständig etwas dazu.</dd></div>
+  </dl>
+  <a class="knopf" href="#film">Video noch einmal ansehen</a>
+</div></section>
+</main>
+
+<footer class="band" style="padding-block:28px"><div class="innen">Bilder und Filme aus Sternennest, Fassung 0.43. Schriften: Fredoka und Nunito (SIL Open Font License). Engine: <a href="https://godotengine.org/license">Godot</a>.</div></footer>
+
+<script>
+{
+  // Schleifen laufen nur, solange man sie sieht. Das spart Akku und Datenvolumen.
+  const ruhig = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const schleifen = document.querySelectorAll('video[data-schleife]');
+  if (ruhig || !('IntersectionObserver' in window)) {
+    for (const v of schleifen) v.controls = true;
+  } else {
+    const blick = new IntersectionObserver(liste => {
+      for (const e of liste) {
+        if (e.isIntersecting) e.target.play().catch(() => { e.target.controls = true; });
+        else e.target.pause();
+      }
+    }, {threshold: .25});
+    for (const v of schleifen) blick.observe(v);
+  }
+
+  const trailer = document.getElementById('trailer');
+  document.getElementById('start').addEventListener('click', () => trailer.play().catch(() => {}));
+
+  const teilen = document.getElementById('teilen');
+  teilen.addEventListener('click', async () => {
+    const url = location.href.split('#')[0];
+    if (navigator.share) {
+      try { await navigator.share({title: 'Sternennest', url}); } catch { /* abgebrochen */ }
+      return;
+    }
+    try { await navigator.clipboard.writeText(url); teilen.textContent = 'Link kopiert'; }
+    catch { prompt('Link zum Kopieren:', url); }
+  });
+}
+</script>
+</body>
+</html>
