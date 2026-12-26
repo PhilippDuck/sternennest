@@ -1,7 +1,11 @@
 {
- "version": "0.49",
- "neu": "Gemeinsam selbst steuern: Wer zuerst einsteigt, fliegt, die anderen sind dabei und können draußen aussteigen. Lampen leuchten durch Galerien auf das andere Deck. Beim Abbauen seht ihr, was ihr bekommt. Tab-Menü fast bildschirmgroß, Farben mit freier Maus aussuchen, Plätze 1 bis 9 selbst belegen, 8 neue Muster mit Fliesen, 10 neue Farben. Der Rand um die Anzeigen ist weg.",
+ "version": "0.50",
+ "neu": "Euer eigener Hangar: Boden, Wände und Decke rund ums Shuttle baut und färbt ihr jetzt wie überall. Das Shuttle steht, wo ihr wollt, und braucht nur freie Bahn zur neuen Flugluke in der Außenwand. Mit T hebt ihr in der Halle ab und fliegt selbst hinaus, zurück in der Halle landet ihr mit E, wo ihr gerade seid. Alte Shuttles starten weiter nach oben, bis ihr sie versetzt.",
  "verlauf": [
+  {
+   "version": "0.50",
+   "neu": "Euer eigener Hangar: Boden, Wände und Decke rund ums Shuttle baut und färbt ihr jetzt wie überall. Das Shuttle steht, wo ihr wollt, und braucht nur freie Bahn zur neuen Flugluke in der Außenwand. Mit T hebt ihr in der Halle ab und fliegt selbst hinaus, zurück in der Halle landet ihr mit E, wo ihr gerade seid. Alte Shuttles starten weiter nach oben, bis ihr sie versetzt."
+  },
   {
    "version": "0.49",
    "neu": "Gemeinsam selbst steuern: Wer zuerst einsteigt, fliegt, die anderen sind dabei und können draußen aussteigen. Lampen leuchten durch Galerien auf das andere Deck. Beim Abbauen seht ihr, was ihr bekommt. Tab-Menü fast bildschirmgroß, Farben mit freier Maus aussuchen, Plätze 1 bis 9 selbst belegen, 8 neue Muster mit Fliesen, 10 neue Farben. Der Rand um die Anzeigen ist weg."
@@ -119,9 +123,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78304616,
- "sha256": "3c8fc7d9f557f7b9393109c88fdbbe0acfd73e41ae6cb6454cdf6acf3b26d11a",
- "anleitung": "ad0a683dca1e35ea96f0cce3bbf4a2f22af1ee1b7d5b0fa9bed74ed54039116d",
+ "groesse": 78328872,
+ "sha256": "be72421545d93e0292d4d17b0fef9d3abab602d334b69cddbc880173fe5164a2",
+ "anleitung": "40307e8bd9746604517f2ec646dc001b87ba875142924114129422f8273f6e07",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -195,8 +199,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "891a6dd8ac4268dbcc9bc50d8be55650b1bba44ea4976435311a6f9ecc12320c",
-  "2d6f4b93e2977e7e38d4d1db4341db5a020b9dd1e921bade09cc79b48545d32e",
-  "a1c1df882624ab5cedf0344a7d7804f973f61705feb36d74a07413925aace8fe"
+  "a569ef0880953690a392d935ea8109291b77a921146b1a44178ed189ad4c2a24",
+  "d3ed88a98ca2ca6899380cf77474ea7dcb839b106e6624c83fdc9c3b7211d0e8",
+  "79c00bb6994ea1c35fb104e4de2a44813d0e8ba93d768df8b9a97df8d3740019"
  ]
 }
