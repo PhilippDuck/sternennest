@@ -1,7 +1,11 @@
 {
- "version": "0.38",
- "neu": "Schräge Wände! Im Bauplan unter „Schiff“ schneidet ihr Außenecken schräg ab, füllt Nischen halb auf oder teilt Räume mit einer schrägen Wand. Zieht schräg, um lange Wände zu bauen. Rechtsklick nimmt sie wieder weg. Bilder, Farbe und Möbel passen sich der Schräge an. Türen und Fenster bleiben vorerst in geraden Wänden.",
+ "version": "0.39",
+ "neu": "Fenster passen jetzt auch in schräge Wände: „Fenster“ wählen und auf die schräge Wand klicken oder an ihr entlang ziehen. Auf der Sternenkarte steht ein Fähnchen an jedem Planeten, auf dem ihr schon wart, und ein Stern, wenn ihr dort alles gefunden habt. Bauplan-Pakete im All kommen öfter, etwa alle 10 bis 15 Minuten.",
  "verlauf": [
+  {
+   "version": "0.39",
+   "neu": "Fenster passen jetzt auch in schräge Wände: „Fenster“ wählen und auf die schräge Wand klicken oder an ihr entlang ziehen. Auf der Sternenkarte steht ein Fähnchen an jedem Planeten, auf dem ihr schon wart, und ein Stern, wenn ihr dort alles gefunden habt. Bauplan-Pakete im All kommen öfter, etwa alle 10 bis 15 Minuten."
+  },
   {
    "version": "0.38",
    "neu": "Schräge Wände! Im Bauplan unter „Schiff“ schneidet ihr Außenecken schräg ab, füllt Nischen halb auf oder teilt Räume mit einer schrägen Wand. Zieht schräg, um lange Wände zu bauen. Rechtsklick nimmt sie wieder weg. Bilder, Farbe und Möbel passen sich der Schräge an. Türen und Fenster bleiben vorerst in geraden Wänden."
@@ -75,9 +79,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78113128,
- "sha256": "4c4388b96d8630452cd5a6a77d724565c73463a5dbf53039c8dde9589488ff91",
- "anleitung": "90498d97644c793896452d098a7e7d44f7c274d22a1245d9df83784c00cfcb26",
+ "groesse": 78115944,
+ "sha256": "6492c1bb3e59b1c94535c1ee4add456f224c86613607ab700b9ab18f6b085fd8",
+ "anleitung": "c4e2eb2fe753c918d9c323a8e918b694a41e077113feef4e061c145bb469595c",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -151,8 +155,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "dab4b2ca493344b1fc96fdf7a6c398efbaa3242351e8fe51d1fc53f63b992480",
-  "4bfd791f42f03f23022692fe0a66274aa0b31e4885814463ce5a2c5817272cc2",
-  "1ed2db50aa0bb5ce7e76c797e5e2257be286d279c4a6f9b1e295ce7d976b86ba"
+  "206f6c0301f9d09cec4de422b9ff97cccc41852e7cb6b36fd1d77430fa99cfcc",
+  "101e5e42f0e9d77190c910a06a096a45dfd49efc81db4fd9a808cde01cd89e05",
+  "a994b985e8f0aeefdd8c24ba0e31c0a0d82147d4315e83bef0e424fee33c7916"
  ]
 }
