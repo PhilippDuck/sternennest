@@ -1,7 +1,11 @@
 {
- "version": "0.43",
- "neu": "An Bord gibt es keine fremden Schatten mehr. Trümmer, Shuttles und Drohnen draußen und Figuren auf dem Deck darüber werfen drinnen keinen Schatten mehr. Möbel, Aliens und ihr selbst schon.",
+ "version": "0.44",
+ "neu": "Schrott kommt nur noch mit dem Multiwerkzeug mit, auch kleine Teile brauchen einen kurzen Augenblick. Das Shuttle sammelt ohne Abbaulaser nichts ein. Unten seht ihr, wie viel Leitung schon draußen ist: Kurz vor dem Ende wird die Anzeige orange, dann rot. Geht es nicht weiter, steht es groß im Bild, mit einem Tipp, was hilft.",
  "verlauf": [
+  {
+   "version": "0.44",
+   "neu": "Schrott kommt nur noch mit dem Multiwerkzeug mit, auch kleine Teile brauchen einen kurzen Augenblick. Das Shuttle sammelt ohne Abbaulaser nichts ein. Unten seht ihr, wie viel Leitung schon draußen ist: Kurz vor dem Ende wird die Anzeige orange, dann rot. Geht es nicht weiter, steht es groß im Bild, mit einem Tipp, was hilft."
+  },
   {
    "version": "0.43",
    "neu": "An Bord gibt es keine fremden Schatten mehr. Trümmer, Shuttles und Drohnen draußen und Figuren auf dem Deck darüber werfen drinnen keinen Schatten mehr. Möbel, Aliens und ihr selbst schon."
@@ -95,9 +99,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78177040,
- "sha256": "24c3c6bd1831f7e2ce5b00b0225b3d2b421223b2a693b6ffe5787f80a8963f71",
- "anleitung": "c3cb04c370f24a92789c1e2789e4f5b227344eab2d4b2f0a774bd0bc1cbab020",
+ "groesse": 78179456,
+ "sha256": "f6b9f4fd06eda29c6601be80f6c9dbdac0c1ec2169ceb7ff88e94eb7d8a0ad72",
+ "anleitung": "55f04de6013ffc4051b80d20ea657f25e576eb3a015ea73f0ab997fc1d335729",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -171,8 +175,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "da1850e53d59875fdf6006f74fc54d6611d4ebcba217138b3deb66e77c82d817",
-  "a424eb1caa7165a6e27fafc83939e5904c7d81d4f0980417cd11e823d88c2c66",
-  "834ef4a569550b533b539fe6761fc89176706d2a71c79a57b44b2feff0729185"
+  "232ad7a2d4ff02340cc8a80ebd8c9f784f3d7f153c7a95a5f74848b721a56447",
+  "21ec944214b21ce882c9a3eafd16f6d0e9f8f4d67dae5e6604ae92bbb7e41f00",
+  "bd1f12e2bd52044fe00ffe1fc20fdc9a5ac2128f2f417d377e55b7c3da024aed"
  ]
 }
