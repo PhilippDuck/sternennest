@@ -1,7 +1,11 @@
 {
- "version": "0.46",
- "neu": "Licht an Bord: Räume ohne Lampe sind jetzt dämmrig, auch auf eurem Schiff. L schaltet die Taschenlampe an. Glühbirne, Notlicht, Hänge- und Stehlampe und der Lichtschalter (F, Alle Teile, Licht) sind sofort da, vier neue Lampen findet ihr als seltene Baupläne. Im Hellen wachsen Pflanzen und arbeiten Aliens schneller.",
+ "version": "0.47",
+ "neu": "Decken streichen: Mit F und Farbe (C) färbt ihr jetzt auch die Decke, ein Feld oder den ganzen Raum, auch mit Mustern. Die dunkle blaue Oberfläche ist wieder da, jetzt mit feiner heller Kontur. Die Taschenlampe blendet auf hellen Wänden nicht mehr.",
  "verlauf": [
+  {
+   "version": "0.47",
+   "neu": "Decken streichen: Mit F und Farbe (C) färbt ihr jetzt auch die Decke, ein Feld oder den ganzen Raum, auch mit Mustern. Die dunkle blaue Oberfläche ist wieder da, jetzt mit feiner heller Kontur. Die Taschenlampe blendet auf hellen Wänden nicht mehr."
+  },
   {
    "version": "0.46",
    "neu": "Licht an Bord: Räume ohne Lampe sind jetzt dämmrig, auch auf eurem Schiff. L schaltet die Taschenlampe an. Glühbirne, Notlicht, Hänge- und Stehlampe und der Lichtschalter (F, Alle Teile, Licht) sind sofort da, vier neue Lampen findet ihr als seltene Baupläne. Im Hellen wachsen Pflanzen und arbeiten Aliens schneller."
@@ -107,9 +111,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78231360,
- "sha256": "a10acb2e89ced37947d37af6f4a2130f20f086c20d5a1ecef1a861c87bda0b1d",
- "anleitung": "206e2d293684a0cb37b59cca113effee94b795357a52d087bcc4665abf59e34f",
+ "groesse": 78233984,
+ "sha256": "5b2ad7d230375e33f99ea939342e3e11e7de1ad414e96059c6d0acc7df02e032",
+ "anleitung": "6b17182614cf709514550559b61a9338bd585803d9d82876d370efd3c1824366",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -183,8 +187,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "4d0596fbb3fb724432062cf0407f5a76cf59cf00dd2e289b6d3dd0b7396af091",
-  "c862d73c52619a49dd0057eac331a85234cf9605ab393a4454b2e5f8ef191228",
-  "21e0c57eb0e6f3b3b508dc6cf63c1e9979e5cf402c9d20ea8f4663c129d73b44"
+  "e58d8e90c65f382f230eea1c47bc12f6d4d244bf6ff523e38b3eb40975aa25da",
+  "6c126d58fbfb6ed51ebcf0a9eac63991e4ab729fd98fa71cfef43f28cbdd6608",
+  "aaec795219dc4e36db5cbcb28b3d8f0efd22d926ccb4fff702b8e422b9f60453"
  ]
 }
