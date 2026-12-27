@@ -1,7 +1,19 @@
 {
- "version": "0.62",
- "neu": "Shuttle und Multiwerkzeug sind jetzt gleich schnell: Der Abbaulaser wird nur noch einmal eingebaut. Verbessert ihr Kraft, Reichweite oder Sauger, gilt das auch am Shuttle. Schon gekaufte weitere Laserstufen liegen als Material wieder in eurem Lager.",
+ "version": "0.64",
+ "neu": "Büro und Malen: 35 neue Dekosachen, zum Beispiel PC, Laptop, Drucker, zwei Tischlampen, Stifte, Schere, Tuschkasten, Papier, Pinnwand, Kalender und Whiteboard. Fast alles ist gleich da, sechs Teile findet ihr als Baupläne. Mit Farbe (C) färbt ihr sie.",
  "verlauf": [
+  {
+   "version": "0.64",
+   "neu": "Büro und Malen: 35 neue Dekosachen, zum Beispiel PC, Laptop, Drucker, zwei Tischlampen, Stifte, Schere, Tuschkasten, Papier, Pinnwand, Kalender und Whiteboard. Fast alles ist gleich da, sechs Teile findet ihr als Baupläne. Mit Farbe (C) färbt ihr sie."
+  },
+  {
+   "version": "0.63.1",
+   "neu": "Baugeräusche hört jetzt nur noch, wer gerade baut: Bauen, Einrichten, Streichen, Abreißen, Lichtschalter und Verbessern. Eure Mitspieler hören davon nichts mehr. Schritte, Türen, Abbauen, Fangen und Alarm hören weiterhin alle."
+  },
+  {
+   "version": "0.63",
+   "neu": "Neu: der Alien-Scanner. Drückt auf einem Planeten X, dann zeigen Kompass und rosa Lichtsäulen, wo Rassen leben, die euch noch fehlen. Unter Tab, Sammlung, Alienrassen seht ihr für jeden Planeten, welche Rassen ihr habt und welche nicht. Im Abenteuer gibt es ihn nach dem Abwehrlaser."
+  },
   {
    "version": "0.62",
    "neu": "Shuttle und Multiwerkzeug sind jetzt gleich schnell: Der Abbaulaser wird nur noch einmal eingebaut. Verbessert ihr Kraft, Reichweite oder Sauger, gilt das auch am Shuttle. Schon gekaufte weitere Laserstufen liegen als Material wieder in eurem Lager."
@@ -203,9 +215,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78539168,
- "sha256": "22c203ad211410e8bb68f4a7fc4fba353be238ba2f9662632eb52f3532b3b13c",
- "anleitung": "cb963b80c7ce8d246da7aafcb72706cc8b66ef9e115a7b315be9036eec7cd12c",
+ "groesse": 78592352,
+ "sha256": "09c93e068650b1ae3aed8486d5b4bb132fb7b0a7e8784949239cddffebf77753",
+ "anleitung": "b7243e3ecca8399eafe46022cf312aeb2c55130d181a895439be35ad44d0c189",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -279,8 +291,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b0472afb81cb176551a35c20c9bfb79154023a0a75a7ddf000872e03522bbbb5",
-  "8ebf2279b15181a6443c09ee190da72d044c42435b79e077b13d12c99ad8c9f7",
-  "d1de231546cb1937f1ede2a9b3e198d229fab2ca3f37c8b3383b45161f29a841"
+  "ed926b547d7d33e1066190b69aa4a3432dfa1c61235b75869f89e3deea7e1f5b",
+  "cab213154002e203524640cc12cfa6a7e1d157fe716c4e523b3370aeecec5eec",
+  "61e8ca820dbd02b2c94ed0dba6c41bd153457b585977e314caf7ae68ef6cffa1"
  ]
 }
