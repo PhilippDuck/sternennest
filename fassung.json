@@ -1,7 +1,11 @@
 {
- "version": "0.60",
- "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin.",
+ "version": "0.61",
+ "neu": "Lagerregale stapeln: Zeigt mit einem Lager auf ein anderes, mit F oder im Bauplan, dann kommt es obendrauf. Zwei passen übereinander und brauchen nur den Platz von einem. Jedes zählt voll und hat seine eigene Stufe.",
  "verlauf": [
+  {
+   "version": "0.61",
+   "neu": "Lagerregale stapeln: Zeigt mit einem Lager auf ein anderes, mit F oder im Bauplan, dann kommt es obendrauf. Zwei passen übereinander und brauchen nur den Platz von einem. Jedes zählt voll und hat seine eigene Stufe."
+  },
   {
    "version": "0.60",
    "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin."
@@ -191,9 +195,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78531808,
- "sha256": "9ec41d1311985d29a28620d47c65bc045ce8c67e70e7dba0ff048d2bc75e036f",
- "anleitung": "760b2933145c161d6a281259df95df17c630b5650b2f4df0d09a3efb2ef4936a",
+ "groesse": 78538752,
+ "sha256": "20449cedbd390dbc3c2fa6ed427aac76d5dabc1eb34f07c2d61b111db7cc2adb",
+ "anleitung": "ebe33b75f46c19aef376b82a2cc531433a0e05ecc8c19c4275fd1a078841fdf9",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -267,8 +271,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b5124735ca9f5b6fd1d864bbff9d94c150d0f2aca3faf2da76a2975fec79c3cf",
-  "973c8a83751f969fcdfa36267d4d1fbaabbe5b26594aaacc17c5affd49486d8a",
-  "a161827c52f7c38289aadd2b5ce8b431ca00a3ddc3405fd5b7bd3e1b1b98eee4"
+  "35355aa5e9bdebce6d9234d56fb584b654ed28624787943c72d3d5a1fdbfd9a0",
+  "9d3658df4937e9b02e347a82b09bbbe3819563d7f76e43591a1c0848d07cc074",
+  "573885aee55672709aa7e19bb41daa2bba2b0aa6618cf4cfc299a74aa615984e"
  ]
 }
