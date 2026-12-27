@@ -1,7 +1,11 @@
 {
- "version": "0.57.2",
- "neu": "Treppen im Baumenü sind klarer: Treppenstile seht ihr erst, wenn ihr Treppen bauen könnt. Sie heißen jetzt „Aussehen fertiger Treppen“, und der Hinweis sagt, wie ihr eine neue Treppe baut.",
+ "version": "0.57.3",
+ "neu": "Im Bauplan seht ihr jetzt immer, wie viele Felder euer Schiff noch wachsen darf. Beim Ziehen steht an der Maus, wie viele danach noch frei sind. Zieht ihr an eurer Kabine, zählt die Anzeige deren Felder.",
  "verlauf": [
+  {
+   "version": "0.57.3",
+   "neu": "Im Bauplan seht ihr jetzt immer, wie viele Felder euer Schiff noch wachsen darf. Beim Ziehen steht an der Maus, wie viele danach noch frei sind. Zieht ihr an eurer Kabine, zählt die Anzeige deren Felder."
+  },
   {
    "version": "0.57.2",
    "neu": "Treppen im Baumenü sind klarer: Treppenstile seht ihr erst, wenn ihr Treppen bauen könnt. Sie heißen jetzt „Aussehen fertiger Treppen“, und der Hinweis sagt, wie ihr eine neue Treppe baut."
@@ -163,9 +167,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78490232,
- "sha256": "88e4978e239a1d100191582f3c0b7888c1874222d473cdd0875c4c46b6089cdc",
- "anleitung": "2e05f55ed8293842e3c738933da3664dcfcfe9257230ba4129330b465fa361e9",
+ "groesse": 78492632,
+ "sha256": "4b2c8290537bf2352ed9d159f97ef6c7965c387cf7560e8985ead67cff0f676b",
+ "anleitung": "84e6ff34462c2ce33382b982a147bd67ac4401fda20e1b713c2e5d311d29269c",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -239,8 +243,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "a8ef74bfc66eb19edb4a87c0a8604e2a8b4467c2d61dcc807d69383510577599",
-  "272bd67f1eeffcd9832ceabc9cf79649be68cef81c922f7476935fd34a01ee7c",
-  "df8805ca48ea66755a3d311a26a94ec80316d26704f37488bae6305a32fc5ce5"
+  "70dee4d8baff096d11bcf5866582603fd0a38c80ee61802e142fcc044eb70f6e",
+  "5d17475a0ab0fb031b05cd101d2a1d121cde63d068ba034951427129f3eee560",
+  "a0c4162dba032113a0b1f13bfb921157f82bb40cf6d50769a6a6cdcfe2ec53b1"
  ]
 }
