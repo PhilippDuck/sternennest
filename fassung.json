@@ -1,7 +1,11 @@
 {
- "version": "0.57.3",
- "neu": "Im Bauplan seht ihr jetzt immer, wie viele Felder euer Schiff noch wachsen darf. Beim Ziehen steht an der Maus, wie viele danach noch frei sind. Zieht ihr an eurer Kabine, zählt die Anzeige deren Felder.",
+ "version": "0.57.4",
+ "neu": "Die Ausstiegsluke wirft keinen Schatten mehr auf den Boden, auch die Kapsel auf dem Dach nicht.",
  "verlauf": [
+  {
+   "version": "0.57.4",
+   "neu": "Die Ausstiegsluke wirft keinen Schatten mehr auf den Boden, auch die Kapsel auf dem Dach nicht."
+  },
   {
    "version": "0.57.3",
    "neu": "Im Bauplan seht ihr jetzt immer, wie viele Felder euer Schiff noch wachsen darf. Beim Ziehen steht an der Maus, wie viele danach noch frei sind. Zieht ihr an eurer Kabine, zählt die Anzeige deren Felder."
@@ -167,9 +171,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78492632,
- "sha256": "4b2c8290537bf2352ed9d159f97ef6c7965c387cf7560e8985ead67cff0f676b",
- "anleitung": "84e6ff34462c2ce33382b982a147bd67ac4401fda20e1b713c2e5d311d29269c",
+ "groesse": 78492744,
+ "sha256": "2d8015602be88b5cbbb312b30e4e54c578e07274af588ce5d9498e6510e6c103",
+ "anleitung": "9a57d62c42de36fee54da729f5e4eb8f20dcc498028e9671992e6b70ced63617",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -243,8 +247,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "70dee4d8baff096d11bcf5866582603fd0a38c80ee61802e142fcc044eb70f6e",
-  "5d17475a0ab0fb031b05cd101d2a1d121cde63d068ba034951427129f3eee560",
-  "a0c4162dba032113a0b1f13bfb921157f82bb40cf6d50769a6a6cdcfe2ec53b1"
+  "29e773928254a0d0c51ee40ed9633416ec82c5d4f3213a01761816c9d3fd8fd5",
+  "72eb714b2f2af530edfb5e6b1a23b77f895527070b2838d3fc1ad3ec3aedf59f",
+  "36dc08130ead1818064c5a4bd1da3615ccb146866f7556f3c75f84715fb47694"
  ]
 }
