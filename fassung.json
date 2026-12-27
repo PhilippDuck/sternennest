@@ -1,7 +1,15 @@
 {
- "version": "0.55",
- "neu": "Riesenasteroiden! Fliegt mit dem Shuttle hin, landet mit E und bohrt euch hinein. Innen warten Erz, Kristalle, Höhlen und manchmal ein Alien-Ei. Das Shuttle kommt anfangs 430 Meter weit, bessere Antriebe gibt es ab Schiffsstufe 3 in der Werkstatt. Drohnen bleiben jetzt nah am Schiff und sammeln dort Erzbrocken und Schrott.",
+ "version": "0.56",
+ "neu": "Schiffsstufen und Handarbeit: Jede Schiffsstufe trägt im Abenteuer nur so viele Felder, Kabinen zählen nicht. Schmelzofen und Reaktor bedient ihr mit E selbst: Zelle holen, Erz einfüllen, Barren herausnehmen. Anfangs arbeitet nur ein Alien mit, je Stufe mehr, jedes in seinem Beruf. Die übrigen machen Pause. Hangar ab Stufe 2. Was schon steht, bleibt stehen. Freies Bauen bleibt ohne Grenzen.",
  "verlauf": [
+  {
+   "version": "0.56",
+   "neu": "Schiffsstufen und Handarbeit: Jede Schiffsstufe trägt im Abenteuer nur so viele Felder, Kabinen zählen nicht. Schmelzofen und Reaktor bedient ihr mit E selbst: Zelle holen, Erz einfüllen, Barren herausnehmen. Anfangs arbeitet nur ein Alien mit, je Stufe mehr, jedes in seinem Beruf. Die übrigen machen Pause. Hangar ab Stufe 2. Was schon steht, bleibt stehen. Freies Bauen bleibt ohne Grenzen."
+  },
+  {
+   "version": "0.55.1",
+   "neu": "Acht Alien-Familien mit eigener Gestalt und eigenem Gang: Schlange, Schildkröte, Qualle, Käfer, Vogel, Fels, Zottel und Drachling. Man sieht jedem Alien an, was es gut kann, zum Beispiel an Kisten, Flammen oder Antennen. Beim Züchten gibt es Mischlinge und seltene Einzelstücke. Eure bisherigen Aliens bleiben, wie sie sind."
+  },
   {
    "version": "0.55",
    "neu": "Riesenasteroiden! Fliegt mit dem Shuttle hin, landet mit E und bohrt euch hinein. Innen warten Erz, Kristalle, Höhlen und manchmal ein Alien-Ei. Das Shuttle kommt anfangs 430 Meter weit, bessere Antriebe gibt es ab Schiffsstufe 3 in der Werkstatt. Drohnen bleiben jetzt nah am Schiff und sammeln dort Erzbrocken und Schrott."
@@ -143,9 +151,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78428872,
- "sha256": "46a1096e8fbe0c9f8a5b1cff4cf09422591292cf50124256566041bdef783294",
- "anleitung": "c61ec9aa8cf3c81695643cc8661ca4f14dbbda9a7a4a725055df43d012334ae6",
+ "groesse": 78478832,
+ "sha256": "e8190d861b1eb072d05d25106e21bd864ca203bbae8933c85f05e8146e6726f1",
+ "anleitung": "ea6dc2b5ccb348727ffa6726c3beface418ed26396c943645827b8619901403d",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -219,8 +227,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7bc5fe3f5a081328cea8bfc30ef3a70c7c1fccae9d1637725f3ab5f845e39144",
-  "2a493b95d3052c23731d73b75d44b7f81d9181ecccc4e1bed974fe2e8c8ea961",
-  "566f4a825b03e9f4b94ed379d7c24f94a774ba2e58c42f5e63322aa4e4fff04e"
+  "4e3833154c1d0622f36341498dcc2f61e152ba8e273e93c12df9ebaa7db61605",
+  "43572bc9a3c3b48c968bccd36307ac1ab4e18bd3f456050c5dd092b72863d0de",
+  "4d019c6898a728c552a8c2e8139c39bed3cd8a0bbf38961e789383fe5bc04615"
  ]
 }
