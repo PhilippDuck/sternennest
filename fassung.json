@@ -1,7 +1,11 @@
 {
- "version": "0.57.4",
- "neu": "Die Ausstiegsluke wirft keinen Schatten mehr auf den Boden, auch die Kapsel auf dem Dach nicht.",
+ "version": "0.58",
+ "neu": "Türen streichen: Mit F und C auf eine Tür schauen und klicken, auch mit Muster. Der Rahmen lässt sich weiter einzeln färben. Eine Kabinentür streicht nur, wem die Kabine gehört. Zwei Türen direkt nebeneinander flackern nicht mehr.",
  "verlauf": [
+  {
+   "version": "0.58",
+   "neu": "Türen streichen: Mit F und C auf eine Tür schauen und klicken, auch mit Muster. Der Rahmen lässt sich weiter einzeln färben. Eine Kabinentür streicht nur, wem die Kabine gehört. Zwei Türen direkt nebeneinander flackern nicht mehr."
+  },
   {
    "version": "0.57.4",
    "neu": "Die Ausstiegsluke wirft keinen Schatten mehr auf den Boden, auch die Kapsel auf dem Dach nicht."
@@ -171,9 +175,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78492744,
- "sha256": "2d8015602be88b5cbbb312b30e4e54c578e07274af588ce5d9498e6510e6c103",
- "anleitung": "9a57d62c42de36fee54da729f5e4eb8f20dcc498028e9671992e6b70ced63617",
+ "groesse": 78495048,
+ "sha256": "b83af76daa0d1c4a7b646f27d31cda48546b48cfe0ac98bb03ebfb416b78513c",
+ "anleitung": "0c017b0db2b38be1b68f61b4990a57439579f9f06bf9d074efdd47ee7d1b1b9b",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -247,8 +251,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "29e773928254a0d0c51ee40ed9633416ec82c5d4f3213a01761816c9d3fd8fd5",
-  "72eb714b2f2af530edfb5e6b1a23b77f895527070b2838d3fc1ad3ec3aedf59f",
-  "36dc08130ead1818064c5a4bd1da3615ccb146866f7556f3c75f84715fb47694"
+  "f36b062cd38d607d5a175523b97b53ce1d7c02421966c45f1789c1c33f33b01f",
+  "7673a37655258383897352ce555eee4e88c758d4459e65a7fdcb7075d494579d",
+  "deeb4ca2f87f73a5b709d2f3321bb034198f06a348322f7bc8344e15eab8972a"
  ]
 }
