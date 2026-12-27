@@ -1,7 +1,11 @@
 {
- "version": "0.63.1",
- "neu": "Baugeräusche hört jetzt nur noch, wer gerade baut: Bauen, Einrichten, Streichen, Abreißen, Lichtschalter und Verbessern. Eure Mitspieler hören davon nichts mehr. Schritte, Türen, Abbauen, Fangen und Alarm hören weiterhin alle.",
+ "version": "0.64",
+ "neu": "Büro und Malen: 35 neue Dekosachen, zum Beispiel PC, Laptop, Drucker, zwei Tischlampen, Stifte, Schere, Tuschkasten, Papier, Pinnwand, Kalender und Whiteboard. Fast alles ist gleich da, sechs Teile findet ihr als Baupläne. Mit Farbe (C) färbt ihr sie.",
  "verlauf": [
+  {
+   "version": "0.64",
+   "neu": "Büro und Malen: 35 neue Dekosachen, zum Beispiel PC, Laptop, Drucker, zwei Tischlampen, Stifte, Schere, Tuschkasten, Papier, Pinnwand, Kalender und Whiteboard. Fast alles ist gleich da, sechs Teile findet ihr als Baupläne. Mit Farbe (C) färbt ihr sie."
+  },
   {
    "version": "0.63.1",
    "neu": "Baugeräusche hört jetzt nur noch, wer gerade baut: Bauen, Einrichten, Streichen, Abreißen, Lichtschalter und Verbessern. Eure Mitspieler hören davon nichts mehr. Schritte, Türen, Abbauen, Fangen und Alarm hören weiterhin alle."
@@ -211,9 +215,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78561616,
- "sha256": "a64f4e6f2a254dda672d35a0f3f6e803440df3c2b1133eee4f6e67031b0410f8",
- "anleitung": "d486121c2ce92e1e0bfe2b756745a6dfbeda6f4ffd7bea6a95d296d9151606a8",
+ "groesse": 78592352,
+ "sha256": "09c93e068650b1ae3aed8486d5b4bb132fb7b0a7e8784949239cddffebf77753",
+ "anleitung": "b7243e3ecca8399eafe46022cf312aeb2c55130d181a895439be35ad44d0c189",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -287,8 +291,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "e4ac540ee2355c29f6e385984d2841f2bd1728fec7cf8863ac0490c58c79a0a8",
-  "1244fd5357b9e8add42a3b25a9692d6ebd3186d6322cbbfc70c48558ecddbdc9",
-  "a904479d013c0c0aa68a2ba496bb4453c8497b166e1cc916b5a76f4449dc9bc0"
+  "ed926b547d7d33e1066190b69aa4a3432dfa1c61235b75869f89e3deea7e1f5b",
+  "cab213154002e203524640cc12cfa6a7e1d157fe716c4e523b3370aeecec5eec",
+  "61e8ca820dbd02b2c94ed0dba6c41bd153457b585977e314caf7ae68ef6cffa1"
  ]
 }
