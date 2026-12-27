@@ -1,7 +1,11 @@
 {
- "version": "0.53",
- "neu": "Zehn neue Lampen: flache LED-Panels, LED-Leisten und Deckenlampen, die sich an schräge Decken anlegen, Wandleisten, Bodenleisten und Lampen für Werkstatt und Hangar. Ihr findet sie unter F, Alle Teile, Licht. Drei davon sind seltene Baupläne. Schilder können jetzt leuchten: anschauen, E drücken und auf die Glühbirne klicken.",
+ "version": "0.54",
+ "neu": "Im Bauplan (B) könnt ihr jetzt die Ansicht drehen: rechte Maustaste halten und ziehen. Zur Seite dreht, nach oben und unten neigt. So schaut ihr in jede Ecke. Es geht auch mit den Pfeiltasten und den Knöpfen oben links, \"Von oben\" stellt wieder gerade. Klicks treffen das, was ihr seht, auch schräg von der Seite.",
  "verlauf": [
+  {
+   "version": "0.54",
+   "neu": "Im Bauplan (B) könnt ihr jetzt die Ansicht drehen: rechte Maustaste halten und ziehen. Zur Seite dreht, nach oben und unten neigt. So schaut ihr in jede Ecke. Es geht auch mit den Pfeiltasten und den Knöpfen oben links, \"Von oben\" stellt wieder gerade. Klicks treffen das, was ihr seht, auch schräg von der Seite."
+  },
   {
    "version": "0.53",
    "neu": "Zehn neue Lampen: flache LED-Panels, LED-Leisten und Deckenlampen, die sich an schräge Decken anlegen, Wandleisten, Bodenleisten und Lampen für Werkstatt und Hangar. Ihr findet sie unter F, Alle Teile, Licht. Drei davon sind seltene Baupläne. Schilder können jetzt leuchten: anschauen, E drücken und auf die Glühbirne klicken."
@@ -135,9 +139,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78367504,
- "sha256": "4c331105f482e74e60437cd0e473855a17d85b4076e268f156d2367f11f063a1",
- "anleitung": "c38aafe44498b705c42ffea0b78212e8e3128f3bc580465664dbb00bbf2fdac2",
+ "groesse": 78382800,
+ "sha256": "804eeaebf948ecf36f109061af579da6c6aea7fafe7d167db36306f01b59d4a3",
+ "anleitung": "ab5c2e4e3f34640c862f02479df839293aec5f5cda01216332dc3e7f255116cc",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -211,8 +215,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "6d9c67041f8d10f1ac116b0dd64a5447ca321ad79a640651a3516b5b80b41ffd",
-  "b5296e89bdea87c36a89946e7dd9a9726be197660d428c2e5c2008263e0a15fa",
-  "25b93d50e450d2bb6efe205f1ea3708436563ac1d31f23bc49cdc5192368764b"
+  "611fa291be814727c84ed7f8af515c4248f104d19cb0203d444d1236decc9f3c",
+  "f2669304c818e502e81054df19b38c42626a899d144cfee97a39a5a6e7ac0c99",
+  "3632c95c4e36bd9b5381287d57a2e08b033fb66cba7cdc0d4e2b042683e83c57"
  ]
 }
