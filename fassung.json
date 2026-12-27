@@ -1,7 +1,11 @@
 {
- "version": "0.56",
- "neu": "Schiffsstufen und Handarbeit: Jede Schiffsstufe trägt im Abenteuer nur so viele Felder, Kabinen zählen nicht. Schmelzofen und Reaktor bedient ihr mit E selbst: Zelle holen, Erz einfüllen, Barren herausnehmen. Anfangs arbeitet nur ein Alien mit, je Stufe mehr, jedes in seinem Beruf. Die übrigen machen Pause. Hangar ab Stufe 2. Was schon steht, bleibt stehen. Freies Bauen bleibt ohne Grenzen.",
+ "version": "0.57",
+ "neu": "Echtes Lager im Abenteuer: In den Rucksack passen 40 Stück, das Shuttle hat einen Laderaum für 120. Eingeladen und ausgeladen wird von selbst. Jedes Lager an Bord bringt Platz, und in den Regalen seht ihr, wie voll es ist. Rucksack und Laderaum lassen sich in der Werkstatt vergrößern. Was ihr schon habt, bleibt erhalten. Freies Bauen bleibt ohne Grenzen.",
  "verlauf": [
+  {
+   "version": "0.57",
+   "neu": "Echtes Lager im Abenteuer: In den Rucksack passen 40 Stück, das Shuttle hat einen Laderaum für 120. Eingeladen und ausgeladen wird von selbst. Jedes Lager an Bord bringt Platz, und in den Regalen seht ihr, wie voll es ist. Rucksack und Laderaum lassen sich in der Werkstatt vergrößern. Was ihr schon habt, bleibt erhalten. Freies Bauen bleibt ohne Grenzen."
+  },
   {
    "version": "0.56",
    "neu": "Schiffsstufen und Handarbeit: Jede Schiffsstufe trägt im Abenteuer nur so viele Felder, Kabinen zählen nicht. Schmelzofen und Reaktor bedient ihr mit E selbst: Zelle holen, Erz einfüllen, Barren herausnehmen. Anfangs arbeitet nur ein Alien mit, je Stufe mehr, jedes in seinem Beruf. Die übrigen machen Pause. Hangar ab Stufe 2. Was schon steht, bleibt stehen. Freies Bauen bleibt ohne Grenzen."
@@ -151,9 +155,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78478832,
- "sha256": "e8190d861b1eb072d05d25106e21bd864ca203bbae8933c85f05e8146e6726f1",
- "anleitung": "ea6dc2b5ccb348727ffa6726c3beface418ed26396c943645827b8619901403d",
+ "groesse": 78489352,
+ "sha256": "38a9f2b64c6e39430a8011c4107e9c73fab2b0903a914017c99cf7806289b0fe",
+ "anleitung": "1ca2bd521549c93b5b2500beb90a90fe362c995eca9484b1b17fbd4a34447f2d",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -227,8 +231,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "4e3833154c1d0622f36341498dcc2f61e152ba8e273e93c12df9ebaa7db61605",
-  "43572bc9a3c3b48c968bccd36307ac1ab4e18bd3f456050c5dd092b72863d0de",
-  "4d019c6898a728c552a8c2e8139c39bed3cd8a0bbf38961e789383fe5bc04615"
+  "3a9af291d01dba02f5afc9038d1915d08dfb7ac3dc8673deaa80d62052363e65",
+  "4d19a38640e0a4a342c0ab1d15b2aee56849ae5b861e6558f4b9491524ef268a",
+  "6aba317b8c86f178396cafdf8e9919372b0bff2fe54c3af9fdcec0342d44db5b"
  ]
 }
