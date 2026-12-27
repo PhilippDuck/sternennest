@@ -1,7 +1,11 @@
 {
- "version": "0.60",
- "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin.",
+ "version": "0.61.1",
+ "neu": "Leitung in deiner Farbe: Draußen im All hat jede Leitung jetzt die Farbe ihres Spielers, so seht ihr sofort, wer wo hängt. Kurz vor dem Ende werden die hellen Streifen weiter gelb und dann rot.",
  "verlauf": [
+  {
+   "version": "0.61.1",
+   "neu": "Leitung in deiner Farbe: Draußen im All hat jede Leitung jetzt die Farbe ihres Spielers, so seht ihr sofort, wer wo hängt. Kurz vor dem Ende werden die hellen Streifen weiter gelb und dann rot."
+  },
   {
    "version": "0.60",
    "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin."
@@ -191,9 +195,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78531808,
- "sha256": "9ec41d1311985d29a28620d47c65bc045ce8c67e70e7dba0ff048d2bc75e036f",
- "anleitung": "760b2933145c161d6a281259df95df17c630b5650b2f4df0d09a3efb2ef4936a",
+ "groesse": 78538928,
+ "sha256": "f3a636c87c66f69b6ae713a43f6c7b1903e869267d358741d6797e3943c94bb5",
+ "anleitung": "b59fce8e6a3817672c826277318f9216a900eb90b4a920b583e7881ce483dfb6",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -267,8 +271,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b5124735ca9f5b6fd1d864bbff9d94c150d0f2aca3faf2da76a2975fec79c3cf",
-  "973c8a83751f969fcdfa36267d4d1fbaabbe5b26594aaacc17c5affd49486d8a",
-  "a161827c52f7c38289aadd2b5ce8b431ca00a3ddc3405fd5b7bd3e1b1b98eee4"
+  "0ca8d7d5e50ef66077ffefceb2b6119ca929d3deecfa9b80814276b349d90f9b",
+  "71dd7fdaf44456c7a30120ec174b1a9946a528803c1a5c72d1027042a08e7bf5",
+  "02244a1787363c97d82c97ac58169c9223158dd36849febf0ca800e323c86691"
  ]
 }
