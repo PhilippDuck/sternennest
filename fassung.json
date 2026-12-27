@@ -1,7 +1,15 @@
 {
- "version": "0.59",
- "neu": "Hinsetzen! Schaut einen Stuhl, Sessel, Hocker, ein Sofa oder Bett an und drückt E. Auf Sofa und Bank passen zwei nebeneinander, und die anderen sehen euch sitzen. Aufstehen: E oder einfach loslaufen. Aliens in Reichweite könnt ihr auch im Sitzen streicheln.",
+ "version": "0.59.2",
+ "neu": "Volles Lager: Passt etwas nicht mehr hinein, zeigt eine Karte, was noch in Rucksack und Laderaum wartet und wie ihr mehr Platz schafft. Knapp wird es ab 80 Prozent, dann steht es oben rechts. Sobald Platz ist, wird der Rest von selbst ausgeladen. Unterwegs seht ihr, was zu Hause nicht mehr passt.",
  "verlauf": [
+  {
+   "version": "0.59.2",
+   "neu": "Volles Lager: Passt etwas nicht mehr hinein, zeigt eine Karte, was noch in Rucksack und Laderaum wartet und wie ihr mehr Platz schafft. Knapp wird es ab 80 Prozent, dann steht es oben rechts. Sobald Platz ist, wird der Rest von selbst ausgeladen. Unterwegs seht ihr, was zu Hause nicht mehr passt."
+  },
+  {
+   "version": "0.59.1",
+   "neu": "Beim Abbauen füllt sich jetzt ein goldener Ring direkt um das Fadenkreuz. So seht ihr ohne Blick nach unten, wie weit der Brocken ist. Ist der Ring rundherum voll, habt ihr es geschafft."
+  },
   {
    "version": "0.59",
    "neu": "Hinsetzen! Schaut einen Stuhl, Sessel, Hocker, ein Sofa oder Bett an und drückt E. Auf Sofa und Bank passen zwei nebeneinander, und die anderen sehen euch sitzen. Aufstehen: E oder einfach loslaufen. Aliens in Reichweite könnt ihr auch im Sitzen streicheln."
@@ -179,9 +187,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78504288,
- "sha256": "be6fe310a799c705139b07edcb0bbbac26c1572cd8774fd709663478a88141cd",
- "anleitung": "e3039aa71a82a82842c82f349a9265f0fb685d164482f369d51d235d918d468a",
+ "groesse": 78504800,
+ "sha256": "d03e4fc1ad57278797e3548a0389be8cfaaba5874a5a75b5f49e83cb205be755",
+ "anleitung": "48e099b19114c8a75d880bde89f14d30298b190edd458d342c6186462c174684",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -255,8 +263,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "74098ca2f1ad7153be1363eb51dc0ebc69dfce702085ba908fe2b206c6467563",
-  "e0267f53aa56379eadd2864ce2bd4fc73fb442b213104f5860953a4d667088e6",
-  "7ebe74127d755078d8ed0dec819354fdc0a341c35820b7ed2cdcdff56d1665f9"
+  "04a1857fd56bd3357a64838d85ad1e31a4cf9fbcbe02d236ee0da2a9c02575df",
+  "782daf6ac45c25a5237e1a5846feb2dfe76d604ec32cc24af26004c30bcefa7e",
+  "4221c8ab792f3802c7708a75fa840ffbad5b5664b5add15be0cff945cf4ed756"
  ]
 }
