@@ -1,7 +1,11 @@
 {
- "version": "0.63",
- "neu": "Neu: der Alien-Scanner. Drückt auf einem Planeten X, dann zeigen Kompass und rosa Lichtsäulen, wo Rassen leben, die euch noch fehlen. Unter Tab, Sammlung, Alienrassen seht ihr für jeden Planeten, welche Rassen ihr habt und welche nicht. Im Abenteuer gibt es ihn nach dem Abwehrlaser.",
+ "version": "0.63.1",
+ "neu": "Baugeräusche hört jetzt nur noch, wer gerade baut: Bauen, Einrichten, Streichen, Abreißen, Lichtschalter und Verbessern. Eure Mitspieler hören davon nichts mehr. Schritte, Türen, Abbauen, Fangen und Alarm hören weiterhin alle.",
  "verlauf": [
+  {
+   "version": "0.63.1",
+   "neu": "Baugeräusche hört jetzt nur noch, wer gerade baut: Bauen, Einrichten, Streichen, Abreißen, Lichtschalter und Verbessern. Eure Mitspieler hören davon nichts mehr. Schritte, Türen, Abbauen, Fangen und Alarm hören weiterhin alle."
+  },
   {
    "version": "0.63",
    "neu": "Neu: der Alien-Scanner. Drückt auf einem Planeten X, dann zeigen Kompass und rosa Lichtsäulen, wo Rassen leben, die euch noch fehlen. Unter Tab, Sammlung, Alienrassen seht ihr für jeden Planeten, welche Rassen ihr habt und welche nicht. Im Abenteuer gibt es ihn nach dem Abwehrlaser."
@@ -207,9 +211,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78561552,
- "sha256": "2454a77177e7835b937ca1469c3378de3be387b96222c6bcd29ae331d78c634b",
- "anleitung": "49390d86a6d2fc80afc4722a8f3607e0074943127fbb5fc5963f4dbe14d6b9a6",
+ "groesse": 78561616,
+ "sha256": "a64f4e6f2a254dda672d35a0f3f6e803440df3c2b1133eee4f6e67031b0410f8",
+ "anleitung": "d486121c2ce92e1e0bfe2b756745a6dfbeda6f4ffd7bea6a95d296d9151606a8",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -283,8 +287,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "dc785be549f842abd58fe62cc57eac8ad67dc8b5eb22fcb985c7a4396fd86304",
-  "84e5dca48dce0573437fa384b7ae3694fb0088bf1e4a39e0d78a989e88a302af",
-  "3438eae34726dd1ce589836255d3ba5165a5301f2288b1177b71c536ec1c6240"
+  "e4ac540ee2355c29f6e385984d2841f2bd1728fec7cf8863ac0490c58c79a0a8",
+  "1244fd5357b9e8add42a3b25a9692d6ebd3186d6322cbbfc70c48558ecddbdc9",
+  "a904479d013c0c0aa68a2ba496bb4453c8497b166e1cc916b5a76f4449dc9bc0"
  ]
 }
