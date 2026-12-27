@@ -1,7 +1,11 @@
 {
- "version": "0.65",
- "neu": "Badezimmer: Toiletten, Wannen, Duschen, Whirlpool, Waschbecken, Waschmaschine und 22 Kleinteile wie Quietscheente, Seife und Spiegel. Mit E auf die Toilette setzen (sie spült beim Aufstehen), baden oder duschen, dann läuft das Wasser. Alles färbbar. Neun besondere Stücke findet ihr als Baupläne.",
+ "version": "0.65.1",
+ "neu": "Der Bauplan zeigt jetzt immer beides: wie viele Felder am Schiff und wie viele in eurer Kabine noch frei sind. Die Kabinen wachsen mit der Schiffsstufe, von 20 Feldern auf Stufe 1 bis 120 auf Stufe 8. Was schon größer ist, bleibt stehen. Beim freien Bauen gelten 120 Felder.",
  "verlauf": [
+  {
+   "version": "0.65.1",
+   "neu": "Der Bauplan zeigt jetzt immer beides: wie viele Felder am Schiff und wie viele in eurer Kabine noch frei sind. Die Kabinen wachsen mit der Schiffsstufe, von 20 Feldern auf Stufe 1 bis 120 auf Stufe 8. Was schon größer ist, bleibt stehen. Beim freien Bauen gelten 120 Felder."
+  },
   {
    "version": "0.65",
    "neu": "Badezimmer: Toiletten, Wannen, Duschen, Whirlpool, Waschbecken, Waschmaschine und 22 Kleinteile wie Quietscheente, Seife und Spiegel. Mit E auf die Toilette setzen (sie spült beim Aufstehen), baden oder duschen, dann läuft das Wasser. Alles färbbar. Neun besondere Stücke findet ihr als Baupläne."
@@ -235,9 +239,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78700080,
- "sha256": "0f52158f830d00f0e929d3abe8df71534bbe4f38525d43a52a651918b610c2aa",
- "anleitung": "d5d803f53915d3ced6f3c19a6949701e50b4504257b12c651bd292da46dee863",
+ "groesse": 78701024,
+ "sha256": "2159ad051a6deed8ddb323754a1abf6f0a45f410795ba39f5e79a9cd4f6b6850",
+ "anleitung": "a54461929d17994dfeca432c75bd8e49b9f6950b33d53bc5be215e8160a6c30e",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -311,9 +315,9 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "d409adc86f681e8fdc4c16657a284e80eea9b62fb195b63bfca8e540b9ddf9b5",
-  "f00d42bfdfabc6adc33469372a8fdc7294c197e48a2df6ff7fa6478c9989290f",
-  "1c3beddfd60b06cfc6aae33fe79947b4f2d8554249c35147357ef9458883a943",
-  "32d61f498799a9b65b7f22ae432b4aa1608fcc966c1a4641243187fbbdb0e91f"
+  "b4efd90efa72bf201536832a8edeead05778b1993d5f91cb8e9516f5dd3c13a5",
+  "a5184ff73d85c9325f805331e467c70dde3244c502f292ad5e2b44db5e2fdd58",
+  "6cab6f8e7d0f08c7d8f614745401cc5dffa0be2d073c7e049346a17aa3c06d45",
+  "7da2a6698057e67d4667e30bcb72dff1b64969a3615be0856b2ba67cb81fa51f"
  ]
 }
