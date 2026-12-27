@@ -1,7 +1,11 @@
 {
- "version": "0.55",
- "neu": "Riesenasteroiden! Fliegt mit dem Shuttle hin, landet mit E und bohrt euch hinein. Innen warten Erz, Kristalle, Höhlen und manchmal ein Alien-Ei. Das Shuttle kommt anfangs 430 Meter weit, bessere Antriebe gibt es ab Schiffsstufe 3 in der Werkstatt. Drohnen bleiben jetzt nah am Schiff und sammeln dort Erzbrocken und Schrott.",
+ "version": "0.55.1",
+ "neu": "Acht Alien-Familien mit eigener Gestalt und eigenem Gang: Schlange, Schildkröte, Qualle, Käfer, Vogel, Fels, Zottel und Drachling. Man sieht jedem Alien an, was es gut kann, zum Beispiel an Kisten, Flammen oder Antennen. Beim Züchten gibt es Mischlinge und seltene Einzelstücke. Eure bisherigen Aliens bleiben, wie sie sind.",
  "verlauf": [
+  {
+   "version": "0.55.1",
+   "neu": "Acht Alien-Familien mit eigener Gestalt und eigenem Gang: Schlange, Schildkröte, Qualle, Käfer, Vogel, Fels, Zottel und Drachling. Man sieht jedem Alien an, was es gut kann, zum Beispiel an Kisten, Flammen oder Antennen. Beim Züchten gibt es Mischlinge und seltene Einzelstücke. Eure bisherigen Aliens bleiben, wie sie sind."
+  },
   {
    "version": "0.55",
    "neu": "Riesenasteroiden! Fliegt mit dem Shuttle hin, landet mit E und bohrt euch hinein. Innen warten Erz, Kristalle, Höhlen und manchmal ein Alien-Ei. Das Shuttle kommt anfangs 430 Meter weit, bessere Antriebe gibt es ab Schiffsstufe 3 in der Werkstatt. Drohnen bleiben jetzt nah am Schiff und sammeln dort Erzbrocken und Schrott."
@@ -143,9 +147,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78428872,
- "sha256": "46a1096e8fbe0c9f8a5b1cff4cf09422591292cf50124256566041bdef783294",
- "anleitung": "c61ec9aa8cf3c81695643cc8661ca4f14dbbda9a7a4a725055df43d012334ae6",
+ "groesse": 78471216,
+ "sha256": "a14efd0a17d263ed5125c9b62d6d778cec76c136084b35728f46c4c7498e94ea",
+ "anleitung": "c1eafa5dc63a84b5fe3d8c2ae68065f7afa8caf6d713d950ad1ec4ee27b0b4fc",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -219,8 +223,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7bc5fe3f5a081328cea8bfc30ef3a70c7c1fccae9d1637725f3ab5f845e39144",
-  "2a493b95d3052c23731d73b75d44b7f81d9181ecccc4e1bed974fe2e8c8ea961",
-  "566f4a825b03e9f4b94ed379d7c24f94a774ba2e58c42f5e63322aa4e4fff04e"
+  "c2ef5412aaf0d919ed3ed1c079f461d9695d8ea8040df581b89050f400fd97dd",
+  "d8f82caf7180f5efc5754198f10c16218b43a84641b945405c7e7122876aadd6",
+  "d2cb6d6cafdb41479f6fdb130d14dcd93c7624ce935e3d409bff21c2406433b2"
  ]
 }
