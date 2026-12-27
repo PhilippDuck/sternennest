@@ -1,7 +1,11 @@
 {
- "version": "0.54",
- "neu": "Im Bauplan (B) könnt ihr jetzt die Ansicht drehen: rechte Maustaste halten und ziehen. Zur Seite dreht, nach oben und unten neigt. So schaut ihr in jede Ecke. Es geht auch mit den Pfeiltasten und den Knöpfen oben links, \"Von oben\" stellt wieder gerade. Klicks treffen das, was ihr seht, auch schräg von der Seite.",
+ "version": "0.55",
+ "neu": "Riesenasteroiden! Fliegt mit dem Shuttle hin, landet mit E und bohrt euch hinein. Innen warten Erz, Kristalle, Höhlen und manchmal ein Alien-Ei. Das Shuttle kommt anfangs 430 Meter weit, bessere Antriebe gibt es ab Schiffsstufe 3 in der Werkstatt. Drohnen bleiben jetzt nah am Schiff und sammeln dort Erzbrocken und Schrott.",
  "verlauf": [
+  {
+   "version": "0.55",
+   "neu": "Riesenasteroiden! Fliegt mit dem Shuttle hin, landet mit E und bohrt euch hinein. Innen warten Erz, Kristalle, Höhlen und manchmal ein Alien-Ei. Das Shuttle kommt anfangs 430 Meter weit, bessere Antriebe gibt es ab Schiffsstufe 3 in der Werkstatt. Drohnen bleiben jetzt nah am Schiff und sammeln dort Erzbrocken und Schrott."
+  },
   {
    "version": "0.54",
    "neu": "Im Bauplan (B) könnt ihr jetzt die Ansicht drehen: rechte Maustaste halten und ziehen. Zur Seite dreht, nach oben und unten neigt. So schaut ihr in jede Ecke. Es geht auch mit den Pfeiltasten und den Knöpfen oben links, \"Von oben\" stellt wieder gerade. Klicks treffen das, was ihr seht, auch schräg von der Seite."
@@ -139,9 +143,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78382800,
- "sha256": "804eeaebf948ecf36f109061af579da6c6aea7fafe7d167db36306f01b59d4a3",
- "anleitung": "ab5c2e4e3f34640c862f02479df839293aec5f5cda01216332dc3e7f255116cc",
+ "groesse": 78428872,
+ "sha256": "46a1096e8fbe0c9f8a5b1cff4cf09422591292cf50124256566041bdef783294",
+ "anleitung": "c61ec9aa8cf3c81695643cc8661ca4f14dbbda9a7a4a725055df43d012334ae6",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -215,8 +219,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "611fa291be814727c84ed7f8af515c4248f104d19cb0203d444d1236decc9f3c",
-  "f2669304c818e502e81054df19b38c42626a899d144cfee97a39a5a6e7ac0c99",
-  "3632c95c4e36bd9b5381287d57a2e08b033fb66cba7cdc0d4e2b042683e83c57"
+  "7bc5fe3f5a081328cea8bfc30ef3a70c7c1fccae9d1637725f3ab5f845e39144",
+  "2a493b95d3052c23731d73b75d44b7f81d9181ecccc4e1bed974fe2e8c8ea961",
+  "566f4a825b03e9f4b94ed379d7c24f94a774ba2e58c42f5e63322aa4e4fff04e"
  ]
 }
