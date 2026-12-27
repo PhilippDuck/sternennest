@@ -1,7 +1,11 @@
 {
- "version": "0.52",
- "neu": "Die Taschenlampe denkt mit: In dunklen Räumen an Bord geht sie von selbst an und in hellen wieder aus. Mit L schaltet ihr sie weiter selbst. Wer sie im Dunkeln mit L ausmacht, hat Ruhe, bis er sie wieder anmacht.",
+ "version": "0.53",
+ "neu": "Zehn neue Lampen: flache LED-Panels, LED-Leisten und Deckenlampen, die sich an schräge Decken anlegen, Wandleisten, Bodenleisten und Lampen für Werkstatt und Hangar. Ihr findet sie unter F, Alle Teile, Licht. Drei davon sind seltene Baupläne. Schilder können jetzt leuchten: anschauen, E drücken und auf die Glühbirne klicken.",
  "verlauf": [
+  {
+   "version": "0.53",
+   "neu": "Zehn neue Lampen: flache LED-Panels, LED-Leisten und Deckenlampen, die sich an schräge Decken anlegen, Wandleisten, Bodenleisten und Lampen für Werkstatt und Hangar. Ihr findet sie unter F, Alle Teile, Licht. Drei davon sind seltene Baupläne. Schilder können jetzt leuchten: anschauen, E drücken und auf die Glühbirne klicken."
+  },
   {
    "version": "0.52",
    "neu": "Die Taschenlampe denkt mit: In dunklen Räumen an Bord geht sie von selbst an und in hellen wieder aus. Mit L schaltet ihr sie weiter selbst. Wer sie im Dunkeln mit L ausmacht, hat Ruhe, bis er sie wieder anmacht."
@@ -131,9 +135,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78358984,
- "sha256": "c5127aff895eeeb9af34e2896327e153bcbbed1e11708adfb738dec8601fc531",
- "anleitung": "e5fbd0c0d0e9263cd2196e6604ba9273dcf3590193a4791e427c1fba56136bf3",
+ "groesse": 78367504,
+ "sha256": "4c331105f482e74e60437cd0e473855a17d85b4076e268f156d2367f11f063a1",
+ "anleitung": "c38aafe44498b705c42ffea0b78212e8e3128f3bc580465664dbb00bbf2fdac2",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -207,8 +211,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "47a353be793bdf2d4ab401fe2f48e855bb7fd467af6402e30f53d381e1bd322a",
-  "de5857671c067eb968c645fa5777ff8fabbe1a53b5fe8494d88f5983a4d42507",
-  "cf17c939fc21af4b5f69e3c2700590f1c106fa917769ce354a90b676362f7e26"
+  "6d9c67041f8d10f1ac116b0dd64a5447ca321ad79a640651a3516b5b80b41ffd",
+  "b5296e89bdea87c36a89946e7dd9a9726be197660d428c2e5c2008263e0a15fa",
+  "25b93d50e450d2bb6efe205f1ea3708436563ac1d31f23bc49cdc5192368764b"
  ]
 }
