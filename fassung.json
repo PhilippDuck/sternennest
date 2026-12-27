@@ -1,7 +1,11 @@
 {
- "version": "0.59.1",
- "neu": "Beim Abbauen füllt sich jetzt ein goldener Ring direkt um das Fadenkreuz. So seht ihr ohne Blick nach unten, wie weit der Brocken ist. Ist der Ring rundherum voll, habt ihr es geschafft.",
+ "version": "0.59.2",
+ "neu": "Volles Lager: Passt etwas nicht mehr hinein, zeigt eine Karte, was noch in Rucksack und Laderaum wartet und wie ihr mehr Platz schafft. Knapp wird es ab 80 Prozent, dann steht es oben rechts. Sobald Platz ist, wird der Rest von selbst ausgeladen. Unterwegs seht ihr, was zu Hause nicht mehr passt.",
  "verlauf": [
+  {
+   "version": "0.59.2",
+   "neu": "Volles Lager: Passt etwas nicht mehr hinein, zeigt eine Karte, was noch in Rucksack und Laderaum wartet und wie ihr mehr Platz schafft. Knapp wird es ab 80 Prozent, dann steht es oben rechts. Sobald Platz ist, wird der Rest von selbst ausgeladen. Unterwegs seht ihr, was zu Hause nicht mehr passt."
+  },
   {
    "version": "0.59.1",
    "neu": "Beim Abbauen füllt sich jetzt ein goldener Ring direkt um das Fadenkreuz. So seht ihr ohne Blick nach unten, wie weit der Brocken ist. Ist der Ring rundherum voll, habt ihr es geschafft."
@@ -183,9 +187,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78505136,
- "sha256": "e3c39496c61781e8ea72788423ca987d6a534f70f7da9ab068e9c00709bfb63e",
- "anleitung": "75946e9de1ee5ad79455e9e3ca2d31dea2af3c82144feb819a7503d4fddc7fc1",
+ "groesse": 78504800,
+ "sha256": "d03e4fc1ad57278797e3548a0389be8cfaaba5874a5a75b5f49e83cb205be755",
+ "anleitung": "48e099b19114c8a75d880bde89f14d30298b190edd458d342c6186462c174684",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -259,8 +263,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "8374332d504dceb59484759209bb24bb628665428a3861349038736951a0bf55",
-  "3f13bd1a0dc0b42e417a85385d4a88f0d0e32df43e8773fbeb7d05d452c3559c",
-  "41e561a3fc1edab607dfa07ac58e56768c22742c9a142171588fede065b48676"
+  "04a1857fd56bd3357a64838d85ad1e31a4cf9fbcbe02d236ee0da2a9c02575df",
+  "782daf6ac45c25a5237e1a5846feb2dfe76d604ec32cc24af26004c30bcefa7e",
+  "4221c8ab792f3802c7708a75fa840ffbad5b5664b5add15be0cff945cf4ed756"
  ]
 }
