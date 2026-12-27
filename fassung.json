@@ -1,7 +1,11 @@
 {
- "version": "0.51",
- "neu": "Neue Maschinen: Lager, Werkbank, Schmelzofen, Reaktor, Triebwerk, Steuerpult, Handelspult, Drohnen-Dock, Abwehrlaser und Alien-Nest sehen jetzt nach dem aus, was sie tun. Am Triebwerk dreht sich der Lüfter, um den Reaktor kreisen Ringe, über dem Steuerpult schwebt ein Planet. Neue Handelspulte schauen beim Aufstellen gleich zu euch.",
+ "version": "0.52",
+ "neu": "Die Taschenlampe denkt mit: In dunklen Räumen an Bord geht sie von selbst an und in hellen wieder aus. Mit L schaltet ihr sie weiter selbst. Wer sie im Dunkeln mit L ausmacht, hat Ruhe, bis er sie wieder anmacht.",
  "verlauf": [
+  {
+   "version": "0.52",
+   "neu": "Die Taschenlampe denkt mit: In dunklen Räumen an Bord geht sie von selbst an und in hellen wieder aus. Mit L schaltet ihr sie weiter selbst. Wer sie im Dunkeln mit L ausmacht, hat Ruhe, bis er sie wieder anmacht."
+  },
   {
    "version": "0.51",
    "neu": "Neue Maschinen: Lager, Werkbank, Schmelzofen, Reaktor, Triebwerk, Steuerpult, Handelspult, Drohnen-Dock, Abwehrlaser und Alien-Nest sehen jetzt nach dem aus, was sie tun. Am Triebwerk dreht sich der Lüfter, um den Reaktor kreisen Ringe, über dem Steuerpult schwebt ein Planet. Neue Handelspulte schauen beim Aufstellen gleich zu euch."
@@ -127,9 +131,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78358360,
- "sha256": "85524ce1bd88371b61d1070458a18219c2fea31c230a67b0e051526413401ced",
- "anleitung": "d18d4f3302a8c63cf905a0e359406227d07227e35fe61563cc8d44c770355c4a",
+ "groesse": 78358984,
+ "sha256": "c5127aff895eeeb9af34e2896327e153bcbbed1e11708adfb738dec8601fc531",
+ "anleitung": "e5fbd0c0d0e9263cd2196e6604ba9273dcf3590193a4791e427c1fba56136bf3",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -203,8 +207,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "ce23ae48f9c5fc7b2ae85dfbd8c811fbc0cc1aabf8d3c5c7f89f36727dc2032e",
-  "13d25235aa3b231bcde0e0d3027e8336a963db29633a1ada987bf353dfc1866b",
-  "ef590fb48940b54c7ac409b4afd1dd9a27f5410cfea763e387328e4f460a3d8b"
+  "47a353be793bdf2d4ab401fe2f48e855bb7fd467af6402e30f53d381e1bd322a",
+  "de5857671c067eb968c645fa5777ff8fabbe1a53b5fe8494d88f5983a4d42507",
+  "cf17c939fc21af4b5f69e3c2700590f1c106fa917769ce354a90b676362f7e26"
  ]
 }
