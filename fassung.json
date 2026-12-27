@@ -1,7 +1,11 @@
 {
- "version": "0.58",
- "neu": "Türen streichen: Mit F und C auf eine Tür schauen und klicken, auch mit Muster. Der Rahmen lässt sich weiter einzeln färben. Eine Kabinentür streicht nur, wem die Kabine gehört. Zwei Türen direkt nebeneinander flackern nicht mehr.",
+ "version": "0.59",
+ "neu": "Hinsetzen! Schaut einen Stuhl, Sessel, Hocker, ein Sofa oder Bett an und drückt E. Auf Sofa und Bank passen zwei nebeneinander, und die anderen sehen euch sitzen. Aufstehen: E oder einfach loslaufen. Aliens in Reichweite könnt ihr auch im Sitzen streicheln.",
  "verlauf": [
+  {
+   "version": "0.59",
+   "neu": "Hinsetzen! Schaut einen Stuhl, Sessel, Hocker, ein Sofa oder Bett an und drückt E. Auf Sofa und Bank passen zwei nebeneinander, und die anderen sehen euch sitzen. Aufstehen: E oder einfach loslaufen. Aliens in Reichweite könnt ihr auch im Sitzen streicheln."
+  },
   {
    "version": "0.58",
    "neu": "Türen streichen: Mit F und C auf eine Tür schauen und klicken, auch mit Muster. Der Rahmen lässt sich weiter einzeln färben. Eine Kabinentür streicht nur, wem die Kabine gehört. Zwei Türen direkt nebeneinander flackern nicht mehr."
@@ -175,9 +179,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78495048,
- "sha256": "b83af76daa0d1c4a7b646f27d31cda48546b48cfe0ac98bb03ebfb416b78513c",
- "anleitung": "0c017b0db2b38be1b68f61b4990a57439579f9f06bf9d074efdd47ee7d1b1b9b",
+ "groesse": 78504288,
+ "sha256": "be6fe310a799c705139b07edcb0bbbac26c1572cd8774fd709663478a88141cd",
+ "anleitung": "e3039aa71a82a82842c82f349a9265f0fb685d164482f369d51d235d918d468a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -251,8 +255,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "f36b062cd38d607d5a175523b97b53ce1d7c02421966c45f1789c1c33f33b01f",
-  "7673a37655258383897352ce555eee4e88c758d4459e65a7fdcb7075d494579d",
-  "deeb4ca2f87f73a5b709d2f3321bb034198f06a348322f7bc8344e15eab8972a"
+  "74098ca2f1ad7153be1363eb51dc0ebc69dfce702085ba908fe2b206c6467563",
+  "e0267f53aa56379eadd2864ce2bd4fc73fb442b213104f5860953a4d667088e6",
+  "7ebe74127d755078d8ed0dec819354fdc0a341c35820b7ed2cdcdff56d1665f9"
  ]
 }
