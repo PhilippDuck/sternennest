@@ -1,7 +1,11 @@
 {
- "version": "0.64.2",
- "neu": "Spielzeit: Im Hauptmenü, bei allen Schiffen und im Pausemenü (Esc) seht ihr jetzt, wie lange ihr eure Welt schon spielt. Eure bisherige Zeit zählt mit.",
+ "version": "0.64.3",
+ "neu": "Wer arbeitet, bestimmt ihr alle: Jeder darf jedes Alien zur Arbeit oder in die Pause schicken, auch die der anderen, und es gilt die letzte Wahl. Ist alles belegt, löst das neue Alien ein anderes ab. Schickt ihr eines in die Pause, springt kein anderes mehr ein. Der Platz bleibt frei, bis ihr selbst jemanden schickt.",
  "verlauf": [
+  {
+   "version": "0.64.3",
+   "neu": "Wer arbeitet, bestimmt ihr alle: Jeder darf jedes Alien zur Arbeit oder in die Pause schicken, auch die der anderen, und es gilt die letzte Wahl. Ist alles belegt, löst das neue Alien ein anderes ab. Schickt ihr eines in die Pause, springt kein anderes mehr ein. Der Platz bleibt frei, bis ihr selbst jemanden schickt."
+  },
   {
    "version": "0.64.2",
    "neu": "Spielzeit: Im Hauptmenü, bei allen Schiffen und im Pausemenü (Esc) seht ihr jetzt, wie lange ihr eure Welt schon spielt. Eure bisherige Zeit zählt mit."
@@ -223,9 +227,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78597224,
- "sha256": "e45460464d113cb60b26f4f25eaf3a7b993153d9b3adb1dac84c5b621183b53b",
- "anleitung": "bf69d8e44ec66020227f023f135c118f26f843c889c756b4924fb134b6505d7f",
+ "groesse": 78599656,
+ "sha256": "f470e875a2fd129d79007808fe31f4114ad3cf4198174d2513d1651059c665e0",
+ "anleitung": "a7bcef3d2c3976a48b1b9fb85f1710a16045d511fbdd9656d89d40c3b9123608",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -299,8 +303,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "803351f40e16ef6a299815ddf3697d8f807fe0cb59ec84ef2966cc8446df4c6d",
-  "76203c9afd069116ea1498fa406237b8b85974b2b69ad5bc071a3db6f4de34c9",
-  "36809c33f791f4969122f6ebbc61811646833c081c3727f96ad63029029d9406"
+  "f6b9b98f8e07199281ceadb3724f80dfd51d4051042e6e038443aff519d2f496",
+  "834ca16be213009fdfbcd3ccb54a86e4001ee6a79e1b2ec2e626e1bc45ad63b8",
+  "505b90841182d486b460b0beaf6b00cba7e95943653bcb7af2845faaa0b21ddb"
  ]
 }
