@@ -1,7 +1,11 @@
 {
- "version": "0.66",
- "neu": "Hinlegen! Ins Kuschelzelt passen zwei, ins Iglu einer: anschauen und E drücken. In Betten und die Hängematte legt ihr euch mit R, mit E sitzt ihr wie bisher auf der Kante. Das Kuschelzelt hat jetzt innen mehr Platz und eine Lichterkette.",
+ "version": "0.66.1",
+ "neu": "Mehr zum Suchen: Bei Bad, Büro und Tischen ist das Einfache gleich da, alles Besondere findet ihr jetzt als Bauplan. Was zusammengehört, liegt in einem Paket, zum Beispiel Whirlpool, Quietscheente und Badeschiffchen. Was bei euch schon steht, bleibt stehen und baubar. Zwischen Treppe und Luftraum steht kein Geländer mehr.",
  "verlauf": [
+  {
+   "version": "0.66.1",
+   "neu": "Mehr zum Suchen: Bei Bad, Büro und Tischen ist das Einfache gleich da, alles Besondere findet ihr jetzt als Bauplan. Was zusammengehört, liegt in einem Paket, zum Beispiel Whirlpool, Quietscheente und Badeschiffchen. Was bei euch schon steht, bleibt stehen und baubar. Zwischen Treppe und Luftraum steht kein Geländer mehr."
+  },
   {
    "version": "0.66",
    "neu": "Hinlegen! Ins Kuschelzelt passen zwei, ins Iglu einer: anschauen und E drücken. In Betten und die Hängematte legt ihr euch mit R, mit E sitzt ihr wie bisher auf der Kante. Das Kuschelzelt hat jetzt innen mehr Platz und eine Lichterkette."
@@ -243,9 +247,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78703920,
- "sha256": "44638cf3b09c0039fff031bb88af720cfb35153fcae1100327241b6d99624d41",
- "anleitung": "5dcf8372c93787868a174c3e9468077c2c1250333edb8808ccf6ea1e9dcbd247",
+ "groesse": 78706464,
+ "sha256": "44fef3c9ec14a85260da49af63b4d2e2688a7b8e5749c4a092d40c87c01fb059",
+ "anleitung": "722201f2430e0a1acc4b17abffa1c458e59c15dbc49ed601840462293159df51",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -319,9 +323,9 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7f98d5cbfaab047f1e5a328581f150963fbd2078850b2a79c29737495c900606",
-  "82d50fb5d26d7c89cabcae1e688e483c55f74de862592e0c81b3ebab5ece1f5d",
-  "ecf58f7581a025a2f860889ad3e45871bcdc43b8fe3dbf8c5337a2d6eb254168",
-  "a704642d77543330f8d63786a2fca2aa39914eb6f2f37829d42ba9f35a36b9fa"
+  "628e78cb667e5e7609c1688a3031e9a60970d3cc835cf2b9c7c6ee7574dacfde",
+  "b49f40c7b12a50eba7f25a26f8fda07e8acd61608e8cc50b71868da8194710b1",
+  "ae275114525d4ac3b23d6624299e6eac07d19dfc1a3a8f5405be4271a4850468",
+  "05ad0653f1d1b2a68989520af51e1390180af3946e40493e0029e7afdb5bf1c8"
  ]
 }
