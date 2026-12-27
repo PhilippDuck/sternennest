@@ -1,7 +1,11 @@
 {
- "version": "0.64",
- "neu": "Büro und Malen: 35 neue Dekosachen, zum Beispiel PC, Laptop, Drucker, zwei Tischlampen, Stifte, Schere, Tuschkasten, Papier, Pinnwand, Kalender und Whiteboard. Fast alles ist gleich da, sechs Teile findet ihr als Baupläne. Mit Farbe (C) färbt ihr sie.",
+ "version": "0.64.1",
+ "neu": "Neu entdeckte Bauteile tragen jetzt ein rosa Schildchen \"Neu\", bis ihr sie zum ersten Mal selbst baut. Das zählt für jeden von euch einzeln. Zahlen an \"Alle Teile\" und an den Gruppen zeigen, wo etwas Neues wartet. Was es in eurem Spielstand schon gibt, ist nicht markiert.",
  "verlauf": [
+  {
+   "version": "0.64.1",
+   "neu": "Neu entdeckte Bauteile tragen jetzt ein rosa Schildchen \"Neu\", bis ihr sie zum ersten Mal selbst baut. Das zählt für jeden von euch einzeln. Zahlen an \"Alle Teile\" und an den Gruppen zeigen, wo etwas Neues wartet. Was es in eurem Spielstand schon gibt, ist nicht markiert."
+  },
   {
    "version": "0.64",
    "neu": "Büro und Malen: 35 neue Dekosachen, zum Beispiel PC, Laptop, Drucker, zwei Tischlampen, Stifte, Schere, Tuschkasten, Papier, Pinnwand, Kalender und Whiteboard. Fast alles ist gleich da, sechs Teile findet ihr als Baupläne. Mit Farbe (C) färbt ihr sie."
@@ -215,9 +219,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78592352,
- "sha256": "09c93e068650b1ae3aed8486d5b4bb132fb7b0a7e8784949239cddffebf77753",
- "anleitung": "b7243e3ecca8399eafe46022cf312aeb2c55130d181a895439be35ad44d0c189",
+ "groesse": 78595736,
+ "sha256": "82eef03ed719a764c4d2ce881f61e818de2812b84b218a383c33087a1dbb8bc9",
+ "anleitung": "9e54a3fffa8939ed50d3e2a941a3050c3758f6a92e48a5599976bcbd7b9c102f",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -291,8 +295,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "ed926b547d7d33e1066190b69aa4a3432dfa1c61235b75869f89e3deea7e1f5b",
-  "cab213154002e203524640cc12cfa6a7e1d157fe716c4e523b3370aeecec5eec",
-  "61e8ca820dbd02b2c94ed0dba6c41bd153457b585977e314caf7ae68ef6cffa1"
+  "e93d2fbf2d53978e3aa52419fec387a76099b3074e3d5d259db8d785832b09cf",
+  "51e75aa77719170b4e2fac7a101c5cfde1916439c0c6077e89bcb55633b2d91a",
+  "9bd70d356b0b219723bf7ca315e80482c1489d87210494a01091b0f6a85a5495"
  ]
 }
