@@ -7,6 +7,10 @@
    "neu": "Leitung in deiner Farbe: Draußen im All hat jede Leitung jetzt die Farbe ihres Spielers, so seht ihr sofort, wer wo hängt. Kurz vor dem Ende werden die hellen Streifen weiter gelb und dann rot."
   },
   {
+   "version": "0.61",
+   "neu": "Lagerregale stapeln: Zeigt mit einem Lager auf ein anderes, mit F oder im Bauplan, dann kommt es obendrauf. Zwei passen übereinander und brauchen nur den Platz von einem. Jedes zählt voll und hat seine eigene Stufe."
+  },
+  {
    "version": "0.60",
    "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin."
   },
