@@ -1,7 +1,11 @@
 {
- "version": "0.59.2",
- "neu": "Volles Lager: Passt etwas nicht mehr hinein, zeigt eine Karte, was noch in Rucksack und Laderaum wartet und wie ihr mehr Platz schafft. Knapp wird es ab 80 Prozent, dann steht es oben rechts. Sobald Platz ist, wird der Rest von selbst ausgeladen. Unterwegs seht ihr, was zu Hause nicht mehr passt.",
+ "version": "0.60",
+ "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin.",
  "verlauf": [
+  {
+   "version": "0.60",
+   "neu": "Tische und Gläser: 11 neue Tische, vom Couchtisch über die Bartheke bis zur großen Tafel. Am Picknicktisch setzt ihr euch mit E gleich hin. Dazu 22 neue Dekosachen: Wasser-, Wein- und Biergläser, Flaschen, Geschirr, Torte, Pizza und mehr. Mit Farbe (C) ändert ihr, was im Glas ist. Deko steht jetzt genau auf dem Tisch statt ein Stück darin."
+  },
   {
    "version": "0.59.2",
    "neu": "Volles Lager: Passt etwas nicht mehr hinein, zeigt eine Karte, was noch in Rucksack und Laderaum wartet und wie ihr mehr Platz schafft. Knapp wird es ab 80 Prozent, dann steht es oben rechts. Sobald Platz ist, wird der Rest von selbst ausgeladen. Unterwegs seht ihr, was zu Hause nicht mehr passt."
@@ -187,9 +191,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78504800,
- "sha256": "d03e4fc1ad57278797e3548a0389be8cfaaba5874a5a75b5f49e83cb205be755",
- "anleitung": "48e099b19114c8a75d880bde89f14d30298b190edd458d342c6186462c174684",
+ "groesse": 78531808,
+ "sha256": "9ec41d1311985d29a28620d47c65bc045ce8c67e70e7dba0ff048d2bc75e036f",
+ "anleitung": "760b2933145c161d6a281259df95df17c630b5650b2f4df0d09a3efb2ef4936a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -263,8 +267,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "04a1857fd56bd3357a64838d85ad1e31a4cf9fbcbe02d236ee0da2a9c02575df",
-  "782daf6ac45c25a5237e1a5846feb2dfe76d604ec32cc24af26004c30bcefa7e",
-  "4221c8ab792f3802c7708a75fa840ffbad5b5664b5add15be0cff945cf4ed756"
+  "b5124735ca9f5b6fd1d864bbff9d94c150d0f2aca3faf2da76a2975fec79c3cf",
+  "973c8a83751f969fcdfa36267d4d1fbaabbe5b26594aaacc17c5affd49486d8a",
+  "a161827c52f7c38289aadd2b5ce8b431ca00a3ddc3405fd5b7bd3e1b1b98eee4"
  ]
 }
