@@ -1,7 +1,11 @@
 {
- "version": "0.64.1",
- "neu": "Neu entdeckte Bauteile tragen jetzt ein rosa Schildchen \"Neu\", bis ihr sie zum ersten Mal selbst baut. Das zählt für jeden von euch einzeln. Zahlen an \"Alle Teile\" und an den Gruppen zeigen, wo etwas Neues wartet. Was es in eurem Spielstand schon gibt, ist nicht markiert.",
+ "version": "0.64.2",
+ "neu": "Spielzeit: Im Hauptmenü, bei allen Schiffen und im Pausemenü (Esc) seht ihr jetzt, wie lange ihr eure Welt schon spielt. Eure bisherige Zeit zählt mit.",
  "verlauf": [
+  {
+   "version": "0.64.2",
+   "neu": "Spielzeit: Im Hauptmenü, bei allen Schiffen und im Pausemenü (Esc) seht ihr jetzt, wie lange ihr eure Welt schon spielt. Eure bisherige Zeit zählt mit."
+  },
   {
    "version": "0.64.1",
    "neu": "Neu entdeckte Bauteile tragen jetzt ein rosa Schildchen \"Neu\", bis ihr sie zum ersten Mal selbst baut. Das zählt für jeden von euch einzeln. Zahlen an \"Alle Teile\" und an den Gruppen zeigen, wo etwas Neues wartet. Was es in eurem Spielstand schon gibt, ist nicht markiert."
@@ -219,9 +223,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78595736,
- "sha256": "82eef03ed719a764c4d2ce881f61e818de2812b84b218a383c33087a1dbb8bc9",
- "anleitung": "9e54a3fffa8939ed50d3e2a941a3050c3758f6a92e48a5599976bcbd7b9c102f",
+ "groesse": 78597224,
+ "sha256": "e45460464d113cb60b26f4f25eaf3a7b993153d9b3adb1dac84c5b621183b53b",
+ "anleitung": "bf69d8e44ec66020227f023f135c118f26f843c889c756b4924fb134b6505d7f",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -295,8 +299,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "e93d2fbf2d53978e3aa52419fec387a76099b3074e3d5d259db8d785832b09cf",
-  "51e75aa77719170b4e2fac7a101c5cfde1916439c0c6077e89bcb55633b2d91a",
-  "9bd70d356b0b219723bf7ca315e80482c1489d87210494a01091b0f6a85a5495"
+  "803351f40e16ef6a299815ddf3697d8f807fe0cb59ec84ef2966cc8446df4c6d",
+  "76203c9afd069116ea1498fa406237b8b85974b2b69ad5bc071a3db6f4de34c9",
+  "36809c33f791f4969122f6ebbc61811646833c081c3727f96ad63029029d9406"
  ]
 }
