@@ -1,7 +1,11 @@
 {
- "version": "0.61.1",
- "neu": "Leitung in deiner Farbe: Draußen im All hat jede Leitung jetzt die Farbe ihres Spielers, so seht ihr sofort, wer wo hängt. Kurz vor dem Ende werden die hellen Streifen weiter gelb und dann rot.",
+ "version": "0.62",
+ "neu": "Shuttle und Multiwerkzeug sind jetzt gleich schnell: Der Abbaulaser wird nur noch einmal eingebaut. Verbessert ihr Kraft, Reichweite oder Sauger, gilt das auch am Shuttle. Schon gekaufte weitere Laserstufen liegen als Material wieder in eurem Lager.",
  "verlauf": [
+  {
+   "version": "0.62",
+   "neu": "Shuttle und Multiwerkzeug sind jetzt gleich schnell: Der Abbaulaser wird nur noch einmal eingebaut. Verbessert ihr Kraft, Reichweite oder Sauger, gilt das auch am Shuttle. Schon gekaufte weitere Laserstufen liegen als Material wieder in eurem Lager."
+  },
   {
    "version": "0.61.1",
    "neu": "Leitung in deiner Farbe: Draußen im All hat jede Leitung jetzt die Farbe ihres Spielers, so seht ihr sofort, wer wo hängt. Kurz vor dem Ende werden die hellen Streifen weiter gelb und dann rot."
@@ -199,9 +203,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78538928,
- "sha256": "f3a636c87c66f69b6ae713a43f6c7b1903e869267d358741d6797e3943c94bb5",
- "anleitung": "b59fce8e6a3817672c826277318f9216a900eb90b4a920b583e7881ce483dfb6",
+ "groesse": 78539168,
+ "sha256": "22c203ad211410e8bb68f4a7fc4fba353be238ba2f9662632eb52f3532b3b13c",
+ "anleitung": "cb963b80c7ce8d246da7aafcb72706cc8b66ef9e115a7b315be9036eec7cd12c",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -275,8 +279,8 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "0ca8d7d5e50ef66077ffefceb2b6119ca929d3deecfa9b80814276b349d90f9b",
-  "71dd7fdaf44456c7a30120ec174b1a9946a528803c1a5c72d1027042a08e7bf5",
-  "02244a1787363c97d82c97ac58169c9223158dd36849febf0ca800e323c86691"
+  "b0472afb81cb176551a35c20c9bfb79154023a0a75a7ddf000872e03522bbbb5",
+  "8ebf2279b15181a6443c09ee190da72d044c42435b79e077b13d12c99ad8c9f7",
+  "d1de231546cb1937f1ede2a9b3e198d229fab2ca3f37c8b3383b45161f29a841"
  ]
 }
