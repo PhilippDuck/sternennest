@@ -1,7 +1,11 @@
 {
- "version": "0.74",
- "neu": "Shuttles, Jetpacks und geworfene Fangkapseln ziehen jetzt Leuchtschweife. Am Jetpack leuchtet eure Spielerfarbe, am Shuttle die Farbe, in der ihr es gestrichen habt. Geworfene Kapseln und Futter sieht man jetzt auch im Flug.",
+ "version": "0.75",
+ "neu": "Die Suche in \"Alle Teile\" (E beim Bauen und Einrichten) verzeiht jetzt Tippfehler: \"Külschrank\" findet den Kühlschrank, \"Tepich\" die Teppiche und \"Lmape\" die Lampen. Steht nichts genau so da, erscheint \"Meintest du das?\". Mit dem x im Suchfeld löscht ihr den Text.",
  "verlauf": [
+  {
+   "version": "0.75",
+   "neu": "Die Suche in \"Alle Teile\" (E beim Bauen und Einrichten) verzeiht jetzt Tippfehler: \"Külschrank\" findet den Kühlschrank, \"Tepich\" die Teppiche und \"Lmape\" die Lampen. Steht nichts genau so da, erscheint \"Meintest du das?\". Mit dem x im Suchfeld löscht ihr den Text."
+  },
   {
    "version": "0.74",
    "neu": "Shuttles, Jetpacks und geworfene Fangkapseln ziehen jetzt Leuchtschweife. Am Jetpack leuchtet eure Spielerfarbe, am Shuttle die Farbe, in der ihr es gestrichen habt. Geworfene Kapseln und Futter sieht man jetzt auch im Flug."
@@ -279,9 +283,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 80226392,
- "sha256": "b6c7c46e3f7a00a5ed8e69107b00ef26b082c55e2496c952c4a1c33ee72fec0f",
- "anleitung": "3358c0833840ad88f9800c1652f02884f1cddbf0dcbc8475d42ec9ab0aacfa7a",
+ "groesse": 80229664,
+ "sha256": "35b4792460d0c6c77e8376cdeedd16b72ba5ffe9e5d63ed008d1841c40ccc65f",
+ "anleitung": "4399962392f58b443501a220a040178674bf7e0ddd1256811c767171a52ca491",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -355,10 +359,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "662fc3938ec6f6f25859a8a6442ec7a0adbeb9bdd476503d4e3ba12791c709db",
+  "cfe08e665b5dbb0ddd63999dcfa5b457289bdd152d9fadc85031d50fe7624735",
   "7de6883f3b48f1d82b901d1e21d057d0865780bdfb8aeb6522055ef17b2b82cf",
-  "710384af1cbde72f92ad77a6d132a75c6c959fc695bd3976cbd69c913490185d",
-  "e5afa8060edf1c80a7e88f1291b097fdc33a71822aa523835a08386ec758f122",
-  "31a6a5cd881af95965cda3b889cb4e18d5b7b70a403ff02a321872952803f87b"
+  "7e5ef28bc6818900a0d0e3408057635a5bc086232b796aa8f7cc1ec9140d4ddb",
+  "e663579015f836b9b8993b4ce0edd3b572ad9140b74fb407ae9c7f6a390e4a26",
+  "82f2980bcfbe4a66f10e26eb5f76903a0f0b256ea479c6f0c87360d5fb3cd8df"
  ]
 }
