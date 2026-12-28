@@ -1,7 +1,11 @@
 {
- "version": "0.77.1",
- "neu": "Sternennest gibt es jetzt auch für Windows. Windows und Ubuntu können zusammen spielen, wenn alle dieselbe Fassung haben, und neue Fassungen kommen auch unter Windows von allein. Für euch unter Ubuntu ändert sich sonst nichts.",
+ "version": "0.78",
+ "neu": "Musik an Bord: Radio, Ghettoblaster, Plattenspieler und Musikbox spielen mit E, R wechselt das Lied. Alle im Raum hören mit, Aliens tanzen dazu, und die Discokugel wirft bunte Lichter. Kühlschrank, Spind, Toaster, Kerzen, Wasserhahn und viele andere Dinge reagieren jetzt auf E. Wanduhren zeigen die echte Zeit. Die Lautstärke der Musik stellt ihr mit Esc ein.",
  "verlauf": [
+  {
+   "version": "0.78",
+   "neu": "Musik an Bord: Radio, Ghettoblaster, Plattenspieler und Musikbox spielen mit E, R wechselt das Lied. Alle im Raum hören mit, Aliens tanzen dazu, und die Discokugel wirft bunte Lichter. Kühlschrank, Spind, Toaster, Kerzen, Wasserhahn und viele andere Dinge reagieren jetzt auf E. Wanduhren zeigen die echte Zeit. Die Lautstärke der Musik stellt ihr mit Esc ein."
+  },
   {
    "version": "0.77.1",
    "neu": "Sternennest gibt es jetzt auch für Windows. Windows und Ubuntu können zusammen spielen, wenn alle dieselbe Fassung haben, und neue Fassungen kommen auch unter Windows von allein. Für euch unter Ubuntu ändert sich sonst nichts."
@@ -295,9 +299,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "anleitung": "80c4f9f9e93b330cee97dd51b2b2d6252a4c0931e4e40fc0016ae7b90b452d0a",
- "groesse": 80562584,
- "sha256": "df23fd9b226cb0cdbb37ec5f2f527ebf7ab611709ecef6bc12973e7bbdd5982f",
+ "anleitung": "fe48d93ac734ba7b973aec57a229799cbf25da72f5bdd7cd9108c387f6717e87",
+ "groesse": 84059360,
+ "sha256": "b0d94d72942b9d3514be01a0d6b260f233609d1fa82cb1caef982dad2f657d80",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -371,17 +375,21 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "c704fbb055eb7a08196e006ec6bf4167f9a643b9c66d96f8d6dd2bcdea06a1ad",
-  "7de6883f3b48f1d82b901d1e21d057d0865780bdfb8aeb6522055ef17b2b82cf",
-  "f043c660e12259de543867a557441f68b5add6251b03b3eb3abbf710c91f5b94",
-  "01a8a457f04ea236abd9b69456fc25e91ffcfd1822b39c57e78f59aff636cb1b",
-  "940f2be73fe1e706b00a073009f550c3c57b69a2bf82dbb1af5694efd5d74bd0"
+  "acb0982f700ca1634c395b3c9202618f94dce657e74268b39970dd759434549e",
+  "c31b5a5050f4af6f9714086160b16ab094cf4cd41cdbdd18a55229d11ff102f2",
+  "7ef8740bfda5b95db1e5259aff26cd4de81f24a1a4f6b569a6596f090c9c521f",
+  "4ee9019951b1504d9405198fabb83e498290f0a0abb6f4fda630afe7e366e930",
+  "dbd159e6d49e069cbcb3b60024c864b75cf401841de45393c34e4f090e6b4e52",
+  "f923540a606798858b2ad4b97ec1aee84f8bf05b614ed80bd2bdddd466bc0e96",
+  "9339c156a5cae44a6e5402f32403064df3345aeed4ee2b30e3dce2d129f8eda2",
+  "698344bca84a3d69f69c13dcea629d8afdff73b1fcc396d4778921e55910c5e6",
+  "2fa5be6ec95493bcbbae43d0ff4b313b3a73080731af75d28914e7d49705e186"
  ],
  "windows": {
-  "groesse": 109242520,
-  "sha256": "d7b2dc44e33414b553bbd71045ff1b75e3b0fbe7f8ed7f162f9dd27297de0fd2",
+  "groesse": 112739296,
+  "sha256": "a1de5a0392465c22ca5657b8ed511d8842d1ab0389e5915addc570cc54099427",
   "teile": [
-   "89bfc6d1b65e5abf623866e14c50f4e6297265dec09a548888cc0605554b7d27",
+   "285da41baa460819a2c199347f5b3ec63e82cb85fe5e868c5b8cb88604146f53",
    "3d7ec14f56031a1893bbbd27a53bc0eb6d83248d21ddcfb19f2694ec610c7adf",
    "c0d4c5cc3bd8cbd2c9a5bda4d3a543986d707af660ac8bf9743fa7d29d4216af",
    "00c10cd6983b9662399aa67757eac8217cc5e4e2e2e8650c9100111ebf694d85",
@@ -480,12 +488,15 @@
    "0180009baa2b7bb641f2f660d774eb9a036abae4a61026b704b2f7be278dd1d9",
    "bfb4469121d50325fa4829f3b96e1d2e4c351b97616311fc5cce6be063dac01e",
    "652d3677e3ceba5d792d440c16cf8f1612f1bfd811b3d491fca6b6f3725c6a7f",
-   "7b0f779937be10b5c37556e5b75a4287cd56275a8a7b1d370de96c69b16a82b0",
-   "d9106c5334274e7b3e87c9d8fd70eebdef58b357e8eceb752993912d22c4d649",
-   "b8025139adf72a6baeea8eb3125b11f6ea74550581db4c1d45934cdfa429e4a0",
-   "8b5d9a9a97af3f46694bc66cce72c15c3d2158bc15d0214f8f325c774f71002c",
-   "5d824577f00c30d659040e814b9f2ed823a0c719b0343680369286a07f8b5c7b",
-   "7fe6ec7957b50a3980c293f7d5f9c55f52bb20aca8d47cd19838f95e824e1d47"
+   "8211e81cc90c7e3fdf58a55f0cf4e4eda29f38db5cf75c8be7dca4bfc05f0259",
+   "bfdc388caaa59c0fa905eec16f3fcd0abc63f0c0cc834668481f8a44f3c1eaa8",
+   "8785d2f05b9156df00219483383e11682ebe9567f2805d152717ab8f343737ee",
+   "721b22d332d6cc84b26e286a79d6560491e9b00a5d80866bcaafb4c856625b45",
+   "c7808d48bc870a82597736dfa324a30bdbf2337e797d273fe98164783e80ac3d",
+   "bbb4ba5cc05dbb799f3f32ed41d2c5fc07f8706ac12ed453b3067a0922fcac5c",
+   "3b63a6d1c6f2e524920c44b61272fd299f2c59aa339eb5ae6f8d2157abfa8d8f",
+   "b2ac48e91f21446dd5d600d7493254f5783665327229d130f6c65ad69f612335",
+   "f1e1f295d4e811a51e0bd3d5aa198e0be9bbd18b11608269727f31802c742bc9"
   ]
  }
 }
