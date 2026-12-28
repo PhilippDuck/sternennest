@@ -1,7 +1,11 @@
 {
- "version": "0.67",
- "neu": "Küche: 64 neue Teile, von Kühlschrank, Herd, Spüle und Kücheninsel bis Töpfe, Toaster, Mixer, Pfannkuchen und Pizzaofen. Am Herd kocht ihr mit E wie an der Küchenzeile. 20 Teile sind gleich da, die anderen 44 findet ihr als Baupläne. Was zusammenpasst, liegt zusammen in einem Paket.",
+ "version": "0.68",
+ "neu": "Teppiche, Kissen, Decken und Kamine: 17 Teppiche, die ihr übereinanderlegen könnt, vom Läufer bis zum Spielteppich mit Straßen. Dazu Kissen, Wandteppiche und zehn Kamine und Öfen mit flackernden Flammen und warmem Licht. Die einfachen habt ihr sofort, die anderen findet ihr als Baupläne, immer mit etwas Passendem im Paket.",
  "verlauf": [
+  {
+   "version": "0.68",
+   "neu": "Teppiche, Kissen, Decken und Kamine: 17 Teppiche, die ihr übereinanderlegen könnt, vom Läufer bis zum Spielteppich mit Straßen. Dazu Kissen, Wandteppiche und zehn Kamine und Öfen mit flackernden Flammen und warmem Licht. Die einfachen habt ihr sofort, die anderen findet ihr als Baupläne, immer mit etwas Passendem im Paket."
+  },
   {
    "version": "0.67",
    "neu": "Küche: 64 neue Teile, von Kühlschrank, Herd, Spüle und Kücheninsel bis Töpfe, Toaster, Mixer, Pfannkuchen und Pizzaofen. Am Herd kocht ihr mit E wie an der Küchenzeile. 20 Teile sind gleich da, die anderen 44 findet ihr als Baupläne. Was zusammenpasst, liegt zusammen in einem Paket."
@@ -251,9 +255,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78771664,
- "sha256": "2e7f519a7ba501214fa9506038de01e259dba4e94510aff4b51f23da1753e704",
- "anleitung": "1ff361e5e876b0563a7f0fb7580c3dee7b37a011fb12537db08e8b2b416bbe8a",
+ "groesse": 78818808,
+ "sha256": "df14c26a6f808417ad65d396b8ea099413d3ca8b1148f1843f4adb1ce1b7ba17",
+ "anleitung": "98e8227d8dfef71c99c1785902e77266de1588c12e4d2dc9489b627680949d73",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -327,9 +331,9 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "80034244e7a0eec2b48a8b11e70995591e9bcf11b5e99460fef84f06e763cb1a",
-  "6e20c523c8f8cdd4ac89dec40dbd306afff3663291d6597edc97a62c842bf670",
-  "fde0816d900c2295f1709ed584bca6fd8630073f1357d0c4510b3290de752b65",
-  "c4512723820e3a1bc0d28df7ec84f683b69177afcf091889d4a42c120332b28a"
+  "b2ee6bae641597ac3550a31d44f27dce2245abba297c15395505d0c1ccb053cf",
+  "6851c7c2fe09bd5027b6325478ffc6b2e4cb30831f6e62fd62c8ea0104814e37",
+  "f5df22af77b159bdf01f4ffd83bf6d5f4fd2c847ed5f67ae74f3bd3b1d0f5105",
+  "0705c705b522f01382bc31f8f891dd8e022ea7aca6f0616117b15721ad15021c"
  ]
 }
