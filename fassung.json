@@ -1,7 +1,11 @@
 {
- "version": "0.80",
- "neu": "Neuer Anfang mit Hacke, eigenes Werkbank-Menü und klarere Ziele. Handel mit wechselnden Preisen, Angeboten und Lieferungen. Viele neue Türen, auch doppelt und in Schrägen. Riesenasteroiden lassen sich ganz zerlegen. 50 % mehr Felder für Schiff und Kabinen. Bessere Vorschau und weniger Ruckeln beim Bauen, angenehmere Geräusche und viele Korrekturen.",
+ "version": "0.80.1",
+ "neu": "Weniger Ruckeln, wenn ihr mit dem Shuttle im Hangar fliegt.",
  "verlauf": [
+  {
+   "version": "0.80.1",
+   "neu": "Weniger Ruckeln, wenn ihr mit dem Shuttle im Hangar fliegt."
+  },
   {
    "version": "0.80",
    "neu": "Neuer Anfang mit Hacke, eigenes Werkbank-Menü und klarere Ziele. Handel mit wechselnden Preisen, Angeboten und Lieferungen. Viele neue Türen, auch doppelt und in Schrägen. Riesenasteroiden lassen sich ganz zerlegen. 50 % mehr Felder für Schiff und Kabinen. Bessere Vorschau und weniger Ruckeln beim Bauen, angenehmere Geräusche und viele Korrekturen."
@@ -307,9 +311,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "anleitung": "e129a557443a553e5920faacfcfbc97018b36774e09f106c455eee88734cab35",
- "groesse": 84374776,
- "sha256": "c9245c40385ad61d8c857113558d799d4ef373da11ba6b2aca541d8997eefbac",
+ "anleitung": "c354d5efa0e81e0c5511750a03f088c2d9a6f285a11e1bd724e9f2f4a13c2d94",
+ "groesse": 84375512,
+ "sha256": "f20964e9e9bff154a42c8f25c864cfdcf7785b9e83adca918c2e71248edbe058",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -383,21 +387,21 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "3df3dc23f1b8ebafb73d484037ea8149b2912bb7ea91062d987033f7d4a6d3d7",
+  "59069a8c76926005293752f5b0ed4ed1dc261c1426cd7140fa13fc408b74da81",
   "e51cbbcc2fb949adf51a221afbeb395741debbd4e0332b24082624ed554602bc",
   "d298768b95466696fb2b3004147a8b58f6a22eaa7f3003cdb67938ad9cb2b54d",
   "7dd1c60cc9cc28e511ac4eac04684781ec06ccbbdc93c96e7e57bdc48304bddd",
   "d354226b4dd77644affd9e5ce523a1f1cb36dff3f53353a44b9053f5019ad504",
   "48d2a3cb281a46925dfd4a0dcae0a0781d50eeb360a11de2392891df133686ff",
-  "6cea195f6ecfb5f43c4f2cddf024a9b735a202c5f1efb47059f861fc4b6ef667",
-  "fcc69c84bf652267504283db88831a03c60dc920af63a4f4c04dca6774702e55",
-  "8c7c971df83f1d7d3a4546d422ca3c3c11fb71c18857dc103582c9de116c65f0"
+  "264e873ae444005b3f03f19fe2a5f02c0b62a1e9f604aad6a1a3e562fab90a21",
+  "298ddc32f7b80e3099aa9e1513470da09e7858a82fadb883ba6378319f28c870",
+  "fb4d15cd8b1316370d0c95becdc619e9bc7e67b89deef47761afb84d7bf54c43"
  ],
  "windows": {
-  "groesse": 113054712,
-  "sha256": "d9c50ccc385f2a668c67425d84585d624931bdfff9ce69e3f9c2f976c609445d",
+  "groesse": 113055448,
+  "sha256": "4b5bb231a6a86dc19fca1c61fc2d0bec1d8d0298ad45b09334337ac64d2f710d",
   "teile": [
-   "41e41e29fad97b0b8757bec58248fcd52b09e6a3f461a25a82a44d71d6ad08af",
+   "66e88f645d271e86fbd3d8b45a25f4bc45fec40f015482f66bd38b8d30cc32ca",
    "3d7ec14f56031a1893bbbd27a53bc0eb6d83248d21ddcfb19f2694ec610c7adf",
    "c0d4c5cc3bd8cbd2c9a5bda4d3a543986d707af660ac8bf9743fa7d29d4216af",
    "00c10cd6983b9662399aa67757eac8217cc5e4e2e2e8650c9100111ebf694d85",
@@ -496,15 +500,15 @@
    "0180009baa2b7bb641f2f660d774eb9a036abae4a61026b704b2f7be278dd1d9",
    "bfb4469121d50325fa4829f3b96e1d2e4c351b97616311fc5cce6be063dac01e",
    "652d3677e3ceba5d792d440c16cf8f1612f1bfd811b3d491fca6b6f3725c6a7f",
-   "876c1beb6a921a7eac56d37b3bf67798cb0b3a91378b0e87ab9a331115e1a13f",
+   "6579cd1cd4d4d6f8d217a287c1d4e39584340bf0cf098b452fa2970963ec0e1c",
    "22867d09ab896201027a1d271c4f43fb6cc91af2c7e1b3f6d32e3287a481db7d",
    "db96aa79f4e709c3756d7e6030fdb62dcc701dbd61becaaeaf3cdaa6e0fc1776",
    "d84636a0f6cb96198cb6ae8c52cf5e08a5d3e987a4558a1a2cdf7c1bf07bc84c",
    "262dbfa3cd655ef0b316ec431c2f8654a7aa503c8b84925871fbedd183bc5138",
    "0ea58d8e823e2a286929654a36b5b6fda74578cbede338d407afc7c4dd706936",
-   "e1a247d6332e501c37578b2e2381982abea6e2721cb0fbe154eed8172a5c40a6",
-   "bd99e68ac6e145e142ac781a67f520bbbe781d94397367dbad49fcc1f01ce8c5",
-   "97bb7e1f521804668eb29a8e6f99791efb52e03d5e04b565e0af8c0aa2d7adde"
+   "8e7d7a040b67dae07acdd027aa23e0550cd273c74d1c0280329310c8347b0e4f",
+   "1f7a4688ddf2c257695dfde69919c649b2f48816191f49ddb3349ef0cd1655cf",
+   "3eae34f90c24623e7cf6ee6114352d9db2822764d6387b1539a223d96a600b03"
   ]
  }
 }
