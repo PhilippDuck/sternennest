@@ -1,7 +1,11 @@
 {
- "version": "0.73",
- "neu": "Verbesserungsbaum: Tab, Werkstatt zeigt alle Verbesserungen als Bilder in vier Ästen. Grün mit Pfeil könnt ihr gleich bauen. Klickt ein Bild an, dann seht ihr, was es bringt und was noch fehlt. Unten steht euer Schiff mit seinen acht Stufen, die Maschinen an Bord haben eine eigene Seite. Preise bleiben gleich.",
+ "version": "0.74",
+ "neu": "Shuttles, Jetpacks und geworfene Fangkapseln ziehen jetzt Leuchtschweife. Am Jetpack leuchtet eure Spielerfarbe, am Shuttle die Farbe, in der ihr es gestrichen habt. Geworfene Kapseln und Futter sieht man jetzt auch im Flug.",
  "verlauf": [
+  {
+   "version": "0.74",
+   "neu": "Shuttles, Jetpacks und geworfene Fangkapseln ziehen jetzt Leuchtschweife. Am Jetpack leuchtet eure Spielerfarbe, am Shuttle die Farbe, in der ihr es gestrichen habt. Geworfene Kapseln und Futter sieht man jetzt auch im Flug."
+  },
   {
    "version": "0.73",
    "neu": "Verbesserungsbaum: Tab, Werkstatt zeigt alle Verbesserungen als Bilder in vier Ästen. Grün mit Pfeil könnt ihr gleich bauen. Klickt ein Bild an, dann seht ihr, was es bringt und was noch fehlt. Unten steht euer Schiff mit seinen acht Stufen, die Maschinen an Bord haben eine eigene Seite. Preise bleiben gleich."
@@ -275,9 +279,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 80220456,
- "sha256": "2e6ee93073b211ce14b826ef1ed738acca4cc861d3734201112a3da182ac6f26",
- "anleitung": "c6ff836eccaae16faf706a49982286b92c69806b2c4a86e3490eeb612156cdd4",
+ "groesse": 80226392,
+ "sha256": "b6c7c46e3f7a00a5ed8e69107b00ef26b082c55e2496c952c4a1c33ee72fec0f",
+ "anleitung": "3358c0833840ad88f9800c1652f02884f1cddbf0dcbc8475d42ec9ab0aacfa7a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -351,10 +355,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "dcca9c586df19984a155e52c02ebf0286557e42a54ef9b73229cee2c9a26a447",
+  "662fc3938ec6f6f25859a8a6442ec7a0adbeb9bdd476503d4e3ba12791c709db",
   "7de6883f3b48f1d82b901d1e21d057d0865780bdfb8aeb6522055ef17b2b82cf",
-  "2571b331e4f454f71b812d020ff7507523e4f83e4a69214cf80129a38f773468",
-  "639708aa1fbd12c523f499af3a8a0878635325f53b8734052f165c9798402a21",
-  "28365fa5f2bc427e185ae435e877ea8a6d32c2d68b73b5287cf35915865c31c3"
+  "710384af1cbde72f92ad77a6d132a75c6c959fc695bd3976cbd69c913490185d",
+  "e5afa8060edf1c80a7e88f1291b097fdc33a71822aa523835a08386ec758f122",
+  "31a6a5cd881af95965cda3b889cb4e18d5b7b70a403ff02a321872952803f87b"
  ]
 }
