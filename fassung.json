@@ -1,7 +1,11 @@
 {
- "version": "0.72",
- "neu": "Schrott und Erz ziehen jetzt in Schwärmen am Schiff vorbei, dazwischen ist Ruhe. Links steht, was kommt und wann. Beim Sprung bleibt alles zurück. Riesenasteroiden lohnen sich viel mehr: mehr Erz und Kristalle, die Funde gehen gleich ins gelandete Shuttle, und in einer Höhle liegt ein Bauplan.",
+ "version": "0.73",
+ "neu": "Verbesserungsbaum: Tab, Werkstatt zeigt alle Verbesserungen als Bilder in vier Ästen. Grün mit Pfeil könnt ihr gleich bauen. Klickt ein Bild an, dann seht ihr, was es bringt und was noch fehlt. Unten steht euer Schiff mit seinen acht Stufen, die Maschinen an Bord haben eine eigene Seite. Preise bleiben gleich.",
  "verlauf": [
+  {
+   "version": "0.73",
+   "neu": "Verbesserungsbaum: Tab, Werkstatt zeigt alle Verbesserungen als Bilder in vier Ästen. Grün mit Pfeil könnt ihr gleich bauen. Klickt ein Bild an, dann seht ihr, was es bringt und was noch fehlt. Unten steht euer Schiff mit seinen acht Stufen, die Maschinen an Bord haben eine eigene Seite. Preise bleiben gleich."
+  },
   {
    "version": "0.72",
    "neu": "Schrott und Erz ziehen jetzt in Schwärmen am Schiff vorbei, dazwischen ist Ruhe. Links steht, was kommt und wann. Beim Sprung bleibt alles zurück. Riesenasteroiden lohnen sich viel mehr: mehr Erz und Kristalle, die Funde gehen gleich ins gelandete Shuttle, und in einer Höhle liegt ein Bauplan."
@@ -271,9 +275,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 79942824,
- "sha256": "a6a879d413e6d1b6fc95fb961110348f61d92773bf305cf57a906d7c8a14e653",
- "anleitung": "821a73a90727e222d8b642caee71227105ea025c10d7730009054dc99c5ca986",
+ "groesse": 80220456,
+ "sha256": "2e6ee93073b211ce14b826ef1ed738acca4cc861d3734201112a3da182ac6f26",
+ "anleitung": "c6ff836eccaae16faf706a49982286b92c69806b2c4a86e3490eeb612156cdd4",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -347,10 +351,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "ffdac17c8d531bdbba419764aaa3b472e823b4142bc79460e9eb56ec267c3e08",
-  "51581885d1cea61723db677308386793d39e49b2bef5d120a38718663ae030e2",
-  "4773548d27697e261cfaba23fcf7dd938d8fbcfd71d2ed0417409780db0c3266",
-  "1bb7f95cfd2d7a30bd713e1bbe6cb70f08994fbb0d1b2a0548f19102c0dbd4b2",
-  "3f1a37228935b55a17454e6cb5958586a125361a5c90c25b7a8fec0e4b86872d"
+  "dcca9c586df19984a155e52c02ebf0286557e42a54ef9b73229cee2c9a26a447",
+  "7de6883f3b48f1d82b901d1e21d057d0865780bdfb8aeb6522055ef17b2b82cf",
+  "2571b331e4f454f71b812d020ff7507523e4f83e4a69214cf80129a38f773468",
+  "639708aa1fbd12c523f499af3a8a0878635325f53b8734052f165c9798402a21",
+  "28365fa5f2bc427e185ae435e877ea8a6d32c2d68b73b5287cf35915865c31c3"
  ]
 }
