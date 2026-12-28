@@ -72,6 +72,14 @@ figcaption{font:600 17px/1.2 Fredoka,system-ui,sans-serif;margin-top:12px}
 @media(min-width:720px){.stand dl{grid-template-columns:1fr 1fr}}
 .stand dt{font:600 20px/1.2 Fredoka,system-ui,sans-serif}
 .stand dd{margin:4px 0 0;color:#4a4270}
+.laden dl{margin:28px 0 0;display:grid;gap:18px 40px}
+@media(min-width:720px){.laden dl{grid-template-columns:1fr 1fr}}
+.laden dt{font:600 20px/1.2 Fredoka,system-ui,sans-serif}
+.laden dd{margin:4px 0 0;color:var(--leise)}
+.laden progress{display:block;width:min(420px,100%);height:14px;margin-top:22px;accent-color:var(--tuerkis)}
+.laden progress[hidden]{display:none}
+#laden-meldung{margin-top:14px;min-height:1.55em}
+.knopf:disabled{opacity:.55;cursor:default}
 footer{background:var(--tief);color:var(--leise);font-size:15px;padding-block:28px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -84,7 +92,8 @@ footer{background:var(--tief);color:var(--leise);font-size:15px;padding-block:28
     <h1>Sternennest</h1>
     <p>Baut zusammen ein Raumschiff, besucht fremde Planeten und züchtet eure eigenen Aliens.</p>
     <div class="knoepfe">
-      <a class="knopf" href="#film" id="start">Video ansehen</a>
+      <a class="knopf" href="#laden">Spiel herunterladen</a>
+      <a class="knopf zwei" href="#film" id="start">Video ansehen</a>
       <button class="knopf zwei" id="teilen" type="button">Seite teilen</button>
     </div>
   </div></div>
@@ -156,10 +165,25 @@ footer{background:var(--tief);color:var(--leise);font-size:15px;padding-block:28
   <dl>
     <div><dt>Zusammen im Heimnetz</dt><dd>Jeder spielt an seinem eigenen PC im selben Schiff.</dd></div>
     <div><dt>Abenteuer oder freies Bauen</dt><dd>Klein anfangen und Neues freischalten, oder gleich mit allem loslegen.</dd></div>
-    <div><dt>Für Linux-PCs</dt><dd>Auf dem Handy läuft es nicht, deshalb gibt es diese Seite.</dd></div>
+    <div><dt>Für Windows und Linux</dt><dd>Auf dem Handy läuft es nicht, nur am PC.</dd></div>
     <div><dt>Noch in Arbeit</dt><dd>Ein Hobbyprojekt, gebaut mit Godot. Es kommt ständig etwas dazu.</dd></div>
   </dl>
   <a class="knopf" href="#film">Video noch einmal ansehen</a>
+</div></section>
+
+<section class="band laden" id="laden"><div class="innen">
+  <h2>Sternennest herunterladen</h2>
+  <p class="vor">Kostenlos und ohne Installation. Neue Fassungen holt sich das Spiel danach selbst. <span id="laden-fassung"></span></p>
+  <div class="knoepfe">
+    <button class="knopf" type="button" data-laden="windows">Für Windows</button>
+    <button class="knopf" type="button" data-laden="linux">Für Linux</button>
+  </div>
+  <progress id="laden-balken" max="1" value="0" aria-label="Fortschritt des Downloads" hidden></progress>
+  <p id="laden-meldung" role="status"></p>
+  <dl>
+    <div><dt>Windows 10 und 11</dt><dd>ZIP mit Rechtsklick und „Alle extrahieren“ entpacken, dann Sternennest.exe starten. Windows kennt das Spiel noch nicht und warnt vielleicht. Dann auf „Weitere Informationen“ und „Trotzdem ausführen“ klicken.</dd></div>
+    <div><dt>Linux, zum Beispiel Ubuntu</dt><dd>ZIP entpacken und Sternennest.x86_64 doppelklicken. Passiert nichts: Rechtsklick, Eigenschaften, „Als Programm ausführen“ erlauben.</dd></div>
+  </dl>
 </div></section>
 </main>
 
@@ -168,6 +192,7 @@ footer{background:var(--tief);color:var(--leise);font-size:15px;padding-block:28
   <img src="medien/studio.png" width="756" height="684" alt="Space Duck Studio" loading="lazy" style="width:min(260px,70vw);margin:0 auto 18px">
   Bilder und Filme aus Sternennest, Fassung 0.43. Schriften: Fredoka und Nunito (SIL Open Font License). Engine: <a href="https://godotengine.org/license">Godot</a>.</div></footer>
 
+<script src="laden.js" defer></script>
 <script>
 {
   // Schleifen laufen nur, solange man sie sieht. Das spart Akku und Datenvolumen.
