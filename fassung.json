@@ -1,7 +1,11 @@
 {
- "version": "0.70",
- "neu": "Sticker! Unter F, Alle Teile, Sticker: Klebt sie an Wände, Böden, Möbel und außen aufs Shuttle, dort fliegen sie mit. R dreht, T ändert die Größe, Rechtsklick zieht sie wieder ab. 14 Motive sind gleich da, 28 weitere findet ihr auf sieben Stickerbögen in Paketen, zum Beispiel Dinos, Haifischmaul und Einhorn.",
+ "version": "0.71",
+ "neu": "Malt eure eigenen Bilder! Hängt mit F einen Bilderrahmen auf oder stellt eine Staffelei hin (Deko, Selbst malen) und drückt davor E: Pinsel, Füllen, Formen, Sprühdose und Stempel. Alle sehen das fertige Bild an der Wand, und im Album bleibt es für immer. Wer will, malt eine Kopie weiter. Drei besondere Rahmen findet ihr in einem Paket.",
  "verlauf": [
+  {
+   "version": "0.71",
+   "neu": "Malt eure eigenen Bilder! Hängt mit F einen Bilderrahmen auf oder stellt eine Staffelei hin (Deko, Selbst malen) und drückt davor E: Pinsel, Füllen, Formen, Sprühdose und Stempel. Alle sehen das fertige Bild an der Wand, und im Album bleibt es für immer. Wer will, malt eine Kopie weiter. Drei besondere Rahmen findet ihr in einem Paket."
+  },
   {
    "version": "0.70",
    "neu": "Sticker! Unter F, Alle Teile, Sticker: Klebt sie an Wände, Böden, Möbel und außen aufs Shuttle, dort fliegen sie mit. R dreht, T ändert die Größe, Rechtsklick zieht sie wieder ab. 14 Motive sind gleich da, 28 weitere findet ihr auf sieben Stickerbögen in Paketen, zum Beispiel Dinos, Haifischmaul und Einhorn."
@@ -263,9 +267,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 79869576,
- "sha256": "ab50fd4d90ccdd71bf9a6d879da345495b535f29dc6dec9d4b4b0891af76c374",
- "anleitung": "0000607d41ee405983955c92fed4f17b1e7e9eef67c04e8c093e29d0b577a63f",
+ "groesse": 79938024,
+ "sha256": "b2b4f05fb92cef5848ed8a15b5a81b4b96cbaebc26483614d7dd314630158b5f",
+ "anleitung": "bdd7596e60c4756612cb0b7a50390f89189e6818aa556af0158d8e09ab436394",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -339,10 +343,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "a4cba04da36debbe845599657f550b910f174639de487933a4ce6c6ef3286ccb",
-  "61c7c3485ed8be6f12e39ff46335298edc44772191a87c5f9063ac4ae9b2f1ae",
-  "f30339405d1a6ab75ba5fbcea5a7d4fc05671b146afa2eca1c0d71e26b69055c",
-  "21479f2dc741f92c065dd3ff199540c77df48e615e0a37d690a73294a5df3b78",
-  "111075e046595ef42e3eee033de5a7d18ab0e041630e25df85dced8d98644bf1"
+  "34fe59fc60a8f608b45ccd49c100aa786c22b86366d652a91a04fd21e400ad75",
+  "51581885d1cea61723db677308386793d39e49b2bef5d120a38718663ae030e2",
+  "45416f42da432789495471291d4c4f4e582aed194745985b7028b9f4d57a66bb",
+  "8aae8f80c85211ed4d0ca4c746f32c1014975cdbf7a6835b97f0363972fe54bf",
+  "f51320065f62f60748dda820452d7ea2192eb0fdd10524120e0ec76430d0750b"
  ]
 }
