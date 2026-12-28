@@ -1,7 +1,11 @@
 {
- "version": "0.78",
- "neu": "Musik an Bord: Radio, Ghettoblaster, Plattenspieler und Musikbox spielen mit E, R wechselt das Lied. Alle im Raum hören mit, Aliens tanzen dazu, und die Discokugel wirft bunte Lichter. Kühlschrank, Spind, Toaster, Kerzen, Wasserhahn und viele andere Dinge reagieren jetzt auf E. Wanduhren zeigen die echte Zeit. Die Lautstärke der Musik stellt ihr mit Esc ein.",
+ "version": "0.79",
+ "neu": "Alien-Familien haben jetzt feste Berufe, zwei Rassen je Planet. Aliens werden hungrig, mit Futternapf, Alien-Toilette, Komposter und Dünger für die Beete. Radar statt Meldungen. Der Reaktor hat einen Zellenvorrat, Maschinen öffnen mit E ein Menü. Möbel in 50-cm-Schritten, hohe Räume, übersichtlicheres Baumenü, leisere Schritte und Türen, rote Doppelkanone und viele kleine Korrekturen.",
  "verlauf": [
+  {
+   "version": "0.79",
+   "neu": "Alien-Familien haben jetzt feste Berufe, zwei Rassen je Planet. Aliens werden hungrig, mit Futternapf, Alien-Toilette, Komposter und Dünger für die Beete. Radar statt Meldungen. Der Reaktor hat einen Zellenvorrat, Maschinen öffnen mit E ein Menü. Möbel in 50-cm-Schritten, hohe Räume, übersichtlicheres Baumenü, leisere Schritte und Türen, rote Doppelkanone und viele kleine Korrekturen."
+  },
   {
    "version": "0.78",
    "neu": "Musik an Bord: Radio, Ghettoblaster, Plattenspieler und Musikbox spielen mit E, R wechselt das Lied. Alle im Raum hören mit, Aliens tanzen dazu, und die Discokugel wirft bunte Lichter. Kühlschrank, Spind, Toaster, Kerzen, Wasserhahn und viele andere Dinge reagieren jetzt auf E. Wanduhren zeigen die echte Zeit. Die Lautstärke der Musik stellt ihr mit Esc ein."
@@ -299,9 +303,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "anleitung": "fe48d93ac734ba7b973aec57a229799cbf25da72f5bdd7cd9108c387f6717e87",
- "groesse": 84059360,
- "sha256": "b0d94d72942b9d3514be01a0d6b260f233609d1fa82cb1caef982dad2f657d80",
+ "anleitung": "1333e45da9670c86797bafc65a7d0ded9da2c475c4b5a646fd59331ef10c2c2d",
+ "groesse": 84205568,
+ "sha256": "d69f68a92c9452316381f6a45c18ead3f989a77b7d56335d3b8242cbb115a028",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -375,21 +379,21 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "acb0982f700ca1634c395b3c9202618f94dce657e74268b39970dd759434549e",
-  "c31b5a5050f4af6f9714086160b16ab094cf4cd41cdbdd18a55229d11ff102f2",
-  "7ef8740bfda5b95db1e5259aff26cd4de81f24a1a4f6b569a6596f090c9c521f",
-  "4ee9019951b1504d9405198fabb83e498290f0a0abb6f4fda630afe7e366e930",
-  "dbd159e6d49e069cbcb3b60024c864b75cf401841de45393c34e4f090e6b4e52",
-  "f923540a606798858b2ad4b97ec1aee84f8bf05b614ed80bd2bdddd466bc0e96",
-  "9339c156a5cae44a6e5402f32403064df3345aeed4ee2b30e3dce2d129f8eda2",
-  "698344bca84a3d69f69c13dcea629d8afdff73b1fcc396d4778921e55910c5e6",
-  "2fa5be6ec95493bcbbae43d0ff4b313b3a73080731af75d28914e7d49705e186"
+  "70548538bfc0f5045c88f8c6711a1d3357ea117b1cf5d66abfd15956ec4ad735",
+  "e8721704fcea47f36a790612ad92a77145318a3873478f7b8c70dd44423ad939",
+  "c219d88cbbeb0664632011ad3e5fab5f1777841aee6e88a2da4726e0d81c0ec1",
+  "ea341c2a35f9925aeaf765e2871958e66efd4cd61d95cb07ea946a94388a57a5",
+  "52ca48b6ff18e7fe2a03675c750feb1edba72567f774c0246437d34907398029",
+  "2a8d876607caf3eb1379e29a30650e0aecb799bb9a1a09f2907042d52789d960",
+  "411f302e1af0ccfde751fb680712f31054f6d9abeefd74bd3f632a4053149d4f",
+  "0fed90c63d963c15ee34f909a356a9d3e15d863cae1eed442f23d6b0122f0c3d",
+  "83646e1c581d40145aa5a63ea4becc47597892844c115a2619430cdfc462acad"
  ],
  "windows": {
-  "groesse": 112739296,
-  "sha256": "a1de5a0392465c22ca5657b8ed511d8842d1ab0389e5915addc570cc54099427",
+  "groesse": 112885504,
+  "sha256": "5a0b6c11e014e735f4c149bc4b959dbd7d176434f57446874b039aaf69100268",
   "teile": [
-   "285da41baa460819a2c199347f5b3ec63e82cb85fe5e868c5b8cb88604146f53",
+   "64fa794cb37218b927d6e0903143f99dee1c50cf78b41de181b15be7f8de4160",
    "3d7ec14f56031a1893bbbd27a53bc0eb6d83248d21ddcfb19f2694ec610c7adf",
    "c0d4c5cc3bd8cbd2c9a5bda4d3a543986d707af660ac8bf9743fa7d29d4216af",
    "00c10cd6983b9662399aa67757eac8217cc5e4e2e2e8650c9100111ebf694d85",
@@ -488,15 +492,15 @@
    "0180009baa2b7bb641f2f660d774eb9a036abae4a61026b704b2f7be278dd1d9",
    "bfb4469121d50325fa4829f3b96e1d2e4c351b97616311fc5cce6be063dac01e",
    "652d3677e3ceba5d792d440c16cf8f1612f1bfd811b3d491fca6b6f3725c6a7f",
-   "8211e81cc90c7e3fdf58a55f0cf4e4eda29f38db5cf75c8be7dca4bfc05f0259",
-   "bfdc388caaa59c0fa905eec16f3fcd0abc63f0c0cc834668481f8a44f3c1eaa8",
-   "8785d2f05b9156df00219483383e11682ebe9567f2805d152717ab8f343737ee",
-   "721b22d332d6cc84b26e286a79d6560491e9b00a5d80866bcaafb4c856625b45",
-   "c7808d48bc870a82597736dfa324a30bdbf2337e797d273fe98164783e80ac3d",
-   "bbb4ba5cc05dbb799f3f32ed41d2c5fc07f8706ac12ed453b3067a0922fcac5c",
-   "3b63a6d1c6f2e524920c44b61272fd299f2c59aa339eb5ae6f8d2157abfa8d8f",
-   "b2ac48e91f21446dd5d600d7493254f5783665327229d130f6c65ad69f612335",
-   "f1e1f295d4e811a51e0bd3d5aa198e0be9bbd18b11608269727f31802c742bc9"
+   "08eefd884e32e2f3cfcd708bc051895183dc651e038aaf00b117f06a65b3f5b6",
+   "7e45727a0ccc1587309e3c22dc572e86ec6a528fafc47be9f9b20b4b2059939a",
+   "fc799bf2cef0ed34fdf1b3ffb31cc7c5db7fc3b2c58676f5f81196364057da4e",
+   "38325f44de4d832254895dbae959b15e45818a3ed02990d591b7f03f4d4491d7",
+   "59b0e95ca1ff9f838867f354abd4e9948e4c48fc5fd315c9b1bc7570c0bf004e",
+   "e7f8105435bd665bae1ef9dac5b579413684b877f25621f79c5d525b0dd28e6e",
+   "b08ff3b1ec9e88bc0139710b0cbd71b9b919c83f8912d97946354a7c2a1dff08",
+   "315712f7e77e08fe7cd07bcbfb544d2ff7d38a3f1e915dc0b05bb50f7d88dfda",
+   "ab03e61b9bc4405ba9b2db7289a7ad5995add8648da84db8aade1e83a5d4df2e"
   ]
  }
 }
