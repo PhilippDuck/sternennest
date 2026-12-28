@@ -3,9 +3,11 @@
 
     ./veroeffentlichen.py Sternennest-0.23-Linux.zip "Was ist neu, zwei, drei Sätze."
 
-Prüft vorher, ob das ZIP zur Nummer passt, startet und einen Updater enthält. Zerlegt das Programm in
-Stücke von 1 MB (teile/<sha256>.gz) und schreibt fassung.json. Gleiche Stücke gibt es nur einmal,
-deshalb wächst das Repository je Fassung nur um 1 bis 2 MB. Alte Stücke bitte liegen lassen.
+Daneben muss Sternennest-0.23-Windows.zip aus demselben Quellstand liegen, damit alle dieselbe Fassung haben.
+Prüft vorher, ob die ZIPs zur Nummer passen und die Linux-Fassung startet und einen Updater enthält. Zerlegt
+beide Programme in Stücke von 1 MB (teile/<sha256>.gz) und schreibt fassung.json. Das Linux-Programm steht dort
+ganz oben, so lesen es auch alte Fassungen, das für Windows unter "windows". Gleiche Stücke gibt es nur
+einmal, deshalb wächst das Repository je Fassung nur um wenige MB. Alte Stücke bitte liegen lassen.
 """
 import gzip, hashlib, json, os, re, subprocess, sys, tempfile, zipfile
 from pathlib import Path
@@ -23,6 +25,22 @@ def store(data: bytes) -> str:
         path.write_bytes(gzip.compress(data, 9, mtime=0))
         print("neu:", path.name[:12], path.stat().st_size, "Bytes")
     return sha
+
+
+def describe(program: bytes) -> dict:
+    return {"groesse": len(program), "sha256": hashlib.sha256(program).hexdigest(),
+            "teile": [store(program[i:i + PIECE]) for i in range(0, len(program), PIECE)]}
+
+
+def built_as(program: bytes) -> str:
+    """config/version aus den Projekteinstellungen im Programm. So geht es auch ohne Windows."""
+    key = b"application/config/version"
+    at = program.rfind(key)
+    if at < 0:
+        return ""
+    at += len(key) + 8                       # Länge und Art des Wertes, dann die Länge des Textes
+    size = int.from_bytes(program[at:at + 4], "little")
+    return program[at + 4:at + 4 + size].decode("utf-8", "replace") if size < 40 else ""
 
 
 def number(v: str) -> list:
@@ -47,6 +65,13 @@ def main() -> None:
         sys.exit(f"{version} ist nicht neuer als die veröffentlichte Fassung.")
     with zipfile.ZipFile(zip_path) as z:
         program, manual = z.read("Sternennest.x86_64"), z.read("LIESMICH.txt")
+    windows_zip = zip_path.with_name(f"Sternennest-{version}-Windows.zip")
+    if not windows_zip.exists():
+        sys.exit(f"Es fehlt {windows_zip.name} neben dem Linux-ZIP.")
+    with zipfile.ZipFile(windows_zip) as z:
+        windows = z.read("Sternennest.exe")
+    if windows[:2] != b"MZ" or built_as(windows) != version:
+        sys.exit(f"Sternennest.exe hat die Fassung {built_as(windows) or 'unbekannt'}, nicht {version}.")
     with tempfile.TemporaryDirectory() as t:
         exe = Path(t) / "Sternennest.x86_64"
         exe.write_bytes(program)
@@ -57,9 +82,8 @@ def main() -> None:
         sys.exit(f"Kein Updater im ZIP, oder config/version ist nicht {version}.\n{r.stdout[-500:]}")
     past = json.loads(info.read_text()).get("verlauf", []) if info.exists() else []
     past.insert(0, {"version": version, "neu": news})      # alle Fassungen, die neueste zuerst
-    pieces = [store(program[i:i + PIECE]) for i in range(0, len(program), PIECE)]
-    info.write_text(json.dumps({"version": version, "neu": news, "verlauf": past, "groesse": len(program),
-        "sha256": hashlib.sha256(program).hexdigest(), "anleitung": store(manual), "teile": pieces}, ensure_ascii=False, indent=1) + "\n")
+    info.write_text(json.dumps({"version": version, "neu": news, "verlauf": past, "anleitung": store(manual),
+        **describe(program), "windows": describe(windows)}, ensure_ascii=False, indent=1) + "\n")
     print(f"Fassung {version} liegt bereit. Jetzt committen und pushen.")
 
 
