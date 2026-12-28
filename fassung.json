@@ -1,7 +1,11 @@
 {
- "version": "0.75",
- "neu": "Die Suche in \"Alle Teile\" (E beim Bauen und Einrichten) verzeiht jetzt Tippfehler: \"Külschrank\" findet den Kühlschrank, \"Tepich\" die Teppiche und \"Lmape\" die Lampen. Steht nichts genau so da, erscheint \"Meintest du das?\". Mit dem x im Suchfeld löscht ihr den Text.",
+ "version": "0.76",
+ "neu": "Maschinen zeigen jetzt, was sie tun: Eine kleine Tafel an Schmelzofen, Drohnen-Dock, Triebwerk, Abwehrlaser und Bergbau-Shuttle zeigt Energie und Fortschritt. Fehlt Energie, schwebt ein Blitz darüber. Der Ofen glüht nur beim Schmelzen. Am Beet füllt sich eine Leiste und wird golden, wenn ihr ernten könnt. Ein blauer Tropfen heißt: frisch gegossen.",
  "verlauf": [
+  {
+   "version": "0.76",
+   "neu": "Maschinen zeigen jetzt, was sie tun: Eine kleine Tafel an Schmelzofen, Drohnen-Dock, Triebwerk, Abwehrlaser und Bergbau-Shuttle zeigt Energie und Fortschritt. Fehlt Energie, schwebt ein Blitz darüber. Der Ofen glüht nur beim Schmelzen. Am Beet füllt sich eine Leiste und wird golden, wenn ihr ernten könnt. Ein blauer Tropfen heißt: frisch gegossen."
+  },
   {
    "version": "0.75",
    "neu": "Die Suche in \"Alle Teile\" (E beim Bauen und Einrichten) verzeiht jetzt Tippfehler: \"Külschrank\" findet den Kühlschrank, \"Tepich\" die Teppiche und \"Lmape\" die Lampen. Steht nichts genau so da, erscheint \"Meintest du das?\". Mit dem x im Suchfeld löscht ihr den Text."
@@ -283,9 +287,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 80229664,
- "sha256": "35b4792460d0c6c77e8376cdeedd16b72ba5ffe9e5d63ed008d1841c40ccc65f",
- "anleitung": "4399962392f58b443501a220a040178674bf7e0ddd1256811c767171a52ca491",
+ "groesse": 80242688,
+ "sha256": "bdc0254fd21377580854ac679591c46a8c8ca34cdd12796888f727cdfe0fd4ed",
+ "anleitung": "8e6cb2240795c681016541ebec19e7cebb45584478f8c9336fc96bdd0cf9ad45",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -359,10 +363,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "cfe08e665b5dbb0ddd63999dcfa5b457289bdd152d9fadc85031d50fe7624735",
+  "9d52109efb5a1266fad49e45eaefe3816037d1cb38d4eb07759fbdada698e3ce",
   "7de6883f3b48f1d82b901d1e21d057d0865780bdfb8aeb6522055ef17b2b82cf",
-  "7e5ef28bc6818900a0d0e3408057635a5bc086232b796aa8f7cc1ec9140d4ddb",
-  "e663579015f836b9b8993b4ce0edd3b572ad9140b74fb407ae9c7f6a390e4a26",
-  "82f2980bcfbe4a66f10e26eb5f76903a0f0b256ea479c6f0c87360d5fb3cd8df"
+  "c49625589f83ed09d45fe0657fe4bd988623acb96d32a96748a6844c9032be8a",
+  "99cc643d37bfee8b6c95063d324cab3a617ad19bcb9fe45cf36c4fe8073bd4d7",
+  "18a0c93726ee145187fc53bfe6ee69b092fc09c99bbfdb8252fb931ae5bd5efe"
  ]
 }
