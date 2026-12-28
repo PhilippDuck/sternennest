@@ -1,7 +1,11 @@
 {
- "version": "0.66.1",
- "neu": "Mehr zum Suchen: Bei Bad, Büro und Tischen ist das Einfache gleich da, alles Besondere findet ihr jetzt als Bauplan. Was zusammengehört, liegt in einem Paket, zum Beispiel Whirlpool, Quietscheente und Badeschiffchen. Was bei euch schon steht, bleibt stehen und baubar. Zwischen Treppe und Luftraum steht kein Geländer mehr.",
+ "version": "0.67",
+ "neu": "Küche: 64 neue Teile, von Kühlschrank, Herd, Spüle und Kücheninsel bis Töpfe, Toaster, Mixer, Pfannkuchen und Pizzaofen. Am Herd kocht ihr mit E wie an der Küchenzeile. 20 Teile sind gleich da, die anderen 44 findet ihr als Baupläne. Was zusammenpasst, liegt zusammen in einem Paket.",
  "verlauf": [
+  {
+   "version": "0.67",
+   "neu": "Küche: 64 neue Teile, von Kühlschrank, Herd, Spüle und Kücheninsel bis Töpfe, Toaster, Mixer, Pfannkuchen und Pizzaofen. Am Herd kocht ihr mit E wie an der Küchenzeile. 20 Teile sind gleich da, die anderen 44 findet ihr als Baupläne. Was zusammenpasst, liegt zusammen in einem Paket."
+  },
   {
    "version": "0.66.1",
    "neu": "Mehr zum Suchen: Bei Bad, Büro und Tischen ist das Einfache gleich da, alles Besondere findet ihr jetzt als Bauplan. Was zusammengehört, liegt in einem Paket, zum Beispiel Whirlpool, Quietscheente und Badeschiffchen. Was bei euch schon steht, bleibt stehen und baubar. Zwischen Treppe und Luftraum steht kein Geländer mehr."
@@ -247,9 +251,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78706464,
- "sha256": "44fef3c9ec14a85260da49af63b4d2e2688a7b8e5749c4a092d40c87c01fb059",
- "anleitung": "722201f2430e0a1acc4b17abffa1c458e59c15dbc49ed601840462293159df51",
+ "groesse": 78771664,
+ "sha256": "2e7f519a7ba501214fa9506038de01e259dba4e94510aff4b51f23da1753e704",
+ "anleitung": "1ff361e5e876b0563a7f0fb7580c3dee7b37a011fb12537db08e8b2b416bbe8a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -323,9 +327,9 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "628e78cb667e5e7609c1688a3031e9a60970d3cc835cf2b9c7c6ee7574dacfde",
-  "b49f40c7b12a50eba7f25a26f8fda07e8acd61608e8cc50b71868da8194710b1",
-  "ae275114525d4ac3b23d6624299e6eac07d19dfc1a3a8f5405be4271a4850468",
-  "05ad0653f1d1b2a68989520af51e1390180af3946e40493e0029e7afdb5bf1c8"
+  "80034244e7a0eec2b48a8b11e70995591e9bcf11b5e99460fef84f06e763cb1a",
+  "6e20c523c8f8cdd4ac89dec40dbd306afff3663291d6597edc97a62c842bf670",
+  "fde0816d900c2295f1709ed584bca6fd8630073f1357d0c4510b3290de752b65",
+  "c4512723820e3a1bc0d28df7ec84f683b69177afcf091889d4a42c120332b28a"
  ]
 }
