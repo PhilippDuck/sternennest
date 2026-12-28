@@ -1,7 +1,11 @@
 {
- "version": "0.71",
- "neu": "Malt eure eigenen Bilder! Hängt mit F einen Bilderrahmen auf oder stellt eine Staffelei hin (Deko, Selbst malen) und drückt davor E: Pinsel, Füllen, Formen, Sprühdose und Stempel. Alle sehen das fertige Bild an der Wand, und im Album bleibt es für immer. Wer will, malt eine Kopie weiter. Drei besondere Rahmen findet ihr in einem Paket.",
+ "version": "0.72",
+ "neu": "Schrott und Erz ziehen jetzt in Schwärmen am Schiff vorbei, dazwischen ist Ruhe. Links steht, was kommt und wann. Beim Sprung bleibt alles zurück. Riesenasteroiden lohnen sich viel mehr: mehr Erz und Kristalle, die Funde gehen gleich ins gelandete Shuttle, und in einer Höhle liegt ein Bauplan.",
  "verlauf": [
+  {
+   "version": "0.72",
+   "neu": "Schrott und Erz ziehen jetzt in Schwärmen am Schiff vorbei, dazwischen ist Ruhe. Links steht, was kommt und wann. Beim Sprung bleibt alles zurück. Riesenasteroiden lohnen sich viel mehr: mehr Erz und Kristalle, die Funde gehen gleich ins gelandete Shuttle, und in einer Höhle liegt ein Bauplan."
+  },
   {
    "version": "0.71",
    "neu": "Malt eure eigenen Bilder! Hängt mit F einen Bilderrahmen auf oder stellt eine Staffelei hin (Deko, Selbst malen) und drückt davor E: Pinsel, Füllen, Formen, Sprühdose und Stempel. Alle sehen das fertige Bild an der Wand, und im Album bleibt es für immer. Wer will, malt eine Kopie weiter. Drei besondere Rahmen findet ihr in einem Paket."
@@ -267,9 +271,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 79938024,
- "sha256": "b2b4f05fb92cef5848ed8a15b5a81b4b96cbaebc26483614d7dd314630158b5f",
- "anleitung": "bdd7596e60c4756612cb0b7a50390f89189e6818aa556af0158d8e09ab436394",
+ "groesse": 79942824,
+ "sha256": "a6a879d413e6d1b6fc95fb961110348f61d92773bf305cf57a906d7c8a14e653",
+ "anleitung": "821a73a90727e222d8b642caee71227105ea025c10d7730009054dc99c5ca986",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -343,10 +347,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "34fe59fc60a8f608b45ccd49c100aa786c22b86366d652a91a04fd21e400ad75",
+  "ffdac17c8d531bdbba419764aaa3b472e823b4142bc79460e9eb56ec267c3e08",
   "51581885d1cea61723db677308386793d39e49b2bef5d120a38718663ae030e2",
-  "45416f42da432789495471291d4c4f4e582aed194745985b7028b9f4d57a66bb",
-  "8aae8f80c85211ed4d0ca4c746f32c1014975cdbf7a6835b97f0363972fe54bf",
-  "f51320065f62f60748dda820452d7ea2192eb0fdd10524120e0ec76430d0750b"
+  "4773548d27697e261cfaba23fcf7dd938d8fbcfd71d2ed0417409780db0c3266",
+  "1bb7f95cfd2d7a30bd713e1bbe6cb70f08994fbb0d1b2a0548f19102c0dbd4b2",
+  "3f1a37228935b55a17454e6cb5958586a125361a5c90c25b7a8fec0e4b86872d"
  ]
 }
