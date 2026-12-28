@@ -1,7 +1,11 @@
 {
- "version": "0.69",
- "neu": "Gardinen und Rollos: Zwölf Sorten für eure Fenster, in allen Farben und Mustern. Mit E zieht ihr sie auf und zu. Einfache Gardinen, Plissee und Rollo habt ihr sofort. Samtvorhänge, Sternenvorhang, Perlen, Blätter, Regenbogen und mehr findet ihr als Baupläne in vier Paketen. Ihr findet sie unter Fenster und Türen.",
+ "version": "0.70",
+ "neu": "Sticker! Unter F, Alle Teile, Sticker: Klebt sie an Wände, Böden, Möbel und außen aufs Shuttle, dort fliegen sie mit. R dreht, T ändert die Größe, Rechtsklick zieht sie wieder ab. 14 Motive sind gleich da, 28 weitere findet ihr auf sieben Stickerbögen in Paketen, zum Beispiel Dinos, Haifischmaul und Einhorn.",
  "verlauf": [
+  {
+   "version": "0.70",
+   "neu": "Sticker! Unter F, Alle Teile, Sticker: Klebt sie an Wände, Böden, Möbel und außen aufs Shuttle, dort fliegen sie mit. R dreht, T ändert die Größe, Rechtsklick zieht sie wieder ab. 14 Motive sind gleich da, 28 weitere findet ihr auf sieben Stickerbögen in Paketen, zum Beispiel Dinos, Haifischmaul und Einhorn."
+  },
   {
    "version": "0.69",
    "neu": "Gardinen und Rollos: Zwölf Sorten für eure Fenster, in allen Farben und Mustern. Mit E zieht ihr sie auf und zu. Einfache Gardinen, Plissee und Rollo habt ihr sofort. Samtvorhänge, Sternenvorhang, Perlen, Blätter, Regenbogen und mehr findet ihr als Baupläne in vier Paketen. Ihr findet sie unter Fenster und Türen."
@@ -259,9 +263,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78857120,
- "sha256": "d05236c35eaa7e943ad568089478c35bd9efd4f0b9cb9dc99aa8e7fcaa711c1e",
- "anleitung": "b65e4748a14d8c00b96deab410d82125df994447c4bbe7f3beb6695e9143975a",
+ "groesse": 79869576,
+ "sha256": "ab50fd4d90ccdd71bf9a6d879da345495b535f29dc6dec9d4b4b0891af76c374",
+ "anleitung": "0000607d41ee405983955c92fed4f17b1e7e9eef67c04e8c093e29d0b577a63f",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -335,9 +339,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "76783395bd434eefcd030db4a093ec455c08027a0a4bd26c3350dfe8d27a903d",
-  "7b21569face58c1258267fa3577110aab1e6bf4b1e547bfd9beb212956661e65",
-  "5c7497fad120f65a3c07212d0892e476073f5cba192afb8ddda9b11735cef803",
-  "889abf6199bf782887aa99e5da1b12a4c4626432990760f944f26b106285faa1"
+  "a4cba04da36debbe845599657f550b910f174639de487933a4ce6c6ef3286ccb",
+  "61c7c3485ed8be6f12e39ff46335298edc44772191a87c5f9063ac4ae9b2f1ae",
+  "f30339405d1a6ab75ba5fbcea5a7d4fc05671b146afa2eca1c0d71e26b69055c",
+  "21479f2dc741f92c065dd3ff199540c77df48e615e0a37d690a73294a5df3b78",
+  "111075e046595ef42e3eee033de5a7d18ab0e041630e25df85dced8d98644bf1"
  ]
 }
