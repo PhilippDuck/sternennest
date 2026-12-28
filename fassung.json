@@ -1,7 +1,11 @@
 {
- "version": "0.80.1",
- "neu": "Weniger Ruckeln, wenn ihr mit dem Shuttle im Hangar fliegt.",
+ "version": "0.81",
+ "neu": "Großer Ausbau für den Shuttle-Laser ab Schiffsstufe 4: breiter Strahl, Kettenblitz, Sprengladung (Rechtsklick halten), Traktorstrahl (G halten) und ein eigenes Laserrohr für Mitflieger. Neues Erz und Schrott tauchen nicht mehr neben euch auf, sondern treiben von weit weg heran.",
  "verlauf": [
+  {
+   "version": "0.81",
+   "neu": "Großer Ausbau für den Shuttle-Laser ab Schiffsstufe 4: breiter Strahl, Kettenblitz, Sprengladung (Rechtsklick halten), Traktorstrahl (G halten) und ein eigenes Laserrohr für Mitflieger. Neues Erz und Schrott tauchen nicht mehr neben euch auf, sondern treiben von weit weg heran."
+  },
   {
    "version": "0.80.1",
    "neu": "Weniger Ruckeln, wenn ihr mit dem Shuttle im Hangar fliegt."
@@ -311,9 +315,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "anleitung": "c354d5efa0e81e0c5511750a03f088c2d9a6f285a11e1bd724e9f2f4a13c2d94",
- "groesse": 84375512,
- "sha256": "f20964e9e9bff154a42c8f25c864cfdcf7785b9e83adca918c2e71248edbe058",
+ "anleitung": "366259d3fc0552722d58618818d55e3a716713f650d0d2b5f4c9ece36d44c98e",
+ "groesse": 84432264,
+ "sha256": "86a2931aa6f51943ba8f214f305649a95808bb5a2647c6e71bee768b8ba9050b",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -387,21 +391,21 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "59069a8c76926005293752f5b0ed4ed1dc261c1426cd7140fa13fc408b74da81",
-  "e51cbbcc2fb949adf51a221afbeb395741debbd4e0332b24082624ed554602bc",
-  "d298768b95466696fb2b3004147a8b58f6a22eaa7f3003cdb67938ad9cb2b54d",
-  "7dd1c60cc9cc28e511ac4eac04684781ec06ccbbdc93c96e7e57bdc48304bddd",
-  "d354226b4dd77644affd9e5ce523a1f1cb36dff3f53353a44b9053f5019ad504",
-  "48d2a3cb281a46925dfd4a0dcae0a0781d50eeb360a11de2392891df133686ff",
-  "264e873ae444005b3f03f19fe2a5f02c0b62a1e9f604aad6a1a3e562fab90a21",
-  "298ddc32f7b80e3099aa9e1513470da09e7858a82fadb883ba6378319f28c870",
-  "fb4d15cd8b1316370d0c95becdc619e9bc7e67b89deef47761afb84d7bf54c43"
+  "783429fbc03ce2905ecf82f1d4aa9a63c616c25bf74eaedb59e3deaeac1f361a",
+  "7ca57cdd641af56265a7a4e253c06dc7708c92e8d2edb476631c40bb6d7712df",
+  "a74ba0b006210c1989dcca98422de28f7ceebb3ca8b5098116956f3d593fcbdf",
+  "23e2f02ecf1abed4528c292a19173d20c14e06ee361184ec235355d617f45a58",
+  "a87ec70678054311f5011f43ebd4b4e872441c201be5612cc7fb00d2f0e8b4e1",
+  "2f1c1b3973c8328c8d3096883997299b1d37c37be323f695f25537cea0dc8f03",
+  "234a4d001be98a32761d152474462075c78fb20394bfb706829c2bf99f612d25",
+  "4d43ec3e6c71e8479e4e7f051c204995496e6d7905017d0e25da0fc32941b37b",
+  "9955eedb01c63e3f50161d4cd0de7bf9ef2b01ece30c17515704a7ffcf8fbfbe"
  ],
  "windows": {
-  "groesse": 113055448,
-  "sha256": "4b5bb231a6a86dc19fca1c61fc2d0bec1d8d0298ad45b09334337ac64d2f710d",
+  "groesse": 113112200,
+  "sha256": "527ffa5f03775fcb1d3375d13c7a4d0dfd30fa663aa26605e9d75298a2eeff0c",
   "teile": [
-   "66e88f645d271e86fbd3d8b45a25f4bc45fec40f015482f66bd38b8d30cc32ca",
+   "ae77a6b42989b8de208c2ba9d871aa1d8170f2c21055ddd56f611e6f8071649d",
    "3d7ec14f56031a1893bbbd27a53bc0eb6d83248d21ddcfb19f2694ec610c7adf",
    "c0d4c5cc3bd8cbd2c9a5bda4d3a543986d707af660ac8bf9743fa7d29d4216af",
    "00c10cd6983b9662399aa67757eac8217cc5e4e2e2e8650c9100111ebf694d85",
@@ -500,15 +504,15 @@
    "0180009baa2b7bb641f2f660d774eb9a036abae4a61026b704b2f7be278dd1d9",
    "bfb4469121d50325fa4829f3b96e1d2e4c351b97616311fc5cce6be063dac01e",
    "652d3677e3ceba5d792d440c16cf8f1612f1bfd811b3d491fca6b6f3725c6a7f",
-   "6579cd1cd4d4d6f8d217a287c1d4e39584340bf0cf098b452fa2970963ec0e1c",
-   "22867d09ab896201027a1d271c4f43fb6cc91af2c7e1b3f6d32e3287a481db7d",
-   "db96aa79f4e709c3756d7e6030fdb62dcc701dbd61becaaeaf3cdaa6e0fc1776",
-   "d84636a0f6cb96198cb6ae8c52cf5e08a5d3e987a4558a1a2cdf7c1bf07bc84c",
-   "262dbfa3cd655ef0b316ec431c2f8654a7aa503c8b84925871fbedd183bc5138",
-   "0ea58d8e823e2a286929654a36b5b6fda74578cbede338d407afc7c4dd706936",
-   "8e7d7a040b67dae07acdd027aa23e0550cd273c74d1c0280329310c8347b0e4f",
-   "1f7a4688ddf2c257695dfde69919c649b2f48816191f49ddb3349ef0cd1655cf",
-   "3eae34f90c24623e7cf6ee6114352d9db2822764d6387b1539a223d96a600b03"
+   "a1da917fd6bd0fed9f945e65a098e7fc7177ea8c3238ccd931994b8a891e6130",
+   "ca6613b28639e897ed8bd603fe678147ea0f940b2191b005546314100565a8de",
+   "4268caaaa5391daf9d5c5d3362e933c22e8b1b325be46ba7cd7fc30f844fee90",
+   "a1ff44ae9ee7ef9fe6899e5f45fe7d3f94966ba514033d264bc5633f848a8f68",
+   "c1e5cba81c2c3738483bb50ba45959e46f9fce8bdd2e2639bb9caca261a7713b",
+   "1233633e21701050a7c866b854dfd343732666300bf45775996cc1322501727c",
+   "bbc751afc192bd2425410f555da3842fcca738ebed008d4eb287cb1854be6eb4",
+   "7c8fe75cd371121c1082ea37a028c8905ae782dd8b0220ca09a33f8b3185f156",
+   "a50551bc5aafa966b3cdad7e4994198b2a64bb429cea05ecb09450e349806fab"
   ]
  }
 }
