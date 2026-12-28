@@ -1,7 +1,11 @@
 {
- "version": "0.76",
- "neu": "Maschinen zeigen jetzt, was sie tun: Eine kleine Tafel an Schmelzofen, Drohnen-Dock, Triebwerk, Abwehrlaser und Bergbau-Shuttle zeigt Energie und Fortschritt. Fehlt Energie, schwebt ein Blitz darüber. Der Ofen glüht nur beim Schmelzen. Am Beet füllt sich eine Leiste und wird golden, wenn ihr ernten könnt. Ein blauer Tropfen heißt: frisch gegossen.",
+ "version": "0.77",
+ "neu": "Neu: Das Spiel startet direkt im Vollbild, ohne das Godot-Bild, und begrüßt euch mit dem Logo von Space Duck Studio. Jede Taste überspringt es. Unter Einstellungen gibt es jetzt \"Über das Spiel\". Beim allerersten Start nach dem Update kann das Fenster noch einmal kurz klein sein.",
  "verlauf": [
+  {
+   "version": "0.77",
+   "neu": "Neu: Das Spiel startet direkt im Vollbild, ohne das Godot-Bild, und begrüßt euch mit dem Logo von Space Duck Studio. Jede Taste überspringt es. Unter Einstellungen gibt es jetzt \"Über das Spiel\". Beim allerersten Start nach dem Update kann das Fenster noch einmal kurz klein sein."
+  },
   {
    "version": "0.76",
    "neu": "Maschinen zeigen jetzt, was sie tun: Eine kleine Tafel an Schmelzofen, Drohnen-Dock, Triebwerk, Abwehrlaser und Bergbau-Shuttle zeigt Energie und Fortschritt. Fehlt Energie, schwebt ein Blitz darüber. Der Ofen glüht nur beim Schmelzen. Am Beet füllt sich eine Leiste und wird golden, wenn ihr ernten könnt. Ein blauer Tropfen heißt: frisch gegossen."
@@ -287,8 +291,8 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 80242688,
- "sha256": "bdc0254fd21377580854ac679591c46a8c8ca34cdd12796888f727cdfe0fd4ed",
+ "groesse": 80552248,
+ "sha256": "c9359e7834d21c46e870d9d73a2508e57bb3fc379650fae1dd4e26b6206cd17f",
  "anleitung": "8e6cb2240795c681016541ebec19e7cebb45584478f8c9336fc96bdd0cf9ad45",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
@@ -363,10 +367,10 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "9d52109efb5a1266fad49e45eaefe3816037d1cb38d4eb07759fbdada698e3ce",
+  "024b1df0d2ca25e71c6cfc83422111bd361eee428a619359c618373fe6af1ba8",
   "7de6883f3b48f1d82b901d1e21d057d0865780bdfb8aeb6522055ef17b2b82cf",
-  "c49625589f83ed09d45fe0657fe4bd988623acb96d32a96748a6844c9032be8a",
-  "99cc643d37bfee8b6c95063d324cab3a617ad19bcb9fe45cf36c4fe8073bd4d7",
-  "18a0c93726ee145187fc53bfe6ee69b092fc09c99bbfdb8252fb931ae5bd5efe"
+  "177fb3877d772b32800dd8fdf2c1144030d21a506d57d645902770223a76a232",
+  "78cb2f715b79dc2c130667ed7c0efb0b135bd56b8b5e75e08d55459e9abf824b",
+  "1330c6b4f2686dda2168fe052d2e6f3fc5c1afe86a3a341246f9b85e23f8e25e"
  ]
 }
