@@ -1,7 +1,11 @@
 {
- "version": "0.68",
- "neu": "Teppiche, Kissen, Decken und Kamine: 17 Teppiche, die ihr übereinanderlegen könnt, vom Läufer bis zum Spielteppich mit Straßen. Dazu Kissen, Wandteppiche und zehn Kamine und Öfen mit flackernden Flammen und warmem Licht. Die einfachen habt ihr sofort, die anderen findet ihr als Baupläne, immer mit etwas Passendem im Paket.",
+ "version": "0.69",
+ "neu": "Gardinen und Rollos: Zwölf Sorten für eure Fenster, in allen Farben und Mustern. Mit E zieht ihr sie auf und zu. Einfache Gardinen, Plissee und Rollo habt ihr sofort. Samtvorhänge, Sternenvorhang, Perlen, Blätter, Regenbogen und mehr findet ihr als Baupläne in vier Paketen. Ihr findet sie unter Fenster und Türen.",
  "verlauf": [
+  {
+   "version": "0.69",
+   "neu": "Gardinen und Rollos: Zwölf Sorten für eure Fenster, in allen Farben und Mustern. Mit E zieht ihr sie auf und zu. Einfache Gardinen, Plissee und Rollo habt ihr sofort. Samtvorhänge, Sternenvorhang, Perlen, Blätter, Regenbogen und mehr findet ihr als Baupläne in vier Paketen. Ihr findet sie unter Fenster und Türen."
+  },
   {
    "version": "0.68",
    "neu": "Teppiche, Kissen, Decken und Kamine: 17 Teppiche, die ihr übereinanderlegen könnt, vom Läufer bis zum Spielteppich mit Straßen. Dazu Kissen, Wandteppiche und zehn Kamine und Öfen mit flackernden Flammen und warmem Licht. Die einfachen habt ihr sofort, die anderen findet ihr als Baupläne, immer mit etwas Passendem im Paket."
@@ -255,9 +259,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "groesse": 78818808,
- "sha256": "df14c26a6f808417ad65d396b8ea099413d3ca8b1148f1843f4adb1ce1b7ba17",
- "anleitung": "98e8227d8dfef71c99c1785902e77266de1588c12e4d2dc9489b627680949d73",
+ "groesse": 78857120,
+ "sha256": "d05236c35eaa7e943ad568089478c35bd9efd4f0b9cb9dc99aa8e7fcaa711c1e",
+ "anleitung": "b65e4748a14d8c00b96deab410d82125df994447c4bbe7f3beb6695e9143975a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -331,9 +335,9 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b2ee6bae641597ac3550a31d44f27dce2245abba297c15395505d0c1ccb053cf",
-  "6851c7c2fe09bd5027b6325478ffc6b2e4cb30831f6e62fd62c8ea0104814e37",
-  "f5df22af77b159bdf01f4ffd83bf6d5f4fd2c847ed5f67ae74f3bd3b1d0f5105",
-  "0705c705b522f01382bc31f8f891dd8e022ea7aca6f0616117b15721ad15021c"
+  "76783395bd434eefcd030db4a093ec455c08027a0a4bd26c3350dfe8d27a903d",
+  "7b21569face58c1258267fa3577110aab1e6bf4b1e547bfd9beb212956661e65",
+  "5c7497fad120f65a3c07212d0892e476073f5cba192afb8ddda9b11735cef803",
+  "889abf6199bf782887aa99e5da1b12a4c4626432990760f944f26b106285faa1"
  ]
 }
