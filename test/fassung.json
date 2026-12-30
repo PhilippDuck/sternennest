@@ -1,16 +1,20 @@
 {
  "kanal": "test",
- "version": "0.84.5",
- "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar.",
+ "version": "0.84.6",
+ "neu": "Paket 2: Lauft über die Rampe direkt ins Schiff. Am Steuer seht ihr die Form des Bugs. Zum Selbstlanden am Anflugpunkt unter 12 m/s abbremsen und L drücken. W/S für vor und zurück, A/D seitlich, R für die Automatik. Dazu Anprobe von oben, passend gefärbte Leuchtschweife und klarere Bauziele.",
  "verlauf": [
+  {
+   "version": "0.84.6",
+   "neu": "Paket 2: Lauft über die Rampe direkt ins Schiff. Am Steuer seht ihr die Form des Bugs. Zum Selbstlanden am Anflugpunkt unter 12 m/s abbremsen und L drücken. W/S für vor und zurück, A/D seitlich, R für die Automatik. Dazu Anprobe von oben, passend gefärbte Leuchtschweife und klarere Bauziele."
+  },
   {
    "version": "0.84.5",
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "0fb64991105160a1713edd439b5790ad0dc7a0d6c3eb4458f634e2de0fa3db3a",
- "groesse": 85107488,
- "sha256": "553debcc05dce7bcc9eaf3ac97a48303a8a6a65e5f3fb6a9c73e73be31b0b3ab",
+ "anleitung": "e9f9ca66251194f13091f750a7ddea6aa77887bfd3f7b51c36d58a04ef200255",
+ "groesse": 85125936,
+ "sha256": "b2bacacde8098079e6b8251da6833ac43e2ae4895c9f3950f84832f1efd7f78c",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -84,15 +88,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "c2a98bdb9b948d8ba04c8090f906c9b789bf7da5a74e8c06fb5efa1949044055",
+  "588df9f5c4e98e64664bb00904ba928107f32fb7ef4d97c18ed292b3ed17ba95",
   "09b29bd4b84b89c1e53a86fcaa06bd4134f734fb1c9555a970f317f89e8b10d5",
   "9af12f356175d3e8eef60ae168ee666c4add60254b2124ccfb6051a3acf120d7",
   "5da25f6bc903c71274619c23957fd04fb2f3c4f0b1a4adaaa5eea68438de0a67",
   "1eb4df325f70b239932b968c8cf1e4c653d7439cf36b6e25049f6b94994824c9",
   "07f4a821ef056da9d1d8c214133b2532b4bc4add3f989a1e7d0802b7bb881188",
-  "8092ff93ca4173a45e7a81add611a69c4652c92d3b47a081a7a68e261b25dcff",
-  "39f36eba503d21666eb7beebdfa798a819f437a2d9c5f8478197e1340bf7afdd",
-  "78dc18ef1deb0099ce58e7c6745597593dab2b330abc5c1c7ffbb68aa0acd7c9",
-  "d5e7d6cf670bec8798d8d1deff1e47886083c801fc96972db9ba57c4e3644540"
+  "91587f405d4461b622ed8520fb72b0782e5e48077a56f96d61e2e204247ee42c",
+  "504624fed4cb802eb95ae645f185a8c03b8f1681101e8387ee1991913f8e3e3d",
+  "25d41dbe09e7ed4dc58194de09e8e9ce5f8e1af1344d97b4d05896128cd51656",
+  "4269030c47a5320c6315731b90150432cbfe5c2f45fde9ab96e1feb68e2dbc79"
  ]
 }
