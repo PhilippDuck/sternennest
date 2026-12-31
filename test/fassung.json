@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.13",
- "neu": "Werft ausprobieren: Eigene Schiffe dürfen jetzt bis zu 200 Raumfelder und vier Etagen haben. Das gilt auch in bestehenden Sandbox-Spielständen. Das Schiff braucht weiterhin Platz im Hangar und ein passendes Tor.",
+ "version": "0.84.14",
+ "neu": "Im Cockpit wählt das Mausrad Bordkanone, Abbaulaser oder Sprengladung. Linksklick bedient die Auswahl. Die Umgebungskarte lässt sich zoomen und drehen. Der Kompass zeigt Richtungs- und Höhenwinkel. Nahe Mitspielerschiffe bleiben auch bei weit entfernten Wracks sichtbar.",
  "verlauf": [
+  {
+   "version": "0.84.14",
+   "neu": "Im Cockpit wählt das Mausrad Bordkanone, Abbaulaser oder Sprengladung. Linksklick bedient die Auswahl. Die Umgebungskarte lässt sich zoomen und drehen. Der Kompass zeigt Richtungs- und Höhenwinkel. Nahe Mitspielerschiffe bleiben auch bei weit entfernten Wracks sichtbar."
+  },
   {
    "version": "0.84.13",
    "neu": "Werft ausprobieren: Eigene Schiffe dürfen jetzt bis zu 200 Raumfelder und vier Etagen haben. Das gilt auch in bestehenden Sandbox-Spielständen. Das Schiff braucht weiterhin Platz im Hangar und ein passendes Tor."
@@ -40,9 +44,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "3003bab83438fd7fc128a364243bbcc8f5b7c8eb3e861a1df14ab1e3d7f9f872",
- "groesse": 85167576,
- "sha256": "46603309338e92649b0f270c21d660141140027a553f006278882a1fcf7a365d",
+ "anleitung": "7d20e13631c38e8662032ff836d4e8c65810362dc437c3e21ffaf1fec5a65589",
+ "groesse": 85172888,
+ "sha256": "5beb0332d6e3afea2b5965357afa46a31214e5b60b7931e5eccc6df2f971d854",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -116,15 +120,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "25b9003097f6b3499a87440e9cc085f5302abb726f3303d25dee0220247a5da0",
+  "5e9ce314ef57eb72e3f3d176984457a0316154e09c3ef3291b4fb184f3e1211f",
   "09b29bd4b84b89c1e53a86fcaa06bd4134f734fb1c9555a970f317f89e8b10d5",
   "9af12f356175d3e8eef60ae168ee666c4add60254b2124ccfb6051a3acf120d7",
   "5da25f6bc903c71274619c23957fd04fb2f3c4f0b1a4adaaa5eea68438de0a67",
   "1eb4df325f70b239932b968c8cf1e4c653d7439cf36b6e25049f6b94994824c9",
   "07f4a821ef056da9d1d8c214133b2532b4bc4add3f989a1e7d0802b7bb881188",
-  "2a49e9676bba3342f5af6acd4fb172a1b453104f92f5cab14355e8ce3681141f",
-  "f265291dd792bdd16d70ad0f247d0899fe42d944b4a2d2b72a36b442dd707cdc",
-  "c0c342536ba64968113565456d6874630e39db08bbe110c4c88f400f13458444",
-  "53a6531fc74f0f31aab32e33c30bde176d3413cd0a751e1b73891e0423289f53"
+  "bc3e55519e01bb2ffcd55ca2cd958bfb9a54b75610a47b268216d0a14e21b0d0",
+  "91aca003991b23391f91924343f185d05ff05450f68e79270daa8019e40d77e9",
+  "8c7218c9f84b02db644fa676f06a2319bef73cbcbaa5452e847e453d702673a2",
+  "cea7eba3089add526f8fd1b3b6bf5e9b72c394d809bb1a66ee89c308c276ec78"
  ]
 }
