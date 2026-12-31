@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.12",
- "neu": "Piraten fliegen den Rostfalken aus echten Werftteilen. Die feste Bordkanone gibt es ab Schiffsstufe 5. Der Pilot feuert mit links. Große Klangkristalle und Metallfunde haben eigene Modelle. Bestehende Schiffe könnt ihr im Hangar nach neuer Blaupause umbauen.",
+ "version": "0.84.13",
+ "neu": "Werft ausprobieren: Eigene Schiffe dürfen jetzt bis zu 200 Raumfelder und vier Etagen haben. Das gilt auch in bestehenden Sandbox-Spielständen. Das Schiff braucht weiterhin Platz im Hangar und ein passendes Tor.",
  "verlauf": [
+  {
+   "version": "0.84.13",
+   "neu": "Werft ausprobieren: Eigene Schiffe dürfen jetzt bis zu 200 Raumfelder und vier Etagen haben. Das gilt auch in bestehenden Sandbox-Spielständen. Das Schiff braucht weiterhin Platz im Hangar und ein passendes Tor."
+  },
   {
    "version": "0.84.12",
    "neu": "Piraten fliegen den Rostfalken aus echten Werftteilen. Die feste Bordkanone gibt es ab Schiffsstufe 5. Der Pilot feuert mit links. Große Klangkristalle und Metallfunde haben eigene Modelle. Bestehende Schiffe könnt ihr im Hangar nach neuer Blaupause umbauen."
@@ -36,9 +40,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "a287a4e93064be3170cba6b4e2292012ef2353c7202d3c952ce84f493e8e927b",
- "groesse": 85167528,
- "sha256": "57d71b098ccf3ba998aac72a076c4781a3343b35b53888cd710bb05f81ea2825",
+ "anleitung": "3003bab83438fd7fc128a364243bbcc8f5b7c8eb3e861a1df14ab1e3d7f9f872",
+ "groesse": 85167576,
+ "sha256": "46603309338e92649b0f270c21d660141140027a553f006278882a1fcf7a365d",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -112,15 +116,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "33df3474c8e9e12eea6a8666ba723e77611c069284d51e4a44af3c7b983dc1e1",
+  "25b9003097f6b3499a87440e9cc085f5302abb726f3303d25dee0220247a5da0",
   "09b29bd4b84b89c1e53a86fcaa06bd4134f734fb1c9555a970f317f89e8b10d5",
   "9af12f356175d3e8eef60ae168ee666c4add60254b2124ccfb6051a3acf120d7",
   "5da25f6bc903c71274619c23957fd04fb2f3c4f0b1a4adaaa5eea68438de0a67",
   "1eb4df325f70b239932b968c8cf1e4c653d7439cf36b6e25049f6b94994824c9",
   "07f4a821ef056da9d1d8c214133b2532b4bc4add3f989a1e7d0802b7bb881188",
-  "358f2c93a70bdc2fc1abd43bbd709f4d29dc4b34f20b3ca6a036c33163e3ef26",
-  "75b6dacc256e732cccd9d070d2415abbae5b1c88c5c33ae8eabec9835d52185d",
-  "d804e0f372a03e2a206bdf5b1f2ab0b626acad9c7a87e25a1a9440c01b3d40f2",
-  "822c7089e98f2cf6259ca036203b721f24e0417c48c1b4ce62dfedf953db6815"
+  "2a49e9676bba3342f5af6acd4fb172a1b453104f92f5cab14355e8ce3681141f",
+  "f265291dd792bdd16d70ad0f247d0899fe42d944b4a2d2b72a36b442dd707cdc",
+  "c0c342536ba64968113565456d6874630e39db08bbe110c4c88f400f13458444",
+  "53a6531fc74f0f31aab32e33c30bde176d3413cd0a751e1b73891e0423289f53"
  ]
 }
