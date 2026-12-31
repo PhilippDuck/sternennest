@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.9",
- "neu": "Im neuen Abenteuer holt ihr erst eine Energiezelle und schmelzt den ersten Barren selbst. Danach wird der Laser freigeschaltet, der schneller abbaut und mehr Beute liefert. Günstigere Startbauten und mehr Zeit zum Kennenlernen. Bitte alle Mitspieler aktualisieren.",
+ "version": "0.84.10",
+ "neu": "Spielanfang, Großwracks und Piraten in einer Fassung. Im neuen Abenteuer schmelzt ihr den ersten Barren selbst und schaltet den Laser frei. Mit dem eigenen Schiff könnt ihr bei 6 und 12 km Großwracks bergen. Ab 10 km können Piraten auftauchen. Im Modus Friedlich gibt es keine Patrouillen. Bitte alle Mitspieler aktualisieren.",
  "verlauf": [
+  {
+   "version": "0.84.10",
+   "neu": "Spielanfang, Großwracks und Piraten in einer Fassung. Im neuen Abenteuer schmelzt ihr den ersten Barren selbst und schaltet den Laser frei. Mit dem eigenen Schiff könnt ihr bei 6 und 12 km Großwracks bergen. Ab 10 km können Piraten auftauchen. Im Modus Friedlich gibt es keine Patrouillen. Bitte alle Mitspieler aktualisieren."
+  },
   {
    "version": "0.84.9",
    "neu": "Im neuen Abenteuer holt ihr erst eine Energiezelle und schmelzt den ersten Barren selbst. Danach wird der Laser freigeschaltet, der schneller abbaut und mehr Beute liefert. Günstigere Startbauten und mehr Zeit zum Kennenlernen. Bitte alle Mitspieler aktualisieren."
@@ -24,9 +28,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "081b9f97723d87cd8455776d1c5505e44a00a4c9f78b3c59382c31e650b65d10",
- "groesse": 85144640,
- "sha256": "0bf2d8b8891d617d97231ad5f19f83f972829c02a1b2537253d31c8a8f1029ce",
+ "anleitung": "e301e04211985a0f49634f830b980eb39af68a87145898ed07c27ce8299ccfc1",
+ "groesse": 85156240,
+ "sha256": "631a20720efa1e6d19ba6bda036831bd8ed29aa0d199c7801fbfdbd7636c8263",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -100,15 +104,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "f2ee3db043e69bb57105ee70e74963f432a82a0d070e61b20dc77b9a9b9580a6",
+  "d9a9f221d72a0315f6489fa80fb128a652aedf9a596a1851cd67c4c670f705f5",
   "09b29bd4b84b89c1e53a86fcaa06bd4134f734fb1c9555a970f317f89e8b10d5",
   "9af12f356175d3e8eef60ae168ee666c4add60254b2124ccfb6051a3acf120d7",
   "5da25f6bc903c71274619c23957fd04fb2f3c4f0b1a4adaaa5eea68438de0a67",
   "1eb4df325f70b239932b968c8cf1e4c653d7439cf36b6e25049f6b94994824c9",
   "07f4a821ef056da9d1d8c214133b2532b4bc4add3f989a1e7d0802b7bb881188",
-  "082a8e84c7ccef7be990ebbec3390f49c4690c2844242a0690c6bc227ac0a284",
-  "00aa975d1d8e8b6a99f3bb3cc3b81c9607db86a09646f9de811281d537edac96",
-  "66ba71eee2af448dff56b7a3a2096c2c5f3062d902704e233ebdc29d1bac413a",
-  "5d95ceb37d40da0d96d6954378b9a6cfae6a4805fe2ceb98d7e74c7cb7ff9b60"
+  "9ac321b40d1738cfb4dd81f1c4f8bd50a9d576d705ca0ad9d4f1979c70642c61",
+  "ec5808bd6019835c57cbba29b96ad38b359451fee49a6e9633a859f4d354a059",
+  "b37511484ea08828d0d786198c7ce614acb2e322ed8ae9136f690e7470c61beb",
+  "1d265c2ab95d3d81d3801ef20ec100523dd9b10545b0533f736489f3c2541bf3"
  ]
 }
