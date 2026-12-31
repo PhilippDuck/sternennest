@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.17",
- "neu": "Piratensalven ziehen helle orange Leuchtspuren. Treffer folgen der eigenen Hülle und blitzen im Cockpit auf. Beschädigte Schiffe rauchen und zeigen bei stärkerem Schaden Feuer. Treffer klingen dumpfer und leiser. Abschüsse zeigen einen größeren Feuerball, Folgeblitze und Trümmer.",
+ "version": "0.84.18",
+ "neu": "Q wechselt Bergbau und Kampf. Drei Piratenarten mit sichtbaren Schüssen. Neue Preise und große Zahlen. Presse und Ofen auch im eigenen Schiff. Traktorstrahl (G). Blaupausen-Sammlung für alle Spielstände. Neue Farben, Skins und Schweife zum Finden. Riesenasteroiden kommen woanders wieder. Essen, Trinken, Kerzen. Neues Pausenmenü mit Grafik und Rückmeldung.",
  "verlauf": [
+  {
+   "version": "0.84.18",
+   "neu": "Q wechselt Bergbau und Kampf. Drei Piratenarten mit sichtbaren Schüssen. Neue Preise und große Zahlen. Presse und Ofen auch im eigenen Schiff. Traktorstrahl (G). Blaupausen-Sammlung für alle Spielstände. Neue Farben, Skins und Schweife zum Finden. Riesenasteroiden kommen woanders wieder. Essen, Trinken, Kerzen. Neues Pausenmenü mit Grafik und Rückmeldung."
+  },
   {
    "version": "0.84.17",
    "neu": "Piratensalven ziehen helle orange Leuchtspuren. Treffer folgen der eigenen Hülle und blitzen im Cockpit auf. Beschädigte Schiffe rauchen und zeigen bei stärkerem Schaden Feuer. Treffer klingen dumpfer und leiser. Abschüsse zeigen einen größeren Feuerball, Folgeblitze und Trümmer."
@@ -56,9 +60,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "8e29bd94957280b80f21d410b84661ed42a2f8c2c72fc0f28c93944ad16d433f",
- "groesse": 85186712,
- "sha256": "41575e4edb991d17c26ef81bb1fa1e524f20590ba7e00dce9408d5e765a808e4",
+ "anleitung": "b4716dfe766b660dca781959dd24acd929c9fcd60710878c8a365d08881a67f8",
+ "groesse": 85252240,
+ "sha256": "881a89a44121481ccd1d527d3fcac8461ee5637066619d79f0fd0dfc7b9bbf70",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -132,15 +136,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "1e5bcdae885d1f2c683a705f7f2afb04fd39e0898d13f4bac35a37645273778c",
-  "09b29bd4b84b89c1e53a86fcaa06bd4134f734fb1c9555a970f317f89e8b10d5",
-  "9af12f356175d3e8eef60ae168ee666c4add60254b2124ccfb6051a3acf120d7",
-  "5da25f6bc903c71274619c23957fd04fb2f3c4f0b1a4adaaa5eea68438de0a67",
-  "1eb4df325f70b239932b968c8cf1e4c653d7439cf36b6e25049f6b94994824c9",
-  "07f4a821ef056da9d1d8c214133b2532b4bc4add3f989a1e7d0802b7bb881188",
-  "6559c3384d1c905c43146b3a576f15319c11cfacd7cc8a5fc77a9b3e28b4e6dd",
-  "3b19987a30d0f3e6c9f2599f403367311ac8e1a298f46c13543eb88aad27afa8",
-  "9b7f88228befcbdcd7a6bacf3edc28e88cd4be679c6599287cf3bb4acbb73a15",
-  "4da9168fa554046b49cb2320ba3dd9c4e2ef86302af46ec4d20600cc7474a982"
+  "46875f4e5e9114173574ba4b4a2f50e7cd24bf9ec942c5432a150f428d1694f0",
+  "33e2521aa2665642fe57327ce37cba438da3681b86f9cba5755d0c69a384f6ae",
+  "06c627e6e71b05cb67740d4ab67c8d9d2a5b09cd61933676726c5689a148eb25",
+  "09061378fc883c89fbedeb4f9b733c979c71a74f19d7e5b91a5f9926eb483f06",
+  "50ca5e480d800c9a81eaf7cf62f082b09971712c2548870d52752860c2f9f590",
+  "15efe34bf3abe3a1f8d6c571eb02e8ea70856a7191ef76f18d8048e2c1040bf7",
+  "32be6e8ece78e89bfb954affc5d774761d85bf2699e1e0db7ca442c46d853907",
+  "684e0a9d20f5e2cffeea15bcd4970c84d74f1f894455f2d0249d0d64782f83a0",
+  "c31577ad7ee1f3c4a831d7b309fc1df16c34dacf5418f0b2b1004cc24d6be1e6",
+  "6ff2c791dda498311186033d97903fb3fb90fdecc0ed6307abe8ea72141dd6aa"
  ]
 }
