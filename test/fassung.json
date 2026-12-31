@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.16",
- "neu": "Im Cockpit bleibt Linksklick auf dem Hauptgerät. Mausrad oder Nummern wechseln das Zweitgerät für Rechtsklick. Das große Radar öffnet mit M. Piraten fliegen Angriffspässe und feuern sichtbare, hörbare Salven. Treffer blitzen und sprühen Splitter. Ein Ring am Fadenkreuz zeigt die gegnerische Hülle.",
+ "version": "0.84.17",
+ "neu": "Piratensalven ziehen helle orange Leuchtspuren. Treffer folgen der eigenen Hülle und blitzen im Cockpit auf. Beschädigte Schiffe rauchen und zeigen bei stärkerem Schaden Feuer. Treffer klingen dumpfer und leiser. Abschüsse zeigen einen größeren Feuerball, Folgeblitze und Trümmer.",
  "verlauf": [
+  {
+   "version": "0.84.17",
+   "neu": "Piratensalven ziehen helle orange Leuchtspuren. Treffer folgen der eigenen Hülle und blitzen im Cockpit auf. Beschädigte Schiffe rauchen und zeigen bei stärkerem Schaden Feuer. Treffer klingen dumpfer und leiser. Abschüsse zeigen einen größeren Feuerball, Folgeblitze und Trümmer."
+  },
   {
    "version": "0.84.16",
    "neu": "Im Cockpit bleibt Linksklick auf dem Hauptgerät. Mausrad oder Nummern wechseln das Zweitgerät für Rechtsklick. Das große Radar öffnet mit M. Piraten fliegen Angriffspässe und feuern sichtbare, hörbare Salven. Treffer blitzen und sprühen Splitter. Ein Ring am Fadenkreuz zeigt die gegnerische Hülle."
@@ -52,9 +56,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "c24171b5ac436370f6b069469f7b2012bf36b4177832cfde91a64fb80ccbd9d0",
- "groesse": 85181816,
- "sha256": "2df21227e1d24813a02aa7e1d750a960a3308d8520930728b4f4982f6ecc90a9",
+ "anleitung": "8e29bd94957280b80f21d410b84661ed42a2f8c2c72fc0f28c93944ad16d433f",
+ "groesse": 85186712,
+ "sha256": "41575e4edb991d17c26ef81bb1fa1e524f20590ba7e00dce9408d5e765a808e4",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -128,15 +132,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "058edc98529e58e45df85f145a94f64ee1606546078bc1bf046c4fb197107b29",
+  "1e5bcdae885d1f2c683a705f7f2afb04fd39e0898d13f4bac35a37645273778c",
   "09b29bd4b84b89c1e53a86fcaa06bd4134f734fb1c9555a970f317f89e8b10d5",
   "9af12f356175d3e8eef60ae168ee666c4add60254b2124ccfb6051a3acf120d7",
   "5da25f6bc903c71274619c23957fd04fb2f3c4f0b1a4adaaa5eea68438de0a67",
   "1eb4df325f70b239932b968c8cf1e4c653d7439cf36b6e25049f6b94994824c9",
   "07f4a821ef056da9d1d8c214133b2532b4bc4add3f989a1e7d0802b7bb881188",
-  "ccd3d7c55d7faebec7f70d90bbc30aafd07197dc6603c33f83d6352172b207ef",
-  "5a3fc03d08b510ad8ae52007a291dfa13480579b96c2174bdd06640c6d5662e8",
-  "b91ef48cf7860db3d450c3d25d16e12ac0798c7d966ab1300362a49114848dc7",
-  "e5b03dcb8324fb156a16ece0601d1ccdbc97081f2139b16db637487ce9e5ccb0"
+  "6559c3384d1c905c43146b3a576f15319c11cfacd7cc8a5fc77a9b3e28b4e6dd",
+  "3b19987a30d0f3e6c9f2599f403367311ac8e1a298f46c13543eb88aad27afa8",
+  "9b7f88228befcbdcd7a6bacf3edc28e88cd4be679c6599287cf3bb4acbb73a15",
+  "4da9168fa554046b49cb2320ba3dd9c4e2ef86302af46ec4d20600cc7474a982"
  ]
 }
