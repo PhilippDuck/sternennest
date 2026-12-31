@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.19",
- "neu": "Leichterer Anfang: ein großer Knopf im Menü, immer nur ein kurzes Ziel und ein goldener Pfeil dorthin. Tasten stehen nur da, bis ihr sie kennt, H zeigt alle. Es zählt, was im Fadenkreuz ist: E tut genau das, was dasteht, auch wenn etwas dicht daneben steht. Das Zeichenbrett ist neu gestaltet, Schiffs-Verbesserungen findet ihr jetzt unter Tab.",
+ "version": "0.84.20",
+ "neu": "Am Anfang eines neuen Abenteuers taucht kein Erz mehr direkt neben euch auf, und Abgebautes wächst nicht sofort nach. Beim Umbauen steht kein Alien mehr kurz neben dem Schiff. Alte Spielstände aus dem richtigen Spiel sind geprüft und laden vollständig.",
  "verlauf": [
+  {
+   "version": "0.84.20",
+   "neu": "Am Anfang eines neuen Abenteuers taucht kein Erz mehr direkt neben euch auf, und Abgebautes wächst nicht sofort nach. Beim Umbauen steht kein Alien mehr kurz neben dem Schiff. Alte Spielstände aus dem richtigen Spiel sind geprüft und laden vollständig."
+  },
   {
    "version": "0.84.19",
    "neu": "Leichterer Anfang: ein großer Knopf im Menü, immer nur ein kurzes Ziel und ein goldener Pfeil dorthin. Tasten stehen nur da, bis ihr sie kennt, H zeigt alle. Es zählt, was im Fadenkreuz ist: E tut genau das, was dasteht, auch wenn etwas dicht daneben steht. Das Zeichenbrett ist neu gestaltet, Schiffs-Verbesserungen findet ihr jetzt unter Tab."
@@ -64,9 +68,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "a16cf234688ae97cf8a4ed5579297d485a7c321c42f296d46dd9eaf22e2bd963",
- "groesse": 85306968,
- "sha256": "4cc56f37caf89dd1f79c50dd32c76e96634f58cf71e0b0ed607e4d66583e523a",
+ "anleitung": "4e967b6394877b3cf8b34ad3c9e21bccac0d2c9235748de870b30cb06eadbbd3",
+ "groesse": 85307448,
+ "sha256": "c0708e0fa08b732a356a140c12aad0eac3f5cec49dbf6069a7a9486fd8416a3b",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -140,15 +144,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "f9bcd5651ca4da1b55e180f4214cdeaa9bfe4c3cdebd46cc8bf73ecd1ba06094",
+  "443392cf5663c9bd8260d9cd74ae316ae665e08cbc538b230da63dab1044fe2e",
   "3c75380bb88b04f95073de7b5105f2989e70fcd289f7fddd923a7f536330c661",
   "1823d17e825e94aea0c157be773b85a1d04bc4aa9e56a4e8f4ba148bba0c161e",
   "53a8c7b94622fe2a8b551a04d795014360137748749d0e51929aacd78a97465a",
   "80c05504432eb0bf0e01a6176cd6c270b3e8855e51985035978a09f20315005f",
   "23f38e18ec4418cc2a2aa4bf25724aa52215f083b4291be280a5fa9946a1166e",
-  "d756f6639e18a26eba2ebbea1f73cfc28ccf74493e692931665c96bf1e88b63b",
-  "c658debab09c8caf6858bd83fa71f10d7fbb14fcba8258095c25a2d0e882daaa",
-  "c285e521b546ff726ea7118a80ffa2f4b4ad9b149a1a68152e8afe588bd55b5d",
-  "9c39e8fceac9ab4089e3645c3458f4863dc44c88ebaa902826ee75dde05acef3"
+  "1d7cd682a283f1da54ed7062b8626febb99986fb84a24bb7f9d23f2c1f96eb46",
+  "ca50a0cc28b7a848319443421cdfb641ef1cc220c8788d3b665c49172029ecdf",
+  "6b983db406601265ba21359decc565740ae13cfd111c3a9acfb32e20f1d3babd",
+  "c56af6a4e823adf908834efe36689815e278ebd447bc04df788d0d60e77dcfbb"
  ]
 }
