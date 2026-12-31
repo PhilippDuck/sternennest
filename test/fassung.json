@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.18",
- "neu": "Q wechselt Bergbau und Kampf. Drei Piratenarten mit sichtbaren Schüssen. Neue Preise und große Zahlen. Presse und Ofen auch im eigenen Schiff. Traktorstrahl (G). Blaupausen-Sammlung für alle Spielstände. Neue Farben, Skins und Schweife zum Finden. Riesenasteroiden kommen woanders wieder. Essen, Trinken, Kerzen. Neues Pausenmenü mit Grafik und Rückmeldung.",
+ "version": "0.84.19",
+ "neu": "Leichterer Anfang: ein großer Knopf im Menü, immer nur ein kurzes Ziel und ein goldener Pfeil dorthin. Tasten stehen nur da, bis ihr sie kennt, H zeigt alle. Es zählt, was im Fadenkreuz ist: E tut genau das, was dasteht, auch wenn etwas dicht daneben steht. Das Zeichenbrett ist neu gestaltet, Schiffs-Verbesserungen findet ihr jetzt unter Tab.",
  "verlauf": [
+  {
+   "version": "0.84.19",
+   "neu": "Leichterer Anfang: ein großer Knopf im Menü, immer nur ein kurzes Ziel und ein goldener Pfeil dorthin. Tasten stehen nur da, bis ihr sie kennt, H zeigt alle. Es zählt, was im Fadenkreuz ist: E tut genau das, was dasteht, auch wenn etwas dicht daneben steht. Das Zeichenbrett ist neu gestaltet, Schiffs-Verbesserungen findet ihr jetzt unter Tab."
+  },
   {
    "version": "0.84.18",
    "neu": "Q wechselt Bergbau und Kampf. Drei Piratenarten mit sichtbaren Schüssen. Neue Preise und große Zahlen. Presse und Ofen auch im eigenen Schiff. Traktorstrahl (G). Blaupausen-Sammlung für alle Spielstände. Neue Farben, Skins und Schweife zum Finden. Riesenasteroiden kommen woanders wieder. Essen, Trinken, Kerzen. Neues Pausenmenü mit Grafik und Rückmeldung."
@@ -60,9 +64,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "b4716dfe766b660dca781959dd24acd929c9fcd60710878c8a365d08881a67f8",
- "groesse": 85252240,
- "sha256": "881a89a44121481ccd1d527d3fcac8461ee5637066619d79f0fd0dfc7b9bbf70",
+ "anleitung": "a16cf234688ae97cf8a4ed5579297d485a7c321c42f296d46dd9eaf22e2bd963",
+ "groesse": 85306968,
+ "sha256": "4cc56f37caf89dd1f79c50dd32c76e96634f58cf71e0b0ed607e4d66583e523a",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -136,15 +140,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "46875f4e5e9114173574ba4b4a2f50e7cd24bf9ec942c5432a150f428d1694f0",
-  "33e2521aa2665642fe57327ce37cba438da3681b86f9cba5755d0c69a384f6ae",
-  "06c627e6e71b05cb67740d4ab67c8d9d2a5b09cd61933676726c5689a148eb25",
-  "09061378fc883c89fbedeb4f9b733c979c71a74f19d7e5b91a5f9926eb483f06",
-  "50ca5e480d800c9a81eaf7cf62f082b09971712c2548870d52752860c2f9f590",
-  "15efe34bf3abe3a1f8d6c571eb02e8ea70856a7191ef76f18d8048e2c1040bf7",
-  "32be6e8ece78e89bfb954affc5d774761d85bf2699e1e0db7ca442c46d853907",
-  "684e0a9d20f5e2cffeea15bcd4970c84d74f1f894455f2d0249d0d64782f83a0",
-  "c31577ad7ee1f3c4a831d7b309fc1df16c34dacf5418f0b2b1004cc24d6be1e6",
-  "6ff2c791dda498311186033d97903fb3fb90fdecc0ed6307abe8ea72141dd6aa"
+  "f9bcd5651ca4da1b55e180f4214cdeaa9bfe4c3cdebd46cc8bf73ecd1ba06094",
+  "3c75380bb88b04f95073de7b5105f2989e70fcd289f7fddd923a7f536330c661",
+  "1823d17e825e94aea0c157be773b85a1d04bc4aa9e56a4e8f4ba148bba0c161e",
+  "53a8c7b94622fe2a8b551a04d795014360137748749d0e51929aacd78a97465a",
+  "80c05504432eb0bf0e01a6176cd6c270b3e8855e51985035978a09f20315005f",
+  "23f38e18ec4418cc2a2aa4bf25724aa52215f083b4291be280a5fa9946a1166e",
+  "d756f6639e18a26eba2ebbea1f73cfc28ccf74493e692931665c96bf1e88b63b",
+  "c658debab09c8caf6858bd83fa71f10d7fbb14fcba8258095c25a2d0e882daaa",
+  "c285e521b546ff726ea7118a80ffa2f4b4ad9b149a1a68152e8afe588bd55b5d",
+  "9c39e8fceac9ab4089e3645c3458f4863dc44c88ebaa902826ee75dde05acef3"
  ]
 }
