@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.20",
- "neu": "Am Anfang eines neuen Abenteuers taucht kein Erz mehr direkt neben euch auf, und Abgebautes wächst nicht sofort nach. Beim Umbauen steht kein Alien mehr kurz neben dem Schiff. Alte Spielstände aus dem richtigen Spiel sind geprüft und laden vollständig.",
+ "version": "0.84.21",
+ "neu": "Eigene Schiffe: Werftpunkte ersetzen die Grenzen für Felder und Etagen. Tempo kommt aus Schub und Gewicht, Wendigkeit aus Steuerdüsen. Am Zeichenbrett zeigen drei Balken Tempo, Wendigkeit und Punkte, schon bevor ihr ein Teil setzt. Die fertigen Entwürfe haben Steuerdüsen. Alle brauchen diese Fassung, um zusammen zu spielen.",
  "verlauf": [
+  {
+   "version": "0.84.21",
+   "neu": "Eigene Schiffe: Werftpunkte ersetzen die Grenzen für Felder und Etagen. Tempo kommt aus Schub und Gewicht, Wendigkeit aus Steuerdüsen. Am Zeichenbrett zeigen drei Balken Tempo, Wendigkeit und Punkte, schon bevor ihr ein Teil setzt. Die fertigen Entwürfe haben Steuerdüsen. Alle brauchen diese Fassung, um zusammen zu spielen."
+  },
   {
    "version": "0.84.20",
    "neu": "Am Anfang eines neuen Abenteuers taucht kein Erz mehr direkt neben euch auf, und Abgebautes wächst nicht sofort nach. Beim Umbauen steht kein Alien mehr kurz neben dem Schiff. Alte Spielstände aus dem richtigen Spiel sind geprüft und laden vollständig."
@@ -68,9 +72,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "4e967b6394877b3cf8b34ad3c9e21bccac0d2c9235748de870b30cb06eadbbd3",
- "groesse": 85307448,
- "sha256": "c0708e0fa08b732a356a140c12aad0eac3f5cec49dbf6069a7a9486fd8416a3b",
+ "anleitung": "b2c049735987dbd3addd6bb203c159819ba6cd3d47770d42fb9bf70102a6fa2e",
+ "groesse": 85309560,
+ "sha256": "db290a94248047cb9a6b5bd8e5c9627250da51bcae230de36828a3640a6e12f5",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -144,15 +148,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "443392cf5663c9bd8260d9cd74ae316ae665e08cbc538b230da63dab1044fe2e",
+  "b5fdde1130d80a8fcfa99e9536f64c4cce30d40ad5462f5b003ea6b8714e590d",
   "3c75380bb88b04f95073de7b5105f2989e70fcd289f7fddd923a7f536330c661",
   "1823d17e825e94aea0c157be773b85a1d04bc4aa9e56a4e8f4ba148bba0c161e",
   "53a8c7b94622fe2a8b551a04d795014360137748749d0e51929aacd78a97465a",
   "80c05504432eb0bf0e01a6176cd6c270b3e8855e51985035978a09f20315005f",
   "23f38e18ec4418cc2a2aa4bf25724aa52215f083b4291be280a5fa9946a1166e",
-  "1d7cd682a283f1da54ed7062b8626febb99986fb84a24bb7f9d23f2c1f96eb46",
-  "ca50a0cc28b7a848319443421cdfb641ef1cc220c8788d3b665c49172029ecdf",
-  "6b983db406601265ba21359decc565740ae13cfd111c3a9acfb32e20f1d3babd",
-  "c56af6a4e823adf908834efe36689815e278ebd447bc04df788d0d60e77dcfbb"
+  "cc3ac41d3bfab0138148abc7b421b8a40df44635f075c5097441f40ad444a271",
+  "01737c3ff93f9a44ed45da43a783863dbab47814247a51a096a661a8378e805f",
+  "b6b9ad25f7ed36d0d5a05907cb63cf6034239b4aed1703fe5e1d370a241da744",
+  "cdcd35a993c43279bb750b1b589fb381ee0789fc99f4813088dc9421898e73ab"
  ]
 }
