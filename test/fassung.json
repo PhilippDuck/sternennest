@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.21",
- "neu": "Eigene Schiffe: Werftpunkte ersetzen die Grenzen für Felder und Etagen. Tempo kommt aus Schub und Gewicht, Wendigkeit aus Steuerdüsen. Am Zeichenbrett zeigen drei Balken Tempo, Wendigkeit und Punkte, schon bevor ihr ein Teil setzt. Die fertigen Entwürfe haben Steuerdüsen. Alle brauchen diese Fassung, um zusammen zu spielen.",
+ "version": "0.84.22",
+ "neu": "Euer Feedback ist drin: Der Kompass zeigt eigene Schiffe der anderen wieder. Alle sehen dasselbe Ziel. Essen, Trinken und Anstoßen gehen im Sitzen. „Rucksack voll“ steht groß in der Mitte, und die erste Energiezelle hat ein klares Ziel. Neu: Schildgenerator ab Schiffsstufe 6, Piraten fliegen nach denselben Regeln wie ihr. Alle brauchen diese Fassung.",
  "verlauf": [
+  {
+   "version": "0.84.22",
+   "neu": "Euer Feedback ist drin: Der Kompass zeigt eigene Schiffe der anderen wieder. Alle sehen dasselbe Ziel. Essen, Trinken und Anstoßen gehen im Sitzen. „Rucksack voll“ steht groß in der Mitte, und die erste Energiezelle hat ein klares Ziel. Neu: Schildgenerator ab Schiffsstufe 6, Piraten fliegen nach denselben Regeln wie ihr. Alle brauchen diese Fassung."
+  },
   {
    "version": "0.84.21",
    "neu": "Eigene Schiffe: Werftpunkte ersetzen die Grenzen für Felder und Etagen. Tempo kommt aus Schub und Gewicht, Wendigkeit aus Steuerdüsen. Am Zeichenbrett zeigen drei Balken Tempo, Wendigkeit und Punkte, schon bevor ihr ein Teil setzt. Die fertigen Entwürfe haben Steuerdüsen. Alle brauchen diese Fassung, um zusammen zu spielen."
@@ -72,9 +76,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "b2c049735987dbd3addd6bb203c159819ba6cd3d47770d42fb9bf70102a6fa2e",
- "groesse": 85309560,
- "sha256": "db290a94248047cb9a6b5bd8e5c9627250da51bcae230de36828a3640a6e12f5",
+ "anleitung": "8fd1dde2b88a7e11fce2b8e0efe20cd680226771f7d0acd51bf5fa6c2c17a0a5",
+ "groesse": 85327216,
+ "sha256": "5af4921bb4f0aef3c6dedec04a71edec736b841a96cb2b4cc12a9ec9ba71d0e7",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -148,15 +152,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b5fdde1130d80a8fcfa99e9536f64c4cce30d40ad5462f5b003ea6b8714e590d",
+  "de8eb8e75a6d9a923fa4328db9e7d98b173d1e233bd8b61ed92b41a773333e15",
   "3c75380bb88b04f95073de7b5105f2989e70fcd289f7fddd923a7f536330c661",
   "1823d17e825e94aea0c157be773b85a1d04bc4aa9e56a4e8f4ba148bba0c161e",
   "53a8c7b94622fe2a8b551a04d795014360137748749d0e51929aacd78a97465a",
   "80c05504432eb0bf0e01a6176cd6c270b3e8855e51985035978a09f20315005f",
   "23f38e18ec4418cc2a2aa4bf25724aa52215f083b4291be280a5fa9946a1166e",
-  "cc3ac41d3bfab0138148abc7b421b8a40df44635f075c5097441f40ad444a271",
-  "01737c3ff93f9a44ed45da43a783863dbab47814247a51a096a661a8378e805f",
-  "b6b9ad25f7ed36d0d5a05907cb63cf6034239b4aed1703fe5e1d370a241da744",
-  "cdcd35a993c43279bb750b1b589fb381ee0789fc99f4813088dc9421898e73ab"
+  "b8e158c35bf2d89fd454a61cf9e4b59bf532482743585f8cc66523560003ba5d",
+  "9220db9f582a277da3110747a1f29a45eaac185cc1f9c8503462ca7e4bbfd7e4",
+  "2546e2d2b22568274c3d1c57b5d8822e0847c5eb83ade6f258e560ad0ef9a7c5",
+  "a3c8a74a1a0ec78a5b193e24d1845166d2e47aeafef91a6b45a7320b9c93404e"
  ]
 }
