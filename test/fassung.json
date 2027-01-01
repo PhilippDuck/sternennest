@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.84.23",
- "neu": "Neuer Spielanfang, nur in neuen Abenteuern: Die Hacke ist schwächer, ihr schmelzt eure Barren erst selbst, Hangar und Shuttle baut ihr nacheinander. Beete sind leer, eine Frucht ist der Samen. Acht bebilderte Erklärkarten bestätigt jeder selbst, nachlesen unter Tab, Wissen. Alle brauchen diese Fassung, um zusammen zu spielen.",
+ "version": "0.85.1",
+ "neu": "Hohe Energiefeld-Tore sind auf jeder Höhe offen. Ofen und Presse: Menge wählen, auf alle verteilen, Höchstmenge für Aliens. Genommenes verschwindet vom Tresen. Schiffseditor hilft bei zu wenig Strom. Lageranzeige mit Sparziel (I), Wohlfühlkarte mit Raumnamen (Tab), Bauvorschau ruckelt nicht mehr. Alle brauchen diese Fassung, um zusammen zu spielen.",
  "verlauf": [
+  {
+   "version": "0.85.1",
+   "neu": "Hohe Energiefeld-Tore sind auf jeder Höhe offen. Ofen und Presse: Menge wählen, auf alle verteilen, Höchstmenge für Aliens. Genommenes verschwindet vom Tresen. Schiffseditor hilft bei zu wenig Strom. Lageranzeige mit Sparziel (I), Wohlfühlkarte mit Raumnamen (Tab), Bauvorschau ruckelt nicht mehr. Alle brauchen diese Fassung, um zusammen zu spielen."
+  },
   {
    "version": "0.84.23",
    "neu": "Neuer Spielanfang, nur in neuen Abenteuern: Die Hacke ist schwächer, ihr schmelzt eure Barren erst selbst, Hangar und Shuttle baut ihr nacheinander. Beete sind leer, eine Frucht ist der Samen. Acht bebilderte Erklärkarten bestätigt jeder selbst, nachlesen unter Tab, Wissen. Alle brauchen diese Fassung, um zusammen zu spielen."
@@ -80,9 +84,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "5db76aede8af42f60d8da21820f261be64c24b867d516c4945a8956cc230d5dc",
- "groesse": 85355256,
- "sha256": "8637bc36cafc0c064b98b9f5a33ff0698917301324ad17fc2fb394242abd02e2",
+ "anleitung": "9b30b34a8e9eae127ba0f5374fa964a08dc20d106ec490d07421f788ac4f4fa8",
+ "groesse": 85414576,
+ "sha256": "c5b1a443556a776f387a703c4a62a451af43d56c29c6e2e02940188f7485dd32",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -156,15 +160,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "7dd2dc79a6a91752dab21279fcf9ae79c1a852e3e8d9b9b9e95d516668fca58b",
+  "1ad936dd0b7b19f07ca5ef47b7544296bf120e383e3cbb24d91db495a8e34f59",
   "3c75380bb88b04f95073de7b5105f2989e70fcd289f7fddd923a7f536330c661",
   "1823d17e825e94aea0c157be773b85a1d04bc4aa9e56a4e8f4ba148bba0c161e",
   "53a8c7b94622fe2a8b551a04d795014360137748749d0e51929aacd78a97465a",
   "80c05504432eb0bf0e01a6176cd6c270b3e8855e51985035978a09f20315005f",
   "23f38e18ec4418cc2a2aa4bf25724aa52215f083b4291be280a5fa9946a1166e",
-  "a645b5f524f4141b00571dc90f92f83f85cb5ae865d14170043ba2491135cb76",
-  "4eed976844d979c20ab62693315be3a59bd5afb743474cde46db78d2d0348273",
-  "071682ac7c8a86bdddf903a03dc28db445ea07fcbc29a651b858e3cc5a9e84fe",
-  "aeb93741515d33052bf84d3076d1990b380f2841b2481d0139e5585e6e8d25ed"
+  "c11862620be6a1b3b98e3415c9c6faf8aa72cc10850e9a72b96633fea269ea30",
+  "07bfd11c54bde104aa46c847618dd9751b6e8455aa2a343854ca008831fdafc3",
+  "1f5a2c1ca4e12a9b646a41fd40d6f84c0506815af3ba707663c30065ac4d2728",
+  "f116c6748ccdac7164f42b8e22274dd4b0ac84e0eb3f1a6321ddb1c929dc59f0"
  ]
 }
