@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.85.2",
- "neu": "Schiff als Sparziel: Fehlt Material, stellt ihr es als durchscheinenden Entwurf in den Hangar, alle legen mit E Material hinein, und es wird fest. Neu im All: ein Riesenwrack voller Schrott, rund 350 m entfernt, schon mit dem ersten Shuttle zu erreichen. Alle brauchen diese Fassung, um zusammen zu spielen.",
+ "version": "0.85.3",
+ "neu": "Gäste kommen mit eigenem Schiff: Baut einen Besucherparkplatz, gebt ihnen Platz, Essen und Trinken, dafür gibt es Geschenke. Teller und Schüsseln lassen sich am Suppentopf füllen. Umkleide: E an einem Spiegel, Farben und Kleidung wählen. Garten: Gießen braucht jetzt Wasser, Eis aus dem All füllt den Wassertank. Alle brauchen diese Fassung, um zusammen zu spielen.",
  "verlauf": [
+  {
+   "version": "0.85.3",
+   "neu": "Gäste kommen mit eigenem Schiff: Baut einen Besucherparkplatz, gebt ihnen Platz, Essen und Trinken, dafür gibt es Geschenke. Teller und Schüsseln lassen sich am Suppentopf füllen. Umkleide: E an einem Spiegel, Farben und Kleidung wählen. Garten: Gießen braucht jetzt Wasser, Eis aus dem All füllt den Wassertank. Alle brauchen diese Fassung, um zusammen zu spielen."
+  },
   {
    "version": "0.85.2",
    "neu": "Schiff als Sparziel: Fehlt Material, stellt ihr es als durchscheinenden Entwurf in den Hangar, alle legen mit E Material hinein, und es wird fest. Neu im All: ein Riesenwrack voller Schrott, rund 350 m entfernt, schon mit dem ersten Shuttle zu erreichen. Alle brauchen diese Fassung, um zusammen zu spielen."
@@ -88,9 +92,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "64ba9f6357c9cb7e015532efa41b65043b44ab485ce2c02a02e613f4ded10a2c",
- "groesse": 85461216,
- "sha256": "1b8ee60c22071138ce4f0565eb12f218fccbe72f7711567e88fb2caeed2de0d4",
+ "anleitung": "a8e447167f4ce2f0bcec022c5fdf0fbdabea37a944b6b9bdeeef4ae867391ae2",
+ "groesse": 85564904,
+ "sha256": "d9d4b8644521b05849f07a8b6bf296d6f4de379f524d779f25e947e8b4002301",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -164,15 +168,15 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "6214538e1013ffb9d577d5b7a7a71002166fd2fd11d4d0849d20b978e2fccbd7",
-  "3c75380bb88b04f95073de7b5105f2989e70fcd289f7fddd923a7f536330c661",
-  "1823d17e825e94aea0c157be773b85a1d04bc4aa9e56a4e8f4ba148bba0c161e",
-  "53a8c7b94622fe2a8b551a04d795014360137748749d0e51929aacd78a97465a",
-  "80c05504432eb0bf0e01a6176cd6c270b3e8855e51985035978a09f20315005f",
-  "23f38e18ec4418cc2a2aa4bf25724aa52215f083b4291be280a5fa9946a1166e",
-  "4e5a57b7fdf7377a4d68ed206338316a4f1b167ef1d20c303e1df6f1dcf8515c",
-  "9d0b2874041c7ac1a5f95c2a4fbb6b6eb49d4f0e9bf4d3ad7973e35a78025e8d",
-  "43130ff84f0a19f573a4cb0c9e7845b53d3014e73cd1695d5f051a1c1a6a16bb",
-  "f45c58cf5e94edce0aeae401483f7ab8f2ff7c7d80df2ee2e5e292713556fe3a"
+  "91b7083d84181102a3837b8422098462cc03902add7bfbbb7d51d493523cb752",
+  "d1b5e7549ff0c0e4100d2162c54558b4581c12dd628189edecb053a4b8f0f6dd",
+  "baa9381440be05d281aecb4303bafea4fa9b5332608cbcda74629c7877a5c86a",
+  "bd9eb5a1c128c6d3936c2c1857bca67cc00e77ced160001389e305f0445adfc2",
+  "a0bd65bdf9b4a68416e671e671993effd1186995360fad3cbd340b235680855d",
+  "baec6fc4dae3049d3df4123810489831eeae3d5202789cf2759a35eecca059f2",
+  "2921f5ba0f18456f98cf74de967a7a005cd83ed1e4f9609b4981b68596a7d6bb",
+  "97c4fb778f694756fbdb7daf6280d2fcc94f2538d0cdb78eb4bbaf8924c5584e",
+  "8ca7d4c256320c4af6c4e11f93a1179460f9105c270277406755aac6859809ec",
+  "41c5470c2eef501b08b88b4ff338f3e648f315a8a5b6999147ea34bc5e91697a"
  ]
 }
