@@ -1,7 +1,11 @@
 {
- "version": "0.87",
- "neu": "Gesten und Sprüche mit Y, Spiel auf Englisch umstellbar, neues Handelsfenster. Gekauft und verkauft wird nur noch auf der Raumstation, Handelspult und Abbaudrohnen sind weg, ihr bekommt alles zurück. Der Laserstrahl kommt gerade aus dem Gerät, am Anfang gibt es immer genug Schrott, und Gewächshaus-Streben lassen sich färben. Alle brauchen diese Fassung, um zusammen zu spielen.",
+ "version": "0.90",
+ "neu": "Das große Sonnensystem: Mit eigenem Schiff und Reiseantrieb zu fernen Planeten fliegen und mit dem Shuttle selbst landen. Raumkampf mit Trefferorten, Panzerung und Raketen. Mutterschiff von außen gestalten, neue Gäste, Versteckspiel zum Freischlagen. Selbst durch das Tor der Raumstation fliegen. Alle brauchen diese Fassung, um zusammen zu spielen.",
  "verlauf": [
+  {
+   "version": "0.90",
+   "neu": "Das große Sonnensystem: Mit eigenem Schiff und Reiseantrieb zu fernen Planeten fliegen und mit dem Shuttle selbst landen. Raumkampf mit Trefferorten, Panzerung und Raketen. Mutterschiff von außen gestalten, neue Gäste, Versteckspiel zum Freischlagen. Selbst durch das Tor der Raumstation fliegen. Alle brauchen diese Fassung, um zusammen zu spielen."
+  },
   {
    "version": "0.87",
    "neu": "Gesten und Sprüche mit Y, Spiel auf Englisch umstellbar, neues Handelsfenster. Gekauft und verkauft wird nur noch auf der Raumstation, Handelspult und Abbaudrohnen sind weg, ihr bekommt alles zurück. Der Laserstrahl kommt gerade aus dem Gerät, am Anfang gibt es immer genug Schrott, und Gewächshaus-Streben lassen sich färben. Alle brauchen diese Fassung, um zusammen zu spielen."
@@ -331,9 +335,9 @@
    "neu": "Neue Fassungen kommen ab jetzt von allein: Das Spiel sieht im Hauptmenü nach, lädt sie und startet neu."
   }
  ],
- "anleitung": "0e6abc79e58c4f9ad5647bcd75eaccc50fe874aa1a04e60c7973c708b017b529",
- "groesse": 86311016,
- "sha256": "246e26b9c4538ae36e78d2e6997feceda3b705eb78c9634b566cb44eb2c97b3d",
+ "anleitung": "337359c7ad3e2894a59a0170d9227d4225828041bcd6da7e14cfea6375b7d497",
+ "groesse": 86609408,
+ "sha256": "16ff5702ffad6e3a367286a2898d1fab95900d2ad52b89dd93599b06031f48ee",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -407,23 +411,23 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "53faa2e1ecd0908c66e13d5975ba968b0ca3834d7ecfee0637752afd07b78a33",
-  "602584766fc536bace2c2f321dee70c1ef95439402592c71272989652c65844e",
-  "1af59276e921d27ee42eb5b01ea5d8bd11814b2f090284cc4764b98296c87cd7",
-  "abb2df3baad58b4926477ba0a68449fba746e1a73415798c099e8bfab6b5f049",
-  "6661ac0b5ebd78ba0357f1d4b4a168d52d6b31310fd278fbd56111f606a06477",
-  "3174b76caadc460d3d1ab9c2ea71d09832b69cdd6417ea436be6dd5f6ea26c5c",
-  "0551104a8510b46a5b18c72627072af9777ed99870dad5a11102d566a864e56a",
-  "2a1cd8a0a4f48df7a28b69a5465a5f736de4874a56a268b555d52b2162c331eb",
-  "b5b08d7f16479f9537051e9fe5ae1b6839f247ea3d1069697d8b6fcd437599c7",
-  "b20c3d624dec9c1c437d41b35bfc5b21cd840ac3aae0a9668c2b4a5df57fe14e",
-  "3e6a7beed2372894e1c512049d612f420691aaebf3669e74967c56c456ed32cd"
+  "412b8f0605af72317bd264918590340f19681cfbb28f761c6bdffaaa34eb2717",
+  "8c1e48abbfc205515c082913e7faf5f19958682c229f31c6e8b8df98e5db6fec",
+  "97430b0bd59cf7991482d1b93edea3bc13662b14ba61b0f562dd1394e53ccc86",
+  "de07cef1a517009ff0227798cb066717c42ccd5f90780c6c210553d000980e30",
+  "23bf8ac5791644b0a64f53b63321132f8fbb537f15a329381566fc60f7cd78ff",
+  "953e8c91a9f82a26814b2dc001d729f18633a19b8b7e8bdd8fa5a5a92a9bdc8f",
+  "113db6acd22330c09e4f9e082f64da4d88077234e962fa556557b768d359b31f",
+  "61b702a0ab8c41f51b860c2937d7702088f8835121ed547d031d616ecd278d0d",
+  "6ca64a0aa9ddbcd16f3ac25643237ec2696f74d6ea9459432181cacd875d7571",
+  "3be8d2a2b7c6d424d03e194645763796d68db77e8d497fe769e9dd51f3ca86b0",
+  "9942dbf8ef3923d30c85e23bbfcb8b4abf9fd4f1456ae3ceba69d4b516ec7f47"
  ],
  "windows": {
-  "groesse": 114990952,
-  "sha256": "52d5daf4658206c64a5d83e2fce438f77ec9e85a72c8b1185a11c8f89d61d58a",
+  "groesse": 115289344,
+  "sha256": "047873b7606bc83b964c50ff793684882c7b08d5b4514a3ad7ab8e2e68ee74d6",
   "teile": [
-   "cef66d1e2a6b123296364b6d44e9431f453eb35727043fd930df99a785345600",
+   "25ed3c0165d4cb479c7bb0c3349374557b282d4697ffd3f65c7aed86d0614776",
    "3d7ec14f56031a1893bbbd27a53bc0eb6d83248d21ddcfb19f2694ec610c7adf",
    "c0d4c5cc3bd8cbd2c9a5bda4d3a543986d707af660ac8bf9743fa7d29d4216af",
    "00c10cd6983b9662399aa67757eac8217cc5e4e2e2e8650c9100111ebf694d85",
@@ -522,17 +526,17 @@
    "0180009baa2b7bb641f2f660d774eb9a036abae4a61026b704b2f7be278dd1d9",
    "bfb4469121d50325fa4829f3b96e1d2e4c351b97616311fc5cce6be063dac01e",
    "652d3677e3ceba5d792d440c16cf8f1612f1bfd811b3d491fca6b6f3725c6a7f",
-   "6c360b810c4fb0e037e8e5250d58a7faed293aa291862904e6f71dc7e50c7d15",
-   "c95eb1dcf5cba38797f749d32435af9678b41d446bf7c9f6171224baccbc16cc",
-   "c756a880aa050630cfaf2ca84e7edcbf8f49f93da3b3848c4e9eb3d4c0a62ea4",
-   "34eed4196a28e1e169d5be13b7d775b3a21950995017b21a335122c2d220591b",
-   "1b1ef3c4f13dfc943cb5f3411be342005cc4ffa1a3fb251dc1aedb0aa334a7ca",
-   "953e4d520e7cc5435a5a7062ddde995caf9d0400e9209dd871c6d3e7ab4aea42",
-   "796cdd702032aa87ee1841eb96d3c28fa5e96cebd8975de83faf4223a8b33e89",
-   "e6bd62238936591018f85f89b7fde5075d72f2bb0c9818a81b2922854c95e076",
-   "ef416a4ced1440f96d5e455e32f542eed62dce2ad939ce6ad10b6658acc4c3ba",
-   "88af17e4e53141fb77a0b2c59ba1e53997070838aa3fc0396ae259113d76ccb0",
-   "7c9376b657cddbecaa1f2b9668274c387e48b9ffbde08c723416ad5afc40fcbc"
+   "844594e6f7cec28fc879054c79dbb2a67c881ae6f5aaf822bd465e713df17af6",
+   "40384c0db972bddd76c5727ae9518015154aef2899d26f8d2bfa813b2fe4cab2",
+   "5fdb829b0cbb55dc498bedf6a9c4f04156fb3bd4b647f56c3208d1d74e635d3c",
+   "4438a7767d4e3282f96ef5dded8ebb11227646dffa5ed07c30da5a5d8537634f",
+   "a1c4a7cf93cd060ecfe135c8a407a593d452d2ceb330938af6839e91f78e0add",
+   "4099a0267083e01cc59ba3aac6092d4e1a56344d8e751417e951f5bdb22233e3",
+   "517415683ff2c4d764b31b7bbe490761014b17ff8582d52562dacb089d4caebc",
+   "7105cc2fdcf43b5e0c0838050e1269ae92f7ffcaf1d8e7b83d7b9c7bbeb10109",
+   "552816fcca526faebd26a01cf6f00ed7febf434ad2e35c9bb20ee0e85cfabeb3",
+   "9a8a90a4e72ac6f0f2b0714f35e8a4d3e6e343d0cc74eb6b4f03b1a9f3a8e4ca",
+   "6218a40c3c9efbbae17f63af559c79e063f8b82b5199b098c86b3ba1eb463fb8"
   ]
  }
 }
