@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.88",
- "neu": "Ein ganzes Sonnensystem: ferne Planeten, in jeder neuen Welt andere. Hin geht es mit eigenem Schiff und Reiseantrieb (F), landen mit dem Shuttle (T), Karte mit M. Die Sonne ist gefährlich. Zum Ausprobieren: Welt \"Sonnensystem ausprobieren\" mit fertigem Schiff. Dazu: Mutterschiff von außen gestalten (B), Handel, Gesten, Englisch. Alle brauchen diese Fassung.",
+ "version": "0.89",
+ "neu": "Warp-Ansicht mit langen Sternstreifen, im Reiseantrieb fliegt ihr durch alles hindurch, nur nicht durch die Sonne. Schiffskämpfe: Treffer haben einen Ort, Panzerung, Raketen (Q, dann rechte Maustaste). Zum Ausprobieren: Welt \"Raumkampf ausprobieren\". Behoben: Ruckler beim Landen, Schiff wurde langsam, wenn der Pilot aufstand. Alle brauchen diese Fassung.",
  "verlauf": [
+  {
+   "version": "0.89",
+   "neu": "Warp-Ansicht mit langen Sternstreifen, im Reiseantrieb fliegt ihr durch alles hindurch, nur nicht durch die Sonne. Schiffskämpfe: Treffer haben einen Ort, Panzerung, Raketen (Q, dann rechte Maustaste). Zum Ausprobieren: Welt \"Raumkampf ausprobieren\". Behoben: Ruckler beim Landen, Schiff wurde langsam, wenn der Pilot aufstand. Alle brauchen diese Fassung."
+  },
   {
    "version": "0.88",
    "neu": "Ein ganzes Sonnensystem: ferne Planeten, in jeder neuen Welt andere. Hin geht es mit eigenem Schiff und Reiseantrieb (F), landen mit dem Shuttle (T), Karte mit M. Die Sonne ist gefährlich. Zum Ausprobieren: Welt \"Sonnensystem ausprobieren\" mit fertigem Schiff. Dazu: Mutterschiff von außen gestalten (B), Handel, Gesten, Englisch. Alle brauchen diese Fassung."
@@ -96,9 +100,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "21d7e384aed768a51857d59ab6eeee3a988485cdbc75c3369d32a07503c6ec7f",
- "groesse": 86624568,
- "sha256": "9e20acfba3d1288edbe89239a2cd7af13147500fd4bffef5da43b82302d4e9cc",
+ "anleitung": "a15ec74803cad172b5e1aeae39bf73517b753ad78f1673d114d5b02b5f364784",
+ "groesse": 86761048,
+ "sha256": "49407740307d6176d96ef1959a29428d43a134d4a1eda6c118259bca500ad9fe",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -172,16 +176,16 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "b271a223fc8410d76bcc2c389c34c0f848d02710ad02782866812262f6761517",
+  "a5e00262192e88faf70e9255eecde82d0220a9bb902a75dfce99ffe0934188fe",
   "8c1e48abbfc205515c082913e7faf5f19958682c229f31c6e8b8df98e5db6fec",
   "97430b0bd59cf7991482d1b93edea3bc13662b14ba61b0f562dd1394e53ccc86",
   "de07cef1a517009ff0227798cb066717c42ccd5f90780c6c210553d000980e30",
   "41ea1a5d9904cae34107a1dc93d537392dcb509d89b93953e9c1bddf5523246e",
   "6b145ecb60353807d7bfa4952cc28aa467b10a71e9af18e24a2656a3ebd658ad",
-  "def3030db350ba087b4d6548b39fe64efaf7684944ac60b14bb6e6d83f20727c",
-  "b16650807c717171ee5a9f70bf53acb2fba3f9dd377cad47ae5d0e5715d4a6b8",
-  "05d84102c0353f4e56e0b0de1d5cac978053a8b88ce687e01ac530eb2e9724f5",
-  "0b984a844a00b6ceaf84c3f47058b7085563c0db383549e805923977ee2b1459",
-  "99452025f1d9e1ae79201bfa4d9de5763d495b799fbde740d59367bb65ff1306"
+  "f06bfdd4dc7c7ac51887936ef89b4ff2cde0eb095992d04bac136f0e83ec7c39",
+  "05aed747f4313f8a78d5f440b7c397b73cc5e067f7d414039da07f372e8323e1",
+  "6401fa99afd8eaf7033678ff406d5465ed30068446d538ce8d3fbe14529bffb2",
+  "830fea95993ea5639885b9b4672bcc482be9a9748a79b2ba0e6d33b4ebfb85e7",
+  "20bc9a54ccbdc38118c27da0d9e2d1073ebf00639430b41954f5be6bfe03c219"
  ]
 }
