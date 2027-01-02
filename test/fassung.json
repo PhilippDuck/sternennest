@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.89.1",
- "neu": "Warp-Ansicht mit langen Sternstreifen, im Reiseantrieb fliegt ihr durch alles hindurch, nur nicht durch die Sonne. Schiffskämpfe: Treffer haben einen Ort, Panzerung, Raketen (Q, dann rechte Maustaste). Zum Ausprobieren: Welt \"Raumkampf ausprobieren\". Behoben: Ruckler beim Landen, Schiff wurde langsam, wenn der Pilot aufstand. Alle brauchen diese Fassung.",
+ "version": "0.91",
+ "neu": "Montagetisch: Ab Schiffsstufe 5 baut ihr aus Platten und Barren Rumpfteile für eigene Schiffe. E halten hämmert mit, dann geht es schneller. Tragt das Teil zum Entwurf im Hangar. Zum Testen: Welt \"Montagetisch ausprobieren\". Dazu Shuttle selbst fliegen, Gäste, Versteckspiel und ein neues Spiel-Icon.",
  "verlauf": [
+  {
+   "version": "0.91",
+   "neu": "Montagetisch: Ab Schiffsstufe 5 baut ihr aus Platten und Barren Rumpfteile für eigene Schiffe. E halten hämmert mit, dann geht es schneller. Tragt das Teil zum Entwurf im Hangar. Zum Testen: Welt \"Montagetisch ausprobieren\". Dazu Shuttle selbst fliegen, Gäste, Versteckspiel und ein neues Spiel-Icon."
+  },
   {
    "version": "0.89.1",
    "neu": "Warp-Ansicht mit langen Sternstreifen, im Reiseantrieb fliegt ihr durch alles hindurch, nur nicht durch die Sonne. Schiffskämpfe: Treffer haben einen Ort, Panzerung, Raketen (Q, dann rechte Maustaste). Zum Ausprobieren: Welt \"Raumkampf ausprobieren\". Behoben: Ruckler beim Landen, Schiff wurde langsam, wenn der Pilot aufstand. Alle brauchen diese Fassung."
@@ -104,9 +108,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "e76b4e7bbc7777f7135058c3695affb3f2905a1304d3521e95539d56cd1bb2c8",
- "groesse": 86761000,
- "sha256": "bd1509178f4daeacae246c68b0a2bf2a2251eb204aeb3c567653b77df745a61e",
+ "anleitung": "27d7199bf466a7ab46ae161fc4dd3cd3d95a4f1a5fb0a29ac5d2390b0d939857",
+ "groesse": 86977608,
+ "sha256": "d7aa90395a863d2b3ffe19ff49a846f5412b47a666023d3f69b7eeba8f5fc6e7",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -180,16 +184,16 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "60fa828eec70e8d255b9a26f8abadf2f98b22924a7c4fd1c72220809087f5236",
-  "8c1e48abbfc205515c082913e7faf5f19958682c229f31c6e8b8df98e5db6fec",
-  "97430b0bd59cf7991482d1b93edea3bc13662b14ba61b0f562dd1394e53ccc86",
-  "de07cef1a517009ff0227798cb066717c42ccd5f90780c6c210553d000980e30",
-  "41ea1a5d9904cae34107a1dc93d537392dcb509d89b93953e9c1bddf5523246e",
-  "6b145ecb60353807d7bfa4952cc28aa467b10a71e9af18e24a2656a3ebd658ad",
-  "f06bfdd4dc7c7ac51887936ef89b4ff2cde0eb095992d04bac136f0e83ec7c39",
-  "826e1c155951ca0f71752b56df10d12cdbb5266260714752d94e3ba33d005db4",
-  "92b018d8038b7c746ed087b33d7fabd35bb4f4526e2a360dbc684d2575bf6b9d",
-  "4a1036b33ea4d485e115df0df9743dc37bbc59a0486ddf61800d0fcd5cbcf7dd",
-  "dac5c0282615d806edf9429a337a6f19e70de4f720366f1f05ddb313fa5f0240"
+  "a8c8dfd8dee212c483b37d98e521386b5586c654004dddd81a4c11cf86addfcb",
+  "d27e9f1f1767ac165a765bd1e6b7b02a290759bf70c5c066654e0494dca82ff1",
+  "d215822cfd5adf2545adf7e0988cb5d69a577e3ff167a908ff6f0281940d38e4",
+  "f637891bd3592cc8c1820b59413fa7c90035aba7e017530e18c2e031f7d93187",
+  "12bd28cc0fb9dcd05fb2fa3e8c6d83520e4453aac54c877886f37c260128d4d6",
+  "9bd504fadec1cc3106905806852ddf568b7b36ce3ab1eb47b2b28ef70028650e",
+  "bf64fe69cbd7b9e2d2ba624da0885c86ecb1c829bd1bf3ff00984b72f5d8b62e",
+  "d1c7cd79058ae22f5c9b38092ef79c84580122e5331df695ac3e31d9d9d5afdd",
+  "43ef450f042dae1642ece4d705513b6cf0f0b91e979b2e32f1255e0952907a6b",
+  "bf453f5a762f29ed7c0ebed3c1bccbb1dcba3f1982f23bebf8277c6413c0d39d",
+  "3dd48bbe1a49abff28ae7a31437588edf97a57174e41a24fdc69afe48225d347"
  ]
 }
