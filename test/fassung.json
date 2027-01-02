@@ -1,8 +1,12 @@
 {
  "kanal": "test",
- "version": "0.85.3",
- "neu": "Gäste kommen mit eigenem Schiff: Baut einen Besucherparkplatz, gebt ihnen Platz, Essen und Trinken, dafür gibt es Geschenke. Teller und Schüsseln lassen sich am Suppentopf füllen. Umkleide: E an einem Spiegel, Farben und Kleidung wählen. Garten: Gießen braucht jetzt Wasser, Eis aus dem All füllt den Wassertank. Alle brauchen diese Fassung, um zusammen zu spielen.",
+ "version": "0.88",
+ "neu": "Ein ganzes Sonnensystem: ferne Planeten, in jeder neuen Welt andere. Hin geht es mit eigenem Schiff und Reiseantrieb (F), landen mit dem Shuttle (T), Karte mit M. Die Sonne ist gefährlich. Zum Ausprobieren: Welt \"Sonnensystem ausprobieren\" mit fertigem Schiff. Dazu: Mutterschiff von außen gestalten (B), Handel, Gesten, Englisch. Alle brauchen diese Fassung.",
  "verlauf": [
+  {
+   "version": "0.88",
+   "neu": "Ein ganzes Sonnensystem: ferne Planeten, in jeder neuen Welt andere. Hin geht es mit eigenem Schiff und Reiseantrieb (F), landen mit dem Shuttle (T), Karte mit M. Die Sonne ist gefährlich. Zum Ausprobieren: Welt \"Sonnensystem ausprobieren\" mit fertigem Schiff. Dazu: Mutterschiff von außen gestalten (B), Handel, Gesten, Englisch. Alle brauchen diese Fassung."
+  },
   {
    "version": "0.85.3",
    "neu": "Gäste kommen mit eigenem Schiff: Baut einen Besucherparkplatz, gebt ihnen Platz, Essen und Trinken, dafür gibt es Geschenke. Teller und Schüsseln lassen sich am Suppentopf füllen. Umkleide: E an einem Spiegel, Farben und Kleidung wählen. Garten: Gießen braucht jetzt Wasser, Eis aus dem All füllt den Wassertank. Alle brauchen diese Fassung, um zusammen zu spielen."
@@ -92,9 +96,9 @@
    "neu": "Die Testfassung aktualisiert sich ab jetzt selbst. Laserstrahlen der anderen und Leuchtschweife an eigenen Schiffen, Sprengladung und Kettenblitze am Bordlaser, Geräte selbst verknüpfen (L), Anprobe im Hangar."
   }
  ],
- "anleitung": "a8e447167f4ce2f0bcec022c5fdf0fbdabea37a944b6b9bdeeef4ae867391ae2",
- "groesse": 85564904,
- "sha256": "d9d4b8644521b05849f07a8b6bf296d6f4de379f524d779f25e947e8b4002301",
+ "anleitung": "21d7e384aed768a51857d59ab6eeee3a988485cdbc75c3369d32a07503c6ec7f",
+ "groesse": 86624568,
+ "sha256": "9e20acfba3d1288edbe89239a2cd7af13147500fd4bffef5da43b82302d4e9cc",
  "teile": [
   "eca08400dbc7cca2813ce1050cbac9094eb1ed227ca2d3a87da00b2d288fa423",
   "41c6f03cae3f04d2ffb745b195cb98151fe83044e070730d7efee3ac5ddb4304",
@@ -168,15 +172,16 @@
   "4e483cd143d6422aa1e61bd65b93824bf58a8cf6e52e2ede41ee8357276ad1fb",
   "f63ab97d907db68a7084d728d9d51e937ff0f37cd0918a47272847d17c97d2db",
   "b84ba2dc0393ab6aafb8b8929bbecdcc94f92e066f6eda7e22b75f0aaaad6b2c",
-  "91b7083d84181102a3837b8422098462cc03902add7bfbbb7d51d493523cb752",
-  "d1b5e7549ff0c0e4100d2162c54558b4581c12dd628189edecb053a4b8f0f6dd",
-  "baa9381440be05d281aecb4303bafea4fa9b5332608cbcda74629c7877a5c86a",
-  "bd9eb5a1c128c6d3936c2c1857bca67cc00e77ced160001389e305f0445adfc2",
-  "a0bd65bdf9b4a68416e671e671993effd1186995360fad3cbd340b235680855d",
-  "baec6fc4dae3049d3df4123810489831eeae3d5202789cf2759a35eecca059f2",
-  "2921f5ba0f18456f98cf74de967a7a005cd83ed1e4f9609b4981b68596a7d6bb",
-  "97c4fb778f694756fbdb7daf6280d2fcc94f2538d0cdb78eb4bbaf8924c5584e",
-  "8ca7d4c256320c4af6c4e11f93a1179460f9105c270277406755aac6859809ec",
-  "41c5470c2eef501b08b88b4ff338f3e648f315a8a5b6999147ea34bc5e91697a"
+  "b271a223fc8410d76bcc2c389c34c0f848d02710ad02782866812262f6761517",
+  "8c1e48abbfc205515c082913e7faf5f19958682c229f31c6e8b8df98e5db6fec",
+  "97430b0bd59cf7991482d1b93edea3bc13662b14ba61b0f562dd1394e53ccc86",
+  "de07cef1a517009ff0227798cb066717c42ccd5f90780c6c210553d000980e30",
+  "41ea1a5d9904cae34107a1dc93d537392dcb509d89b93953e9c1bddf5523246e",
+  "6b145ecb60353807d7bfa4952cc28aa467b10a71e9af18e24a2656a3ebd658ad",
+  "def3030db350ba087b4d6548b39fe64efaf7684944ac60b14bb6e6d83f20727c",
+  "b16650807c717171ee5a9f70bf53acb2fba3f9dd377cad47ae5d0e5715d4a6b8",
+  "05d84102c0353f4e56e0b0de1d5cac978053a8b88ce687e01ac530eb2e9724f5",
+  "0b984a844a00b6ceaf84c3f47058b7085563c0db383549e805923977ee2b1459",
+  "99452025f1d9e1ae79201bfa4d9de5763d495b799fbde740d59367bb65ff1306"
  ]
 }
